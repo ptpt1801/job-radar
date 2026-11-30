@@ -1,5 +1,256 @@
 {
  "pending": {
+  "6cd79fab2700": {
+   "job": {
+    "id": "6cd79fab2700",
+    "source": "workday",
+    "source_job_id": "jll:REQ529024",
+    "company_id": "jll",
+    "company": "JLL",
+    "hq_country": "US",
+    "region": "americas",
+    "industry": "consulting_finance",
+    "title": "Facilities Coordinator",
+    "url": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/Hanoi-Vietnam/Senior-Technician_REQ529024",
+    "lang": "en",
+    "city": "hanoi",
+    "address_raw": "Hanoi, Vietnam",
+    "work_mode": null,
+    "employment_type": null,
+    "posted_at": "2026-10-27T00:00:00Z",
+    "posted_text": "Posted 30+ Days Ago",
+    "deadline": null,
+    "first_seen_at": "2026-11-26T00:06:52Z",
+    "last_seen_at": "2026-11-29T16:32:17Z",
+    "closed_at": null,
+    "status": "open",
+    "content_hash": "cad6ce4333ee964f",
+    "level": "experienced",
+    "function": "operations",
+    "skills": [
+     "english"
+    ],
+    "languages_required": [
+     "english"
+    ],
+    "experience_min_years": null,
+    "salary": null,
+    "match": 84
+   },
+   "missing_runs": 1
+  },
+  "6b8654660636": {
+   "job": {
+    "id": "6b8654660636",
+    "source": "workday",
+    "source_job_id": "jll:REQ544665",
+    "company_id": "jll",
+    "company": "JLL",
+    "hq_country": "US",
+    "region": "americas",
+    "industry": "consulting_finance",
+    "title": "Facilities Admin Intern",
+    "url": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/Ho-Chi-Minh-City-Vietnam/Facilities-Admin-Intern_REQ544665",
+    "lang": "en",
+    "city": "hcmc",
+    "address_raw": "VNM-CLIENT HCM-FMOD",
+    "work_mode": null,
+    "employment_type": "internship",
+    "posted_at": "2026-10-26T00:00:00Z",
+    "posted_text": "Posted 30+ Days Ago",
+    "deadline": "2026-11-30",
+    "first_seen_at": "2026-11-21T11:04:47Z",
+    "last_seen_at": "2026-11-29T16:32:17Z",
+    "closed_at": null,
+    "status": "open",
+    "content_hash": "9b9fb126f5d45a59",
+    "level": "internship",
+    "function": "operations",
+    "skills": [
+     "english",
+     "machine_learning"
+    ],
+    "languages_required": [
+     "english"
+    ],
+    "experience_min_years": null,
+    "salary": null,
+    "match": 61,
+    "description_excerpt": "JLL empowers you to shape a brighter way. Our people at JLL are shaping the future of real estate for a better world by combining world class services, advisory and technology for our clients. We are committed to hiring the best, most talented people and empowering them to thrive, grow meaningful careers and to find a place where they belong. Whether you’ve got deep experience in commercial real estate, skilled trades or technology, or you’re looking to apply your relevant experience to a new industry, join our team as we help shape a brighter way forward. Administrations × Response for…"
+   },
+   "missing_runs": 1
+  },
+  "7bfc1d437ceb": {
+   "job": {
+    "id": "7bfc1d437ceb",
+    "source": "workday",
+    "source_job_id": "jll:REQ543901",
+    "company_id": "jll",
+    "company": "JLL",
+    "hq_country": "US",
+    "region": "americas",
+    "industry": "consulting_finance",
+    "title": "Facilities Assistant",
+    "url": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/Ho-Chi-Minh-City-Vietnam/Facilities-Assistant_REQ543901",
+    "lang": "en",
+    "city": "hcmc",
+    "address_raw": "VNM-CLIENT HCM-Google",
+    "work_mode": null,
+    "employment_type": "full_time",
+    "posted_at": "2026-10-22T00:00:00Z",
+    "posted_text": "Posted 30+ Days Ago",
+    "deadline": "2026-11-30",
+    "first_seen_at": "2026-11-21T11:04:47Z",
+    "last_seen_at": "2026-11-29T16:32:17Z",
+    "closed_at": null,
+    "status": "open",
+    "content_hash": "2f9a0b03267d5f75",
+    "level": "experienced",
+    "function": "operations",
+    "skills": [
+     "english",
+     "presentation",
+     "communication",
+     "problem_solving",
+     "machine_learning"
+    ],
+    "languages_required": [
+     "english"
+    ],
+    "experience_min_years": null,
+    "salary": null,
+    "match": 66,
+    "description_excerpt": "JLL empowers you to shape a brighter way. Our people at JLL are shaping the future of real estate for a better world by combining world class services, advisory and technology for our clients. We are committed to hiring the best, most talented people and empowering them to thrive, grow meaningful careers and to find a place where they belong. Whether you’ve got deep experience in commercial real estate, skilled trades or technology, or you’re looking to apply your relevant experience to a new industry, join our team as we help shape a brighter way forward. Facilities Assistant cum Reception…"
+   },
+   "missing_runs": 1
+  },
+  "69cfd8503458": {
+   "job": {
+    "id": "69cfd8503458",
+    "source": "workday",
+    "source_job_id": "jll:REQ540268",
+    "company_id": "jll",
+    "company": "JLL",
+    "hq_country": "US",
+    "region": "americas",
+    "industry": "consulting_finance",
+    "title": "Facilities Coordinator",
+    "url": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/Hanoi-Vietnam/Facilities-Coordinator_REQ540268",
+    "lang": "en",
+    "city": "hanoi",
+    "address_raw": "VNM-CLIENT Hanoi-FMOD",
+    "work_mode": null,
+    "employment_type": "full_time",
+    "posted_at": "2026-10-06T00:00:00Z",
+    "posted_text": "Posted 30+ Days Ago",
+    "deadline": "2026-11-30",
+    "first_seen_at": "2026-11-21T11:04:47Z",
+    "last_seen_at": "2026-11-29T16:32:17Z",
+    "closed_at": null,
+    "status": "open",
+    "content_hash": "f382af7ec087d01a",
+    "level": "experienced",
+    "function": "operations",
+    "skills": [
+     "english",
+     "negotiation",
+     "communication",
+     "machine_learning"
+    ],
+    "languages_required": [
+     "english"
+    ],
+    "experience_min_years": 2,
+    "salary": null,
+    "openings": 2,
+    "match": 72,
+    "description_excerpt": "JLL empowers you to shape a brighter way. Our people at JLL are shaping the future of real estate for a better world by combining world class services, advisory and technology for our clients. We are committed to hiring the best, most talented people and empowering them to thrive, grow meaningful careers and to find a place where they belong. Whether you’ve got deep experience in commercial real estate, skilled trades or technology, or you’re looking to apply your relevant experience to a new industry, join our team as we help shape a brighter way forward. The Facilities Coordinator sits…"
+   },
+   "missing_runs": 1
+  },
+  "976b427a2cd5": {
+   "job": {
+    "id": "976b427a2cd5",
+    "source": "workday",
+    "source_job_id": "jll:REQ529966",
+    "company_id": "jll",
+    "company": "JLL",
+    "hq_country": "US",
+    "region": "americas",
+    "industry": "consulting_finance",
+    "title": "Senior Facilities Coordinator",
+    "url": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/Ho-Chi-Minh-City-Vietnam/Senior-Facilities-Coordinator--Engineer-_REQ529966",
+    "lang": "en",
+    "city": "hcmc",
+    "address_raw": "VNM-CLIENT Ho Chi Minh City-Concentrix Dist.12",
+    "work_mode": null,
+    "employment_type": "full_time",
+    "posted_at": "2026-10-05T00:00:00Z",
+    "posted_text": "Posted 30+ Days Ago",
+    "deadline": "2026-11-30",
+    "first_seen_at": "2026-11-21T11:04:47Z",
+    "last_seen_at": "2026-11-29T16:32:17Z",
+    "closed_at": null,
+    "status": "open",
+    "content_hash": "3bad1b7addb0991f",
+    "level": "experienced",
+    "function": "operations",
+    "skills": [
+     "english",
+     "machine_learning"
+    ],
+    "languages_required": [
+     "english"
+    ],
+    "experience_min_years": 4,
+    "salary": null,
+    "match": 51,
+    "description_excerpt": "JLL empowers you to shape a brighter way. Our people at JLL are shaping the future of real estate for a better world by combining world class services, advisory and technology for our clients. We are committed to hiring the best, most talented people and empowering them to thrive, grow meaningful careers and to find a place where they belong. Whether you’ve got deep experience in commercial real estate, skilled trades or technology, or you’re looking to apply your relevant experience to a new industry, join our team as we help shape a brighter way forward. What this job involves You’ll drive…"
+   },
+   "missing_runs": 1
+  },
+  "7453c65ced88": {
+   "job": {
+    "id": "7453c65ced88",
+    "source": "workday",
+    "source_job_id": "jll:REQ539658",
+    "company_id": "jll",
+    "company": "JLL",
+    "hq_country": "US",
+    "region": "americas",
+    "industry": "consulting_finance",
+    "title": "Project Manager (Fit-out)",
+    "url": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/Ho-Chi-Minh-City-Vietnam/Project-Manager--Fit-out-_REQ539658",
+    "lang": "en",
+    "city": "hcmc",
+    "address_raw": "VNM-CORP Ho Chi Minh City-Saigon Trade Center",
+    "work_mode": null,
+    "employment_type": "full_time",
+    "posted_at": "2026-10-01T00:00:00Z",
+    "posted_text": "Posted 30+ Days Ago",
+    "deadline": "2026-11-30",
+    "first_seen_at": "2026-11-21T11:04:47Z",
+    "last_seen_at": "2026-11-29T16:32:17Z",
+    "closed_at": null,
+    "status": "open",
+    "content_hash": "56cf1ef2ade70350",
+    "level": "manager",
+    "function": "other",
+    "skills": [
+     "english",
+     "leadership",
+     "machine_learning"
+    ],
+    "languages_required": [
+     "english"
+    ],
+    "experience_min_years": null,
+    "salary": null,
+    "match": 35,
+    "description_excerpt": "JLL empowers you to shape a brighter way. Our people at JLL are shaping the future of real estate for a better world by combining world class services, advisory and technology for our clients. We are committed to hiring the best, most talented people and empowering them to thrive, grow meaningful careers and to find a place where they belong. Whether you’ve got deep experience in commercial real estate, skilled trades or technology, or you’re looking to apply your relevant experience to a new industry, join our team as we help shape a brighter way forward. As the Project Manager, you are…"
+   },
+   "missing_runs": 1
+  },
   "05dbb8e4b6d0": {
    "job": {
     "id": "05dbb8e4b6d0",
