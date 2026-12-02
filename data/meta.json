@@ -1,16 +1,16 @@
 {
- "last_run_at": "2026-12-02T05:37:39Z",
+ "last_run_at": "2026-12-02T06:23:43Z",
  "next_run_at": "2026-12-02T19:00:00Z",
  "cv_version": "2026-11",
  "has_profile": true,
  "extractor": "rules",
  "show_skill_tags": false,
- "total_open": 1935,
- "companies_active": 133,
- "companies_with_jobs": 123,
+ "total_open": 1947,
+ "companies_active": 134,
+ "companies_with_jobs": 124,
  "last_run": {
-  "new": 77,
-  "closed": 14
+  "new": 11,
+  "closed": 23
  },
- "rules_hash": "40498f661801"
+ "rules_hash": "fe53952210a8"
 }
