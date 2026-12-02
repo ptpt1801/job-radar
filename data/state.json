@@ -1,5 +1,504 @@
 {
  "pending": {
+  "8d31320fdceb": {
+   "job": {
+    "id": "8d31320fdceb",
+    "source": "smartrecruiters",
+    "source_job_id": "bosch:744000162214189",
+    "company_id": "bosch",
+    "company": "Bosch",
+    "hq_country": "DE",
+    "region": "europe",
+    "industry": "automotive",
+    "title": "[BDO] Internal Communication & Admin Intern",
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000163602459--bdo-internal-communication-admin-intern",
+    "lang": "en",
+    "city": "hcmc",
+    "address_raw": "Etown Building, 364 Cong Hoa Street, Tan Binh Ward, Ho Chi Minh",
+    "work_mode": "onsite",
+    "employment_type": "internship",
+    "posted_at": "2026-11-25T03:09:56Z",
+    "posted_text": null,
+    "deadline": null,
+    "first_seen_at": "2026-12-02T06:36:06Z",
+    "last_seen_at": "2026-12-02T06:36:06Z",
+    "closed_at": null,
+    "status": "open",
+    "content_hash": "1ce4686ed48a9d36",
+    "level": "internship",
+    "function": "operations",
+    "skills": [
+     "english",
+     "excel",
+     "logistics",
+     "procurement"
+    ],
+    "languages_required": [
+     "english"
+    ],
+    "experience_min_years": null,
+    "salary": null,
+    "openings": 2,
+    "match": 74,
+    "description_excerpt": "Job Description • Support purchasing for accessories, stationery, and ad hoc needs by contacting vendors, obtaining quotations, preparing purchase order and work order requests, following up with BGSW, receiving goods, and supporting payment processing. • Arrange meetings, workshops, department meetings, and town halls; support invitations, event preparation, printing, posters, and other event materials. • Prepare invitation letters and coordinate guest visits, including accommodation, transportation, hotel bookings, refreshments, fruit, and lunch or dinner arrangements. • Collect…"
+   },
+   "missing_runs": 1
+  },
+  "6a4c03426d15": {
+   "job": {
+    "id": "6a4c03426d15",
+    "source": "custom",
+    "source_job_id": "loreal:46969254080",
+    "company_id": "loreal",
+    "company": "L'Oréal",
+    "hq_country": "FR",
+    "region": "europe",
+    "industry": "nonfood_consumer",
+    "title": "Assistant Key Account Manager",
+    "url": "https://careers.loreal.com/en/job/ho-chi-minh-city/assistant-key-account-manager/3456/46969254080",
+    "lang": "en",
+    "city": "hcmc",
+    "address_raw": "Ho Chi Minh City, Ho Chi Minh City, Vietnam",
+    "work_mode": null,
+    "employment_type": "full_time",
+    "posted_at": "2026-11-16T00:00:00Z",
+    "posted_text": null,
+    "deadline": null,
+    "first_seen_at": "2026-11-21T10:46:55Z",
+    "last_seen_at": "2026-12-02T06:36:06Z",
+    "closed_at": null,
+    "status": "open",
+    "content_hash": "6edc1b04824cc4a2",
+    "level": "manager",
+    "function": "sales",
+    "skills": [
+     "english",
+     "negotiation",
+     "presentation",
+     "market_research"
+    ],
+    "languages_required": [
+     "english"
+    ],
+    "experience_min_years": null,
+    "salary": null,
+    "match": 52,
+    "openings": 2,
+    "description_excerpt": "Assistant Key Account Manager - Professional Products Division Hello, we're L'Oréal. We're not just building brands, we're shaping how the world experiences beauty (and it takes a lot of cool jobs to do it). Intrigued? Keep reading, this might be the opportunity you've been searching for. A Day in the Life Based in Ho Chi Minh City, you will drive commercial performance across assigned accounts within our Professional Products Division, reporting directly to the Key Account Manager. • Build and execute shopper-centric O+O (Online + Offline) joint plans across key accounts, monitoring…",
+    "benefits": [
+     "A place for you to leave your comfort zone and grow beyond your potential (here, you'll be encouraged to try new thin…",
+     "Real responsibility from day 1, there's no sitting on the sidelines at L'Oréal",
+     "An environment where people of every ethnicity, social background, age, religion, gender and sexual orientation as we…",
+     "A place where you can contribute to something bigger! Many of our brands have societal/environmental causes to make a…"
+    ]
+   },
+   "missing_runs": 1
+  },
+  "05ec104a4057": {
+   "job": {
+    "id": "05ec104a4057",
+    "source": "greenhouse",
+    "source_job_id": "opswat:4527452005",
+    "company_id": "opswat",
+    "company": "OPSWAT",
+    "hq_country": "US",
+    "region": "americas",
+    "industry": "technology",
+    "title": "DevOps Engineer",
+    "url": "https://www.opswat.com/jobs/4527452005?gh_jid=4527452005",
+    "lang": "en",
+    "city": "hcmc",
+    "address_raw": "Ho Chi Minh City, Ho Chi Minh City, Vietnam",
+    "work_mode": null,
+    "employment_type": null,
+    "posted_at": "2026-11-12T03:21:31Z",
+    "posted_text": null,
+    "deadline": null,
+    "first_seen_at": "2026-12-02T05:33:13Z",
+    "last_seen_at": "2026-12-02T06:36:06Z",
+    "closed_at": null,
+    "status": "open",
+    "content_hash": "36002126011c1b15",
+    "level": "experienced",
+    "function": "it",
+    "skills": [
+     "english",
+     "python",
+     "cloud",
+     "machine_learning"
+    ],
+    "languages_required": [
+     "english"
+    ],
+    "experience_min_years": 2,
+    "salary": null,
+    "match": 39,
+    "description_excerpt": "OPSWAT, a global leader in IT, OT, and ICS critical infrastructure cybersecurity, delivers an end-to-end platform that gives public and private sector organizations and enterprises the critical advantage needed to protect their complex networks, secure their devices, and ensure compliance. Over the last 20 years our commitment to innovative technology has earned the trust of more than 1,700 organizations, governments, and institutions globally, solidifying our role in protecting the world’s critical infrastructure and securing our way of life. About the Role MetaDefender Cloud is OPSWAT’s…"
+   },
+   "missing_runs": 1
+  },
+  "e976ca1847cf": {
+   "job": {
+    "id": "e976ca1847cf",
+    "source": "custom",
+    "source_job_id": "elca:2776",
+    "company_id": "elca",
+    "company": "ELCA",
+    "hq_country": "CH",
+    "region": "europe",
+    "industry": "technology",
+    "title": "L2 Customer Support Specialist",
+    "url": "https://iaaras.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/2776",
+    "lang": "en",
+    "city": "hcmc",
+    "address_raw": "Ho Chi Minh, Viet Nam",
+    "work_mode": null,
+    "employment_type": "full_time",
+    "posted_at": "2026-11-09T00:00:00Z",
+    "posted_text": null,
+    "deadline": null,
+    "first_seen_at": "2026-11-21T10:46:55Z",
+    "last_seen_at": "2026-12-02T06:36:06Z",
+    "closed_at": null,
+    "status": "open",
+    "content_hash": "8f5f8874a3111d4e",
+    "level": "experienced",
+    "function": "other",
+    "skills": [
+     "english",
+     "erp",
+     "sql",
+     "python",
+     "data_analysis",
+     "presentation",
+     "crm",
+     "problem_solving",
+     "java",
+     "javascript"
+    ],
+    "languages_required": [
+     "english",
+     "french"
+    ],
+    "experience_min_years": 2,
+    "salary": null,
+    "match": 44,
+    "description_excerpt": "Your responsibilities • Assist our customers by providing technical and business assistance on our product. • Diagnose and reproduce issues reported by customers, and when possible, propose a solution or workaround. If no solution can be found, document the issue and escalate it to the engineering team (Level 3). • Ensure issues are resolved within the agreed Service-Level Agreement (“SLA”) and follow the escalation process in case of deviation. Document the issues and the resolution in details once closed to enrich our knowledge base. • Communicate with the customer in writing through the…"
+   },
+   "missing_runs": 1
+  },
+  "30022de67b4d": {
+   "job": {
+    "id": "30022de67b4d",
+    "source": "smartrecruiters",
+    "source_job_id": "endava:744000160113899",
+    "company_id": "endava",
+    "company": "Endava",
+    "hq_country": "GB",
+    "region": "europe",
+    "industry": "technology",
+    "title": "Junior Software Engineer (C++)",
+    "url": "https://jobs.smartrecruiters.com/Endava/744000160113899-junior-software-engineer-c-",
+    "lang": "en",
+    "city": "hcmc",
+    "address_raw": "Ho Chi Minh City",
+    "work_mode": "onsite",
+    "employment_type": "full_time",
+    "posted_at": "2026-11-06T03:59:23Z",
+    "posted_text": null,
+    "deadline": null,
+    "first_seen_at": "2026-11-18T11:09:30Z",
+    "last_seen_at": "2026-12-02T06:36:06Z",
+    "closed_at": null,
+    "status": "open",
+    "content_hash": "62c14d86b1daf88f",
+    "level": "graduate",
+    "function": "it",
+    "skills": [
+     "english",
+     "python",
+     "leadership"
+    ],
+    "languages_required": [
+     "english"
+    ],
+    "experience_min_years": null,
+    "salary": null,
+    "match": 74,
+    "description_excerpt": "Job Description Join Our Team – Shape the Future of Global Communication! Our AM engineers design, build, and continuously maintain a large-scale Call Session Control Function (CSCF) software product. As part of a cross-functional team, you will design, build, test solutions, collaborate closely with release manager, and ensure secure, reliable, and on time delivery to customers around the world. What We Do Our CSCF lies at the core of the IMS architecture, managing all signaling from the end user to services and other networks. CSCF can control both fixed and mobile IMSs, containing…"
+   },
+   "missing_runs": 1
+  },
+  "92d48b10264b": {
+   "job": {
+    "id": "92d48b10264b",
+    "source": "custom",
+    "source_job_id": "loreal:46559383616",
+    "company_id": "loreal",
+    "company": "L'Oréal",
+    "hq_country": "FR",
+    "region": "europe",
+    "industry": "nonfood_consumer",
+    "title": "Senior Product Manager",
+    "url": "https://careers.loreal.com/en/job/ho-chi-minh-city/senior-product-manager/3456/46559383616",
+    "lang": "en",
+    "city": "hcmc",
+    "address_raw": "Ho Chi Minh City, Ho Chi Minh City, Vietnam",
+    "work_mode": null,
+    "employment_type": "full_time",
+    "posted_at": "2026-11-02T00:00:00Z",
+    "posted_text": null,
+    "deadline": null,
+    "first_seen_at": "2026-11-21T10:46:55Z",
+    "last_seen_at": "2026-12-02T06:36:06Z",
+    "closed_at": null,
+    "status": "open",
+    "content_hash": "671c97a6b1b91bb7",
+    "level": "manager",
+    "function": "marketing",
+    "skills": [
+     "english",
+     "financial_analysis",
+     "leadership",
+     "stakeholder_management"
+    ],
+    "languages_required": [
+     "english"
+    ],
+    "experience_min_years": null,
+    "salary": null,
+    "match": 40,
+    "description_excerpt": "Senior Product Manager Hello, we're L'Oréal. We're not just building brands, we're shaping how the world experiences beauty (and it takes a lot of cool jobs to do it). Intrigued? Keep reading, this might be the opportunity you've been searching for. A Day in the Life • Category Strategy & Portfolio Management: Shape the multi-year category roadmap, defining launch plans for hero franchises and tailored local animations aligned with consumer insights. • O+O Launch & Activation: Design integrated online and offline product activations, partnering with media and creative teams to maximise…",
+    "benefits": [
+     "A place for you to leave your comfort zone and grow beyond your potential (here, you'll be encouraged to try new thin…",
+     "Real responsibility from day 1, there's no sitting on the sidelines at L'Oréal",
+     "An environment where people of every ethnicity, social background, age, religion, gender and sexual orientation as we…",
+     "A place where you can contribute to something bigger! Many of our brands have societal/environmental causes to make a…"
+    ]
+   },
+   "missing_runs": 1
+  },
+  "25487869227d": {
+   "job": {
+    "id": "25487869227d",
+    "source": "custom",
+    "source_job_id": "loreal:46559383488",
+    "company_id": "loreal",
+    "company": "L'Oréal",
+    "hq_country": "FR",
+    "region": "europe",
+    "industry": "nonfood_consumer",
+    "title": "Community Manager",
+    "url": "https://careers.loreal.com/en/job/ho-chi-minh-city/community-manager/3456/46559383488",
+    "lang": "en",
+    "city": "hcmc",
+    "address_raw": "Ho Chi Minh City, Ho Chi Minh City, Vietnam",
+    "work_mode": null,
+    "employment_type": "full_time",
+    "posted_at": "2026-11-02T00:00:00Z",
+    "posted_text": null,
+    "deadline": null,
+    "first_seen_at": "2026-11-21T10:46:55Z",
+    "last_seen_at": "2026-12-02T06:36:06Z",
+    "closed_at": null,
+    "status": "open",
+    "content_hash": "53df4451135ae4e8",
+    "level": "manager",
+    "function": "marketing",
+    "skills": [
+     "english",
+     "presentation"
+    ],
+    "languages_required": [
+     "english"
+    ],
+    "experience_min_years": null,
+    "salary": null,
+    "match": 52,
+    "description_excerpt": "A Day in the Life You will drive our brand's voice, social engagement, and creator advocacy across platforms. You will turn social content and advocacy into cultural moments that build genuine brand love. • Social Content Orchestration: Build and execute editorial calendars across TikTok, YouTube, and Facebook, aligning daily activations with marketing briefs and campaign launches. • Social Commerce & Livestreaming: Plan monthly livestream themes for TikTok Shop, briefing internal partners and monitoring live execution. • Advocacy & Creator Relations: Lead end-to-end influencer initiatives,…",
+    "benefits": [
+     "A place for you to leave your comfort zone and grow beyond your potential (here, you'll be encouraged to try new thin…",
+     "Real responsibility from day 1, there's no sitting on the sidelines at L'Oréal",
+     "An environment where people of every ethnicity, social background, age, religion, gender and sexual orientation as we…",
+     "A place where you can contribute to something bigger!"
+    ]
+   },
+   "missing_runs": 1
+  },
+  "6c25df2ff8a5": {
+   "job": {
+    "id": "6c25df2ff8a5",
+    "source": "greenhouse",
+    "source_job_id": "opswat:4741729005",
+    "company_id": "opswat",
+    "company": "OPSWAT",
+    "hq_country": "US",
+    "region": "americas",
+    "industry": "technology",
+    "title": "Senior Agentic Software Engineer - Legal",
+    "url": "https://www.opswat.com/jobs/4741729005?gh_jid=4741729005",
+    "lang": "en",
+    "city": "hcmc",
+    "address_raw": "Ho Chi Minh City, Ho Chi Minh City, Vietnam",
+    "work_mode": null,
+    "employment_type": null,
+    "posted_at": "2026-10-08T02:25:34Z",
+    "posted_text": null,
+    "deadline": null,
+    "first_seen_at": "2026-12-02T05:33:13Z",
+    "last_seen_at": "2026-12-02T06:36:06Z",
+    "closed_at": null,
+    "status": "open",
+    "content_hash": "dc40df8774053c91",
+    "level": "experienced",
+    "function": "it",
+    "skills": [
+     "english",
+     "python",
+     "javascript",
+     "machine_learning"
+    ],
+    "languages_required": [
+     "english",
+     "vietnamese"
+    ],
+    "experience_min_years": 5,
+    "salary": null,
+    "match": 39,
+    "description_excerpt": "OPSWAT, a global leader in IT, OT, and ICS critical infrastructure cybersecurity, delivers an end-to-end platform that gives public and private sector organizations and enterprises the critical advantage needed to protect their complex networks, secure their devices, and ensure compliance. Over the last 20 years our commitment to innovative technology has earned the trust of more than 1,700 organizations, governments, and institutions globally, solidifying our role in protecting the world’s critical infrastructure and securing our way of life. The Position We are looking for a hands-on…"
+   },
+   "missing_runs": 1
+  },
+  "f6641bda812d": {
+   "job": {
+    "id": "f6641bda812d",
+    "source": "custom",
+    "source_job_id": "qualcomm:446720999491",
+    "company_id": "qualcomm",
+    "company": "Qualcomm",
+    "hq_country": "US",
+    "region": "americas",
+    "industry": "technology",
+    "title": "Senior/Staff Software Engineer (On-Device AI Prototyping)",
+    "url": "https://careers.qualcomm.com/careers/job/446720999491",
+    "lang": "en",
+    "city": "hanoi",
+    "address_raw": "Hà Nội, Vietnam | Ho Chi Minh, Hồ Chí Minh, Vietnam",
+    "work_mode": "onsite",
+    "employment_type": null,
+    "posted_at": "2026-10-02T00:00:00Z",
+    "posted_text": null,
+    "deadline": null,
+    "first_seen_at": "2026-11-21T13:11:26Z",
+    "last_seen_at": "2026-12-02T06:36:06Z",
+    "closed_at": null,
+    "status": "open",
+    "content_hash": "032f82192efa8bab",
+    "level": "experienced",
+    "function": "it",
+    "skills": [
+     "english",
+     "python",
+     "problem_solving",
+     "java"
+    ],
+    "languages_required": [
+     "english"
+    ],
+    "experience_min_years": 2,
+    "salary": null,
+    "match": 60,
+    "description_excerpt": "Company: Qualcomm Vietnam Company Limited, Hanoi Branch Office Job Area: Engineering Group, Engineering Group > Software Engineering General Summary: Qualcomm AI Research is seeking a Senior Software Engineer with strong software engineering fundamentals and experience building AI-powered applications. We are looking for engineers who can rapidly transform cutting-edge AI research into working prototypes, with particular interest in agentic AI systems that combine foundation models, tools, memory, planning, and reasoning capabilities. You will work closely with AI researchers to develop and…"
+   },
+   "missing_runs": 1
+  },
+  "8463f6a7f7a7": {
+   "job": {
+    "id": "8463f6a7f7a7",
+    "source": "custom",
+    "source_job_id": "elca:2717",
+    "company_id": "elca",
+    "company": "ELCA",
+    "hq_country": "CH",
+    "region": "europe",
+    "industry": "technology",
+    "title": "Senior DevOps Platform Engineer - Joining Bonus Up to 55Mil",
+    "url": "https://iaaras.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/2717",
+    "lang": "en",
+    "city": "hcmc",
+    "address_raw": "Ho Chi Minh, Viet Nam",
+    "work_mode": null,
+    "employment_type": "full_time",
+    "posted_at": "2026-04-13T00:00:00Z",
+    "posted_text": null,
+    "deadline": null,
+    "first_seen_at": "2026-11-21T10:46:55Z",
+    "last_seen_at": "2026-12-02T06:36:06Z",
+    "closed_at": null,
+    "status": "open",
+    "content_hash": "174d3d6fdfac3f4d",
+    "level": "experienced",
+    "function": "it",
+    "skills": [
+     "english",
+     "python",
+     "communication",
+     "cloud"
+    ],
+    "languages_required": [
+     "english"
+    ],
+    "experience_min_years": 4,
+    "salary": null,
+    "match": 52,
+    "description_excerpt": "A joining bonus amounting up to 55mil VND gross salary will be offered to candidates having at least 4 years of experience and signing the offer during the period from August 1st, 2026, to December 31st, 2026. Your responsibilities • Troubleshooting: Diagnose and resolve issues related to deployments and environments. • Monitoring: Manage and improve metrics, logs, traces, alerting, visualization. • Manage Bitbucket pipelines: Design, develop, and maintain robust Bitbucket pipelines to ensure smooth and efficient IaC rollout. • Coach, supervise, or lead other team members when necessary. •…"
+   },
+   "missing_runs": 1
+  },
+  "0a4a06eda898": {
+   "job": {
+    "id": "0a4a06eda898",
+    "source": "greenhouse",
+    "source_job_id": "opswat:4557972005",
+    "company_id": "opswat",
+    "company": "OPSWAT",
+    "hq_country": "US",
+    "region": "americas",
+    "industry": "technology",
+    "title": "Senior Atlassian Administrator",
+    "url": "https://www.opswat.com/jobs/4557972005?gh_jid=4557972005",
+    "lang": "en",
+    "city": "hcmc",
+    "address_raw": "Ho Chi Minh City, Ho Chi Minh City, Vietnam",
+    "work_mode": null,
+    "employment_type": null,
+    "posted_at": "2025-05-02T03:28:38Z",
+    "posted_text": null,
+    "deadline": null,
+    "first_seen_at": "2026-12-02T05:33:13Z",
+    "last_seen_at": "2026-12-02T06:36:06Z",
+    "closed_at": null,
+    "status": "open",
+    "content_hash": "9c1cf2eaa2b5f576",
+    "level": "experienced",
+    "function": "it",
+    "skills": [
+     "english",
+     "python",
+     "project_management",
+     "leadership",
+     "javascript"
+    ],
+    "languages_required": [
+     "english"
+    ],
+    "experience_min_years": null,
+    "salary": null,
+    "match": 54,
+    "description_excerpt": "OPSWAT, a global leader in IT, OT, and ICS critical infrastructure cybersecurity, delivers an end-to-end platform that gives public and private sector organizations and enterprises the critical advantage needed to protect their complex networks, secure their devices, and ensure compliance. Over the last 20 years our commitment to innovative technology has earned the trust of more than 1,700 organizations, governments, and institutions globally, solidifying our role in protecting the world’s critical infrastructure and securing our way of life. The Position We are seeking a Senior Atlassian…"
+   },
+   "missing_runs": 1
+  },
   "3c5bfc943121": {
    "job": {
     "id": "3c5bfc943121",
@@ -135,52 +634,6 @@
     "description_excerpt": "This is an exciting career opportunity to work in a multinational, Global 500 company that makes global trade happen. You will be interacting daily with colleagues internationally, giving you the opportunity to develop your professional skills in a global environment. We provide support for you to shape your own career by achieving expertise and learning on the job. We Offer Maersk being the global leader in the industry, you’ll have the opportunity to work for a large global organization and get exposure to excellent processes and systems. You will join an organization that offers a…"
    },
    "missing_runs": 1
-  },
-  "29adddb29011": {
-   "job": {
-    "id": "29adddb29011",
-    "source": "ybox",
-    "source_job_id": "ecolab:6b03e4904ceb710e11909bb1",
-    "company_id": "ecolab",
-    "company": "Ecolab",
-    "hq_country": "US",
-    "region": "americas",
-    "industry": "materials_chemicals",
-    "title": "Thực Tập Sinh Regulatory Affairs Part-time/Full-time 2026",
-    "url": "https://ybox.vn/tuyen-dung/hcm-cong-ty-ecolab-vietnam-tuyen-dung-thuc-tap-sinh-regulatory-affairs-part-timefull-time-2026-6b03e4904ceb710e11909bb1",
-    "lang": "vi",
-    "city": "hcmc",
-    "address_raw": "Há» ChÃ­ Minh, Há» ChÃ­ Minh",
-    "work_mode": null,
-    "employment_type": "internship",
-    "posted_at": "2026-11-23T00:00:00Z",
-    "posted_text": null,
-    "deadline": "2027-02-20",
-    "first_seen_at": "2026-11-23T19:50:40Z",
-    "last_seen_at": "2026-11-24T19:49:59Z",
-    "closed_at": null,
-    "status": "open",
-    "content_hash": "05f703435a5d7ab4",
-    "level": "internship",
-    "function": "legal",
-    "skills": [
-     "excel"
-    ],
-    "languages_required": [],
-    "experience_min_years": null,
-    "salary": null,
-    "match": 74,
-    "description_excerpt": "Ecolab lÃ táº­p ÄoÃ n Äa quá»c gia hÃ ng Äáº§u trong lÄ©nh vá»±c cung cáº¥p cÃ¡c giáº£i phÃ¡p vÃ dá»ch vá»¥ vá» nÆ°á»c, vá» sinh vÃ phÃ²ng ngá»«a nhiá» m khuáº©n, hoáº¡t Äá»ng táº¡i nhiá»u quá»c gia trÃªn tháº¿ giá»i. Vá»i sá»© má»nh âProtecting What's Vitalâ¢â, Ecolab Äá»ng hÃ nh cÃ¹ng cÃ¡c doanh nghiá»p trong nhiá»u lÄ©nh vá»±c nhÆ° thá»±c pháº©m, Äá» uá»ng, khÃ¡ch sáº¡n, nhÃ hÃ ng, sáº£n xuáº¥t cÃ´ng nghiá»p vÃ chÄm sÃ³c sá»©c khá»e, hÆ°á»ng Äáº¿n má»¥c tiÃªu nÃ¢ng cao hiá»u quáº£ váº­n hÃ nh vÃ phÃ¡t triá»n bá»n vá»¯ng. Táº¡i Ecolab Viá»t Nam, chÃºng…",
-    "benefits": [
-     "Trá»£ cáº¥p thá»±c táº­p hÃ ng thÃ¡ng theo chÃ­nh sÃ¡ch cá»§a cÃ´ng ty.",
-     "Linh hoáº¡t lÃ m viá»c táº¡i nhÃ (Work From Home) theo sá»± sáº¯p xáº¿p vÃ tÃ­nh cháº¥t cÃ´ng viá»c.",
-     "CÆ¡ há»i lÃ m viá»c trong mÃ´i trÆ°á»ng chuyÃªn nghiá»p, nÄng Äá»ng táº¡i táº­p ÄoÃ n Äa quá»c gia hÃ ng Ä…",
-     "ÄÆ°á»£c ÄÃ o táº¡o, hÆ°á»ng dáº«n trá»±c tiáº¿p bá»i Äá»i ngÅ© nhÃ¢n viÃªn giÃ u kinh nghiá»m.",
-     "CÃ³ cÆ¡ há»i tham gia cÃ¡c cÃ´ng viá»c thá»±c táº¿, tÃ­ch lÅ©y kiáº¿n thá»©c vÃ kinh nghiá»m trong lÄ©nh vá»±c Reg…"
-    ]
-   },
-   "missing_runs": 0,
-   "stale": true
   },
   "e947c431e46a": {
    "job": {
