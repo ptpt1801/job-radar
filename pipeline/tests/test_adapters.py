@@ -180,3 +180,16 @@ def test_eightfold_vn_locations():
     assert _vn_locs({"locations": ["Multiple"], "standardizedLocations": ["VN"]}) == ["VN"]
     assert _vn_locs({"locations": ["Singapore"], "standardizedLocations": ["SG"]}) == []
     assert _ts(0) == "1970-01-01T00:00:00Z"
+
+
+def test_beesite_keeps_only_vietnam_postings():
+    from pipeline.adapters.custom.beesite import to_raw
+    vn = {"PositionID": "mer1", "PositionTitle": "Intern, Purchasing", "PositionURI": "https://x/1",
+          "PositionLocation": [{"CountryCode": "VN", "CityName": "Ho Chi Minh Stadt", "DisplayName": "Mercedes-Benz Vietnam Ltd."}],
+          "PublicationChannel": [{"StartDate": "2026-11-30"}], "PublicationEndDate": "2026-12-30",
+          "PositionFormattedDescription": [{"Tasks": "<p>Do things</p>", "Qualifications": "<p>Student</p>"}]}
+    r = to_raw(vn)
+    assert r["source_job_id"] == "mer1" and r["country_code"] == "VN"
+    assert r["posted_at"] == "2026-11-30T00:00:00Z" and r["deadline"] == "2026-12-30"
+    assert "Do things" in r["description"] and "Student" in r["description"]
+    assert to_raw(dict(vn, PositionLocation=[{"CountryCode": "DE"}])) is None

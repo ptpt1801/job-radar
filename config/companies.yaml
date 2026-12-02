@@ -2196,3 +2196,18 @@ companies:
   verified: true
   verified_at: '2026-12-02'
   notes: Real estate (logistics parks, offices). Singapore HQ. Expansion 2026-12-02.
+- id: mercedes_benz
+  name: Mercedes-Benz
+  hq_country: DE
+  region: europe
+  industry: automotive
+  ats: custom
+  adapter: beesite
+  beesite:
+    api: https://mercedes-benz-beesite-production-gjb.app.beesite.de
+    lang: EN
+  career_url: https://jobs.mercedes-benz.com/en
+  active: true
+  verified: true
+  verified_at: '2026-12-02'
+  notes: BeeSite search API (robots allows); Mercedes-Benz Vietnam, HCMC (Go Vap). Expansion 2026-12-02.
