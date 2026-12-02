@@ -181,6 +181,16 @@ def main(argv=None):
             # jobs missing from the description cache are fetched again once, so the cache heals itself
             if j["id"] in desc_cache:
                 prev_by_raw[j["company_id"]][j["source_job_id"].split(":", 1)[1]] = j
+    # SmartRecruiters' list endpoint has dropped live postings; ask the adapter to re-check postings
+    # closed in the last 14 days so wrongly closed ones come back.
+    recent = iso(now - dt.timedelta(days=14))
+    recheck: dict[str, list[str]] = defaultdict(list)
+    for j in db["archive"]:
+        if j.get("source") == "smartrecruiters" and (j.get("closed_at") or "") >= recent:
+            recheck[j["company_id"]].append(j["source_job_id"].split(":", 1)[1])
+    for c in cos:
+        if recheck.get(c["id"]):
+            c["_recheck_ids"] = recheck[c["id"]]
     rh = rules_hash()
     reenrich = a.reenrich or db["meta"].get("rules_hash") != rh
     reports, collected, drops = {}, [], defaultdict(int)
@@ -347,6 +357,8 @@ def main(argv=None):
     archive_cut = iso(now - dt.timedelta(days=cfg["closing"]["archive_days"]))
     archive = [store.clean(x) for x in closed_now] + [x for x in db["archive"] if (x.get("closed_at") or "") >= archive_cut]
     archive = list({x["id"]: x for x in archive}.values())
+    open_ids = {j["id"] for j in published}
+    archive = [x for x in archive if x["id"] not in open_ids]   # re-opened postings leave the archive
 
     # health
     http_stats = client().stats

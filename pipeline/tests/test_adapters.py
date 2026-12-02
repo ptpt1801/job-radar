@@ -193,3 +193,33 @@ def test_beesite_keeps_only_vietnam_postings():
     assert r["posted_at"] == "2026-11-30T00:00:00Z" and r["deadline"] == "2026-12-30"
     assert "Do things" in r["description"] and "Student" in r["description"]
     assert to_raw(dict(vn, PositionLocation=[{"CountryCode": "DE"}])) is None
+
+
+def test_smartrecruiters_keeps_active_posting_missing_from_list():
+    from pipeline.adapters.smartrecruiters import SmartRecruitersAdapter
+
+    class FakeHttp:
+        def get_json(self, url, params=None):
+            if params is not None:
+                return {"content": [], "totalFound": 0}
+            if url.endswith("/live"):
+                return {"active": True, "location": {"country": "vn"}}
+            raise RuntimeError("404")
+
+    prev = {"live": {"source_job_id": "live", "title": "A"}, "gone": {"source_job_id": "gone", "title": "B"}}
+    out = SmartRecruitersAdapter(FakeHttp()).fetch({"ats_id": "X"}, known_ids=set(prev), reuse=prev.get)
+    assert [o["source_job_id"] for o in out] == ["live"]
+
+
+def test_smartrecruiters_revives_recently_closed_active_posting():
+    from pipeline.adapters.smartrecruiters import SmartRecruitersAdapter
+
+    class FakeHttp:
+        def get_json(self, url, params=None):
+            if params is not None:
+                return {"content": [], "totalFound": 0}
+            return {"id": "old1", "name": "Intern", "active": True, "location": {"country": "vn", "city": "Hanoi"},
+                    "jobAd": {"sections": {"jobDescription": {"title": "Job", "text": "<p>Do</p>"}}}}
+
+    out = SmartRecruitersAdapter(FakeHttp()).fetch({"ats_id": "X", "_recheck_ids": ["old1"]})
+    assert out[0]["source_job_id"] == "old1" and out[0]["title"] == "Intern" and "Do" in out[0]["description"]
