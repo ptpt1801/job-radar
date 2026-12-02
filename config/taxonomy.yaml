@@ -32,6 +32,8 @@ industries:
   fashion_sports:        { vi: Thời trang & thể thao, en: Fashion & sportswear }
   materials_chemicals:   { vi: Vật liệu & hóa chất, en: Materials & chemicals }
   testing_inspection:    { vi: Kiểm định & chứng nhận, en: Testing & inspection }
+  hospitality:           { vi: Khách sạn & du lịch, en: Hospitality & travel }
+  education:             { vi: Giáo dục, en: Education }
 
 # Order matters: the first city whose keyword matches wins; other_vn is the fallback.
 cities:

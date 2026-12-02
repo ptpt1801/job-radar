@@ -2033,3 +2033,166 @@ companies:
   verified: true
   verified_at: '2026-11-21'
   notes: Supply-chain / northern-IZ expansion (2026-11-21). eightfold site.
+- id: coherent
+  name: Coherent Corp.
+  hq_country: US
+  region: americas
+  industry: technology
+  ats: custom
+  adapter: oracle
+  oracle:
+    host: hcwp.fa.us2.oraclecloud.com
+    site: Vietnam-Career
+  career_url: https://hcwp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Vietnam-Career
+  active: true
+  verified: true
+  verified_at: '2026-12-02'
+  notes: Optical/laser manufacturing; plants in Binh Duong / Dong Nai. Expansion 2026-12-02.
+- id: motorola_solutions
+  name: Motorola Solutions
+  hq_country: US
+  region: americas
+  industry: technology
+  ats: workday
+  workday:
+    tenant: motorolasolutions
+    wd: wd5
+    site: Careers
+  active: true
+  verified: true
+  verified_at: '2026-12-02'
+  notes: Vietnam R&D centre (HCMC). Expansion 2026-12-02.
+- id: bd
+  name: BD (Becton Dickinson)
+  hq_country: US
+  region: americas
+  industry: pharma_medtech
+  ats: workday
+  workday:
+    tenant: bdx
+    wd: wd1
+    site: EXTERNAL_CAREER_SITE_VIETNAM
+  active: true
+  verified: true
+  verified_at: '2026-12-02'
+  notes: Expansion 2026-12-02.
+- id: mks
+  name: MKS Instruments (Atotech)
+  hq_country: US
+  region: americas
+  industry: materials_chemicals
+  ats: workday
+  workday:
+    tenant: mksinst
+    wd: wd1
+    site: MKSCareersAsia
+  active: true
+  verified: true
+  verified_at: '2026-12-02'
+  notes: Hanoi / Bac Ninh. Expansion 2026-12-02.
+- id: arista
+  name: Arista Networks
+  hq_country: US
+  region: americas
+  industry: technology
+  ats: smartrecruiters
+  ats_id: AristaNetworks
+  active: true
+  verified: true
+  verified_at: '2026-12-02'
+  notes: Manufacturing engineering in Bac Ninh / Bac Giang. Expansion 2026-12-02.
+- id: opswat
+  name: OPSWAT
+  hq_country: US
+  region: americas
+  industry: technology
+  ats: greenhouse
+  ats_id: opswat
+  active: true
+  verified: true
+  verified_at: '2026-12-02'
+  notes: Vietnam engineering office. Expansion 2026-12-02.
+- id: geocomply
+  name: GeoComply
+  hq_country: CA
+  region: americas
+  industry: technology
+  ats: lever
+  ats_id: geocomply-2
+  active: true
+  verified: true
+  verified_at: '2026-12-02'
+  notes: HCMC office; regular intern intake. Expansion 2026-12-02.
+- id: cargo_partner
+  name: cargo-partner
+  hq_country: AT
+  region: europe
+  industry: logistics
+  ats: lever
+  ats_id: cargo-partner
+  active: true
+  verified: true
+  verified_at: '2026-12-02'
+  notes: Part of Nippon Express group since 2024. Expansion 2026-12-02.
+- id: accor
+  name: Accor
+  hq_country: FR
+  region: europe
+  industry: hospitality
+  ats: custom
+  adapter: radancy
+  career_url: https://careers.accor.com/global/en/vietnam
+  sitemap: https://careers.accor.com/vacanciessitemap.xml
+  url_filter: /global/en/job/.*vietnam
+  active: true
+  verified: true
+  verified_at: '2026-12-02'
+  notes: Sitemap + JSON-LD (robots allows). Hotels (Sofitel, Pullman, Novotel...) and HCMC/Hanoi offices. Expansion 2026-12-02.
+- id: rmit
+  name: RMIT University Vietnam
+  hq_country: AU
+  region: oceania
+  industry: education
+  ats: workday
+  workday:
+    tenant: rmit
+    wd: wd3
+    site: RMIT_Careers
+  active: true
+  verified: true
+  verified_at: '2026-12-02'
+  notes: Campuses in HCMC, Hanoi, Da Nang. Expansion 2026-12-02.
+- id: shopback
+  name: ShopBack
+  hq_country: SG
+  region: asia
+  industry: technology
+  ats: lever
+  ats_id: shopback-2
+  active: true
+  verified: true
+  verified_at: '2026-12-02'
+  notes: Singapore HQ. Expansion 2026-12-02.
+- id: insider
+  name: Insider
+  hq_country: SG
+  region: asia
+  industry: technology
+  ats: lever
+  ats_id: insiderone
+  active: true
+  verified: true
+  verified_at: '2026-12-02'
+  notes: Singapore HQ. Expansion 2026-12-02.
+- id: mapletree
+  name: Mapletree
+  hq_country: SG
+  region: asia
+  industry: consulting_finance
+  ats: custom
+  adapter: successfactors
+  career_url: https://careers.mapletree.com.sg
+  active: true
+  verified: true
+  verified_at: '2026-12-02'
+  notes: Real estate (logistics parks, offices). Singapore HQ. Expansion 2026-12-02.

@@ -1,7 +1,9 @@
 """Radancy / TalentBrew career sites (jobs.<company>.com).
 
 Radancy sites usually disallow /search-jobs/ in robots.txt, so this adapter reads the public
-sitemap (allowed), keeps /job/<vietnam-city>/... URLs and reads each posting's JSON-LD."""
+sitemap (allowed), keeps /job/<vietnam-city>/... URLs and reads each posting's JSON-LD.
+Also works for other sitemap + JSON-LD career sites: set `sitemap` (start URL) and `url_filter`
+(regex a Vietnam posting URL matches), e.g. Accor."""
 from __future__ import annotations
 
 import json
@@ -35,18 +37,24 @@ def _loc(ld: dict) -> tuple[str, str | None]:
     parts, cc = [], None
     for l in locs:
         a = (l or {}).get("address") or {}
-        parts.append(", ".join(x for x in [a.get("addressLocality"), a.get("addressRegion"), a.get("addressCountry")] if isinstance(x, str) and x))
+        parts.append(", ".join(x.strip() for x in [a.get("addressLocality"), a.get("addressRegion"), a.get("addressCountry")] if isinstance(x, str) and x.strip()))
         if str(a.get("addressCountry") or "").upper() in ("VN", "VIETNAM", "VIET NAM"):
             cc = "VN"
     return " | ".join(p for p in parts if p), cc
+
+
+def _deadline(v) -> str | None:
+    d = str(v or "")[:10]
+    # some sites set validThrough 100 years ahead as "no deadline"
+    return d if re.match(r"20[2-3]\d-\d\d-\d\d$", d) else None
 
 
 @register("radancy")
 class RadancyAdapter(Adapter):
     source = "custom"
 
-    def _sitemap_urls(self, base: str) -> list[str]:
-        urls, queue, seen = [], [base + "/sitemap.xml"], set()
+    def _sitemap_urls(self, start: str) -> list[str]:
+        urls, queue, seen = [], [start], set()
         while queue and len(seen) < 20:
             sm = queue.pop(0)
             if sm in seen:
@@ -64,7 +72,8 @@ class RadancyAdapter(Adapter):
 
     def fetch(self, company, known_ids=None, reuse=None):
         base = company["career_url"].rstrip("/")
-        cands = [u for u in self._sitemap_urls(base) if VN_SLUG.search(u.lower())]
+        pat = re.compile(company["url_filter"]) if company.get("url_filter") else VN_SLUG
+        cands = [u for u in self._sitemap_urls(company.get("sitemap") or base + "/sitemap.xml") if pat.search(u.lower())]
         out = []
         for u in cands:
             jid = u.rstrip("/").rsplit("/", 1)[-1]
@@ -76,6 +85,8 @@ class RadancyAdapter(Adapter):
             r = self.http.get(u)
             if r.status_code != 200:
                 continue
+            if (r.encoding or "").lower() in ("", "iso-8859-1"):
+                r.encoding = "utf-8"   # no charset header -> requests guesses latin-1 and garbles "Vũng Tàu"
             ld = job_ld(r.text)
             loc, cc = _loc(ld)
             if not (cc == "VN" or looks_vn(loc, u.replace("-", " "))):
@@ -86,12 +97,12 @@ class RadancyAdapter(Adapter):
                 "source_job_id": jid,
                 "title": ld.get("title") or BeautifulSoup(r.text, "lxml").title.get_text(strip=True),
                 "url": u,
-                "location_raw": (loc or u) + " Vietnam",
+                "location_raw": loc if looks_vn(loc) else (loc or u) + " Vietnam",
                 "address_raw": loc or None,
                 "country_code": "VN",
                 "description": html_to_text(ld.get("description")),
                 "posted_at": (str(ld["datePosted"])[:10] + "T00:00:00Z") if ld.get("datePosted") else None,
-                "deadline": str(ld.get("validThrough") or "")[:10] or None,
+                "deadline": _deadline(ld.get("validThrough")),
                 "employment_type_raw": " ".join(emp) if isinstance(emp, list) else emp,
                 "is_open": True,
             })
