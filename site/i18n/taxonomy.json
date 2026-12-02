@@ -107,6 +107,14 @@
   "testing_inspection": {
    "vi": "Kiểm định & chứng nhận",
    "en": "Testing & inspection"
+  },
+  "hospitality": {
+   "vi": "Khách sạn & du lịch",
+   "en": "Hospitality & travel"
+  },
+  "education": {
+   "vi": "Giáo dục",
+   "en": "Education"
   }
  },
  "cities": {
