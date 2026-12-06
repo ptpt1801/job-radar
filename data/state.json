@@ -1,5 +1,90 @@
 {
  "pending": {
+  "485f1b7169f1": {
+   "job": {
+    "id": "485f1b7169f1",
+    "source": "workday",
+    "source_job_id": "kimberly_clark:887953",
+    "company_id": "kimberly_clark",
+    "company": "Kimberly-Clark",
+    "hq_country": "US",
+    "region": "americas",
+    "industry": "nonfood_consumer",
+    "title": "Channel Executive",
+    "url": "https://kimberlyclark.wd1.myworkdayjobs.com/GLOBAL/job/Vietnam---Ho-Chi-Minh/Channel-Executive_887953-1",
+    "lang": "en",
+    "city": "hcmc",
+    "address_raw": "Vietnam - Ho Chi Minh",
+    "work_mode": null,
+    "employment_type": "full_time",
+    "posted_at": "2026-10-19T00:00:00Z",
+    "posted_text": "Posted 30+ Days Ago",
+    "deadline": null,
+    "first_seen_at": "2026-11-18T11:09:30Z",
+    "last_seen_at": "2026-12-05T06:18:09Z",
+    "closed_at": null,
+    "status": "open",
+    "content_hash": "1d26400af107a11f",
+    "level": "experienced",
+    "function": "sales",
+    "skills": [
+     "english",
+     "excel",
+     "financial_analysis"
+    ],
+    "languages_required": [
+     "english"
+    ],
+    "experience_min_years": 1,
+    "salary": null,
+    "match": 47,
+    "description_excerpt": "Channel Executive Job Description Channel Executive Join the team behind iconic brands like Huggies®, Kotex®, Poise®, Depend® At Kimberly-Clark, it’s all here for you—innovation, growth, and the chance to make a real impact. You’re not the person who will settle for just any role. Neither are we. Because we’re out to create Better Care for a Better World, and that takes a certain kind of person and teams who care about making a difference. Here, you’ll bring your professional expertise, talent, and drive to building and managing our portfolio of iconic, ground-breaking brands. In this role,…"
+   },
+   "missing_runs": 1
+  },
+  "d12e4e85102f": {
+   "job": {
+    "id": "d12e4e85102f",
+    "source": "workday",
+    "source_job_id": "uob:JR88908",
+    "company_id": "uob",
+    "company": "UOB",
+    "hq_country": "SG",
+    "region": "asia",
+    "industry": "consulting_finance",
+    "title": "Fraud Authorization Officer",
+    "url": "https://uobgroup.wd3.myworkdayjobs.com/UOBExternal/job/Ho-Chi-Minh-City-Area/Fraud-Authorization-Officer_JR88908",
+    "lang": "en",
+    "city": "hcmc",
+    "address_raw": "Ho Chi Minh (City Area)",
+    "work_mode": null,
+    "employment_type": "full_time",
+    "posted_at": "2026-06-12T00:00:00Z",
+    "posted_text": "Posted 30+ Days Ago",
+    "deadline": "2026-12-06",
+    "first_seen_at": "2026-11-21T11:04:47Z",
+    "last_seen_at": "2026-12-05T06:18:09Z",
+    "closed_at": null,
+    "status": "open",
+    "content_hash": "8edb9c15b5e0cacc",
+    "level": "experienced",
+    "function": "finance",
+    "skills": [
+     "english",
+     "data_analysis",
+     "communication",
+     "problem_solving"
+    ],
+    "languages_required": [
+     "english"
+    ],
+    "experience_min_years": 3,
+    "salary": null,
+    "match": 64,
+    "description_excerpt": "Company: 3801 UOB Vietnam About UOB United Overseas Bank Limited (UOB) is a leading bank in Asia with a global network of more than 500 branches and offices in 19 countries and territories in Asia Pacific, Europe and North America. In Asia, we operate through our head office in Singapore and banking subsidiaries in China, Indonesia, Malaysia and Thailand, as well as branches and offices. Our history spans more than 80 years. Over this time, we have been guided by our values – Honorable, Enterprising, United and Committed. This means we always strive to do what is right, build for the future,…"
+   },
+   "missing_runs": 1
+  },
   "29adddb29011": {
    "job": {
     "id": "29adddb29011",
