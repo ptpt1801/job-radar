@@ -1,12 +1,5 @@
 [
  {
-  "run_at": "2026-11-29T16:32:17Z",
-  "total_open": 1651,
-  "sources": {
-   "workday": 894
-  }
- },
- {
   "run_at": "2026-11-29T19:40:54Z",
   "total_open": 1665,
   "sources": {
@@ -251,6 +244,13 @@
    "greenhouse": 43,
    "lever": 31,
    "ybox": 0
+  }
+ },
+ {
+  "run_at": "2026-12-07T00:03:35Z",
+  "total_open": 1937,
+  "sources": {
+   "workday": 0
   }
  }
 ]
