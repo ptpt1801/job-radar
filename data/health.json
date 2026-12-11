@@ -1,14 +1,14 @@
 {
- "run_at": "2026-12-11T03:12:44Z",
- "total_open": 2009,
- "new": 8,
- "closed": 20,
- "pending_missing": 27,
+ "run_at": "2026-12-11T13:00:14Z",
+ "total_open": 2020,
+ "new": 20,
+ "closed": 14,
+ "pending_missing": 22,
  "stale_hidden": 1,
  "stale_hidden_by_company": {
   "ecolab": 1
  },
- "merged_duplicates": 50,
+ "merged_duplicates": 45,
  "dropped": {
   "excluded_keyword": 54,
   "deadline_passed": 1
@@ -23,10 +23,10 @@
  "sources": {
   "workday": {
    "ok": true,
-   "jobs_found": 956,
-   "jobs_kept": 901,
+   "jobs_found": 962,
+   "jobs_kept": 907,
    "http_errors": 0,
-   "duration_s": 2207.5,
+   "duration_s": 2236.5,
    "companies": 65
   }
  },
@@ -36,7 +36,7 @@
    "adapter": "workday",
    "jobs_found": 9,
    "jobs_kept": 9,
-   "duration_s": 11.6,
+   "duration_s": 12.7,
    "error": null
   },
   "intel": {
@@ -44,31 +44,31 @@
    "adapter": "workday",
    "jobs_found": 12,
    "jobs_kept": 12,
-   "duration_s": 13.0,
+   "duration_s": 13.9,
    "error": null
   },
   "cisco": {
    "ok": true,
    "adapter": "workday",
-   "jobs_found": 15,
-   "jobs_kept": 15,
-   "duration_s": 30.5,
+   "jobs_found": 17,
+   "jobs_kept": 17,
+   "duration_s": 42.5,
    "error": null
   },
   "ge_vernova": {
    "ok": true,
    "adapter": "workday",
-   "jobs_found": 5,
-   "jobs_kept": 5,
-   "duration_s": 20.5,
+   "jobs_found": 7,
+   "jobs_kept": 7,
+   "duration_s": 27.5,
    "error": null
   },
   "baker_hughes": {
    "ok": true,
    "adapter": "workday",
-   "jobs_found": 15,
-   "jobs_kept": 15,
-   "duration_s": 21.6,
+   "jobs_found": 14,
+   "jobs_kept": 14,
+   "duration_s": 16.7,
    "error": null
   },
   "kimberly_clark": {
@@ -76,7 +76,7 @@
    "adapter": "workday",
    "jobs_found": 5,
    "jobs_kept": 5,
-   "duration_s": 35.5,
+   "duration_s": 30.3,
    "error": null
   },
   "three_m": {
@@ -84,7 +84,7 @@
    "adapter": "workday",
    "jobs_found": 8,
    "jobs_kept": 8,
-   "duration_s": 17.3,
+   "duration_s": 18.3,
    "error": null
   },
   "dow": {
@@ -92,7 +92,7 @@
    "adapter": "workday",
    "jobs_found": 3,
    "jobs_kept": 3,
-   "duration_s": 18.8,
+   "duration_s": 17.9,
    "error": null
   },
   "sanofi": {
@@ -100,7 +100,7 @@
    "adapter": "workday",
    "jobs_found": 4,
    "jobs_kept": 4,
-   "duration_s": 18.9,
+   "duration_s": 18.5,
    "error": null
   },
   "novartis": {
@@ -108,7 +108,7 @@
    "adapter": "workday",
    "jobs_found": 7,
    "jobs_kept": 7,
-   "duration_s": 19.3,
+   "duration_s": 18.3,
    "error": null
   },
   "gsk": {
@@ -116,15 +116,15 @@
    "adapter": "workday",
    "jobs_found": 10,
    "jobs_kept": 10,
-   "duration_s": 22.3,
+   "duration_s": 23.4,
    "error": null
   },
   "astrazeneca": {
    "ok": true,
    "adapter": "workday",
-   "jobs_found": 31,
-   "jobs_kept": 31,
-   "duration_s": 40.2,
+   "jobs_found": 32,
+   "jobs_kept": 32,
+   "duration_s": 48.9,
    "error": null
   },
   "philips": {
@@ -132,15 +132,15 @@
    "adapter": "workday",
    "jobs_found": 0,
    "jobs_kept": 0,
-   "duration_s": 13.3,
+   "duration_s": 14.1,
    "error": null
   },
   "maersk": {
    "ok": true,
    "adapter": "workday",
-   "jobs_found": 48,
-   "jobs_kept": 48,
-   "duration_s": 50.1,
+   "jobs_found": 43,
+   "jobs_kept": 43,
+   "duration_s": 41.7,
    "error": null
   },
   "mastercard": {
@@ -148,7 +148,7 @@
    "adapter": "workday",
    "jobs_found": 4,
    "jobs_kept": 4,
-   "duration_s": 23.5,
+   "duration_s": 18.5,
    "error": null
   },
   "medtronic": {
@@ -156,15 +156,15 @@
    "adapter": "workday",
    "jobs_found": 11,
    "jobs_kept": 11,
-   "duration_s": 20.5,
+   "duration_s": 17.6,
    "error": null
   },
   "pfizer": {
    "ok": true,
    "adapter": "workday",
-   "jobs_found": 14,
-   "jobs_kept": 14,
-   "duration_s": 17.2,
+   "jobs_found": 17,
+   "jobs_kept": 17,
+   "duration_s": 41.8,
    "error": null
   },
   "abbott": {
@@ -172,7 +172,7 @@
    "adapter": "workday",
    "jobs_found": 90,
    "jobs_kept": 36,
-   "duration_s": 328.1,
+   "duration_s": 327.1,
    "error": null
   },
   "hp": {
@@ -180,31 +180,31 @@
    "adapter": "workday",
    "jobs_found": 2,
    "jobs_kept": 2,
-   "duration_s": 18.5,
+   "duration_s": 17.9,
    "error": null
   },
   "marvell": {
    "ok": true,
    "adapter": "workday",
-   "jobs_found": 9,
-   "jobs_kept": 9,
-   "duration_s": 25.5,
+   "jobs_found": 8,
+   "jobs_kept": 8,
+   "duration_s": 23.2,
    "error": null
   },
   "nvidia": {
    "ok": true,
    "adapter": "workday",
-   "jobs_found": 27,
-   "jobs_kept": 27,
-   "duration_s": 59.7,
+   "jobs_found": 29,
+   "jobs_kept": 29,
+   "duration_s": 71.9,
    "error": null
   },
   "jabil": {
    "ok": true,
    "adapter": "workday",
-   "jobs_found": 79,
-   "jobs_kept": 79,
-   "duration_s": 61.2,
+   "jobs_found": 81,
+   "jobs_kept": 81,
+   "duration_s": 77.0,
    "error": null
   },
   "lego": {
@@ -212,7 +212,7 @@
    "adapter": "workday",
    "jobs_found": 7,
    "jobs_kept": 7,
-   "duration_s": 59.0,
+   "duration_s": 59.9,
    "error": null
   },
   "pwc": {
@@ -220,7 +220,7 @@
    "adapter": "workday",
    "jobs_found": 14,
    "jobs_kept": 14,
-   "duration_s": 17.8,
+   "duration_s": 18.9,
    "error": null
   },
   "pg": {
@@ -228,15 +228,15 @@
    "adapter": "workday",
    "jobs_found": 12,
    "jobs_kept": 12,
-   "duration_s": 18.3,
+   "duration_s": 18.4,
    "error": null
   },
   "jnj": {
    "ok": true,
    "adapter": "workday",
-   "jobs_found": 2,
-   "jobs_kept": 2,
-   "duration_s": 17.9,
+   "jobs_found": 3,
+   "jobs_kept": 3,
+   "duration_s": 23.2,
    "error": null
   },
   "abb": {
@@ -252,15 +252,15 @@
    "adapter": "workday",
    "jobs_found": 5,
    "jobs_kept": 5,
-   "duration_s": 20.3,
+   "duration_s": 22.1,
    "error": null
   },
   "manulife": {
    "ok": true,
    "adapter": "workday",
-   "jobs_found": 21,
-   "jobs_kept": 21,
-   "duration_s": 23.6,
+   "jobs_found": 22,
+   "jobs_kept": 22,
+   "duration_s": 30.2,
    "error": null
   },
   "citi": {
@@ -268,7 +268,7 @@
    "adapter": "workday",
    "jobs_found": 1,
    "jobs_kept": 1,
-   "duration_s": 18.2,
+   "duration_s": 17.4,
    "error": null
   },
   "msd": {
@@ -276,7 +276,7 @@
    "adapter": "workday",
    "jobs_found": 5,
    "jobs_kept": 5,
-   "duration_s": 17.8,
+   "duration_s": 16.6,
    "error": null
   },
   "baxter": {
@@ -284,7 +284,7 @@
    "adapter": "workday",
    "jobs_found": 2,
    "jobs_kept": 2,
-   "duration_s": 18.4,
+   "duration_s": 18.3,
    "error": null
   },
   "thermo_fisher": {
@@ -292,15 +292,15 @@
    "adapter": "workday",
    "jobs_found": 4,
    "jobs_kept": 4,
-   "duration_s": 17.3,
+   "duration_s": 18.1,
    "error": null
   },
   "vf": {
    "ok": true,
    "adapter": "workday",
-   "jobs_found": 47,
-   "jobs_kept": 47,
-   "duration_s": 64.7,
+   "jobs_found": 46,
+   "jobs_kept": 46,
+   "duration_s": 58.6,
    "error": null
   },
   "pvh": {
@@ -308,7 +308,7 @@
    "adapter": "workday",
    "jobs_found": 2,
    "jobs_kept": 2,
-   "duration_s": 18.4,
+   "duration_s": 18.2,
    "error": null
   },
   "ecolab": {
@@ -316,7 +316,7 @@
    "adapter": "workday",
    "jobs_found": 1,
    "jobs_kept": 1,
-   "duration_s": 18.6,
+   "duration_s": 18.1,
    "error": null
   },
   "visa": {
@@ -324,7 +324,7 @@
    "adapter": "workday",
    "jobs_found": 8,
    "jobs_kept": 8,
-   "duration_s": 18.2,
+   "duration_s": 18.0,
    "error": null
   },
   "workday": {
@@ -332,7 +332,7 @@
    "adapter": "workday",
    "jobs_found": 3,
    "jobs_kept": 3,
-   "duration_s": 21.6,
+   "duration_s": 21.4,
    "error": null
   },
   "bayer": {
@@ -340,7 +340,7 @@
    "adapter": "workday",
    "jobs_found": 8,
    "jobs_kept": 8,
-   "duration_s": 18.6,
+   "duration_s": 18.1,
    "error": null
   },
   "carrier": {
@@ -348,7 +348,7 @@
    "adapter": "workday",
    "jobs_found": 6,
    "jobs_kept": 5,
-   "duration_s": 29.0,
+   "duration_s": 17.2,
    "error": null
   },
   "air_liquide": {
@@ -356,7 +356,7 @@
    "adapter": "workday",
    "jobs_found": 7,
    "jobs_kept": 7,
-   "duration_s": 18.1,
+   "duration_s": 18.3,
    "error": null
   },
   "roche": {
@@ -364,15 +364,15 @@
    "adapter": "workday",
    "jobs_found": 7,
    "jobs_kept": 7,
-   "duration_s": 17.5,
+   "duration_s": 16.6,
    "error": null
   },
   "hitachi": {
    "ok": true,
    "adapter": "workday",
-   "jobs_found": 90,
-   "jobs_kept": 90,
-   "duration_s": 66.3,
+   "jobs_found": 89,
+   "jobs_kept": 89,
+   "duration_s": 66.5,
    "error": null
   },
   "fwd": {
@@ -380,7 +380,7 @@
    "adapter": "workday",
    "jobs_found": 6,
    "jobs_kept": 6,
-   "duration_s": 18.6,
+   "duration_s": 17.9,
    "error": null
   },
   "toll": {
@@ -388,15 +388,15 @@
    "adapter": "workday",
    "jobs_found": 18,
    "jobs_kept": 18,
-   "duration_s": 22.7,
+   "duration_s": 23.6,
    "error": null
   },
   "aurecon": {
    "ok": true,
    "adapter": "workday",
-   "jobs_found": 26,
-   "jobs_kept": 26,
-   "duration_s": 72.9,
+   "jobs_found": 24,
+   "jobs_kept": 24,
+   "duration_s": 66.1,
    "error": null
   },
   "uob": {
@@ -404,7 +404,7 @@
    "adapter": "workday",
    "jobs_found": 58,
    "jobs_kept": 58,
-   "duration_s": 214.6,
+   "duration_s": 212.4,
    "error": null
   },
   "damen": {
@@ -420,7 +420,7 @@
    "adapter": "workday",
    "jobs_found": 13,
    "jobs_kept": 13,
-   "duration_s": 18.6,
+   "duration_s": 18.8,
    "error": null
   },
   "concentrix": {
@@ -428,7 +428,7 @@
    "adapter": "workday",
    "jobs_found": 18,
    "jobs_kept": 18,
-   "duration_s": 24.9,
+   "duration_s": 25.9,
    "error": null
   },
   "vialto": {
@@ -436,7 +436,7 @@
    "adapter": "workday",
    "jobs_found": 3,
    "jobs_kept": 3,
-   "duration_s": 17.4,
+   "duration_s": 17.2,
    "error": null
   },
   "knight_frank": {
@@ -444,7 +444,7 @@
    "adapter": "workday",
    "jobs_found": 3,
    "jobs_kept": 3,
-   "duration_s": 17.2,
+   "duration_s": 18.3,
    "error": null
   },
   "pierre_fabre": {
@@ -452,7 +452,7 @@
    "adapter": "workday",
    "jobs_found": 3,
    "jobs_kept": 3,
-   "duration_s": 19.1,
+   "duration_s": 18.2,
    "error": null
   },
   "airbus": {
@@ -460,7 +460,7 @@
    "adapter": "workday",
    "jobs_found": 1,
    "jobs_kept": 1,
-   "duration_s": 19.4,
+   "duration_s": 18.5,
    "error": null
   },
   "jas": {
@@ -468,7 +468,7 @@
    "adapter": "workday",
    "jobs_found": 1,
    "jobs_kept": 1,
-   "duration_s": 17.4,
+   "duration_s": 18.1,
    "error": null
   },
   "galderma": {
@@ -476,7 +476,7 @@
    "adapter": "workday",
    "jobs_found": 0,
    "jobs_kept": 0,
-   "duration_s": 12.6,
+   "duration_s": 12.1,
    "error": null
   },
   "cushman_wakefield": {
@@ -484,7 +484,7 @@
    "adapter": "workday",
    "jobs_found": 7,
    "jobs_kept": 7,
-   "duration_s": 19.8,
+   "duration_s": 19.5,
    "error": null
   },
   "erm": {
@@ -492,7 +492,7 @@
    "adapter": "workday",
    "jobs_found": 2,
    "jobs_kept": 2,
-   "duration_s": 17.7,
+   "duration_s": 17.8,
    "error": null
   },
   "haleon": {
@@ -500,7 +500,7 @@
    "adapter": "workday",
    "jobs_found": 2,
    "jobs_kept": 2,
-   "duration_s": 17.9,
+   "duration_s": 18.3,
    "error": null
   },
   "rhenus": {
@@ -508,7 +508,7 @@
    "adapter": "workday",
    "jobs_found": 11,
    "jobs_kept": 11,
-   "duration_s": 18.2,
+   "duration_s": 17.8,
    "error": null
   },
   "michelin": {
@@ -516,7 +516,7 @@
    "adapter": "workday",
    "jobs_found": 8,
    "jobs_kept": 8,
-   "duration_s": 31.5,
+   "duration_s": 18.7,
    "error": null
   },
   "motorola_solutions": {
@@ -524,7 +524,7 @@
    "adapter": "workday",
    "jobs_found": 32,
    "jobs_kept": 32,
-   "duration_s": 111.3,
+   "duration_s": 112.1,
    "error": null
   },
   "bd": {
@@ -532,7 +532,7 @@
    "adapter": "workday",
    "jobs_found": 3,
    "jobs_kept": 3,
-   "duration_s": 22.1,
+   "duration_s": 17.8,
    "error": null
   },
   "mks": {
@@ -540,15 +540,15 @@
    "adapter": "workday",
    "jobs_found": 1,
    "jobs_kept": 1,
-   "duration_s": 26.2,
+   "duration_s": 18.1,
    "error": null
   },
   "rmit": {
    "ok": true,
    "adapter": "workday",
-   "jobs_found": 31,
-   "jobs_kept": 31,
-   "duration_s": 17.8,
+   "jobs_found": 34,
+   "jobs_kept": 34,
+   "duration_s": 32.6,
    "error": null
   }
  },
@@ -562,15 +562,15 @@
    "errors": 0
   },
   "cisco.wd5.myworkdayjobs.com": {
-   "requests": 6,
+   "requests": 8,
    "errors": 0
   },
   "gevernova.wd5.myworkdayjobs.com": {
-   "requests": 4,
+   "requests": 5,
    "errors": 0
   },
   "bakerhughes.wd5.myworkdayjobs.com": {
-   "requests": 4,
+   "requests": 3,
    "errors": 0
   },
   "kimberlyclark.wd1.myworkdayjobs.com": {
@@ -598,7 +598,7 @@
    "errors": 0
   },
   "astrazeneca.wd3.myworkdayjobs.com": {
-   "requests": 7,
+   "requests": 8,
    "errors": 0
   },
   "philips.wd3.myworkdayjobs.com": {
@@ -606,11 +606,11 @@
    "errors": 0
   },
   "maersk.wd3.myworkdayjobs.com": {
-   "requests": 9,
+   "requests": 7,
    "errors": 0
   },
   "mastercard.wd1.myworkdayjobs.com": {
-   "requests": 4,
+   "requests": 3,
    "errors": 0
   },
   "medtronic.wd1.myworkdayjobs.com": {
@@ -618,7 +618,7 @@
    "errors": 0
   },
   "pfizer.wd1.myworkdayjobs.com": {
-   "requests": 3,
+   "requests": 7,
    "errors": 0
   },
   "abbott.wd5.myworkdayjobs.com": {
@@ -629,16 +629,16 @@
    "requests": 3,
    "errors": 0
   },
-  "nvidia.wd5.myworkdayjobs.com": {
-   "requests": 10,
-   "errors": 0
-  },
   "marvell.wd1.myworkdayjobs.com": {
    "requests": 4,
    "errors": 0
   },
+  "nvidia.wd5.myworkdayjobs.com": {
+   "requests": 12,
+   "errors": 0
+  },
   "jabil.wd5.myworkdayjobs.com": {
-   "requests": 10,
+   "requests": 13,
    "errors": 0
   },
   "lego.wd103.myworkdayjobs.com": {
@@ -654,7 +654,7 @@
    "errors": 0
   },
   "jj.wd5.myworkdayjobs.com": {
-   "requests": 3,
+   "requests": 4,
    "errors": 0
   },
   "abb.wd3.myworkdayjobs.com": {
@@ -666,7 +666,7 @@
    "errors": 0
   },
   "manulife.wd3.myworkdayjobs.com": {
-   "requests": 4,
+   "requests": 5,
    "errors": 0
   },
   "citi.wd5.myworkdayjobs.com": {
@@ -686,7 +686,7 @@
    "errors": 0
   },
   "vfc.wd5.myworkdayjobs.com": {
-   "requests": 11,
+   "requests": 10,
    "errors": 0
   },
   "pvh.wd1.myworkdayjobs.com": {
@@ -710,7 +710,7 @@
    "errors": 0
   },
   "carrier.wd5.myworkdayjobs.com": {
-   "requests": 5,
+   "requests": 3,
    "errors": 0
   },
   "airliquidehr.wd3.myworkdayjobs.com": {
@@ -734,7 +734,7 @@
    "errors": 0
   },
   "aurecongroup.wd3.myworkdayjobs.com": {
-   "requests": 12,
+   "requests": 11,
    "errors": 0
   },
   "uobgroup.wd3.myworkdayjobs.com": {
@@ -810,7 +810,7 @@
    "errors": 0
   },
   "rmit.wd3.myworkdayjobs.com": {
-   "requests": 4,
+   "requests": 7,
    "errors": 0
   }
  },
