@@ -983,54 +983,6 @@
    },
    "missing_runs": 1
   },
-  "46494297f908": {
-   "job": {
-    "id": "46494297f908",
-    "source": "workday",
-    "source_job_id": "baker_hughes:R169686",
-    "company_id": "baker_hughes",
-    "company": "Baker Hughes",
-    "hq_country": "US",
-    "region": "americas",
-    "industry": "energy",
-    "title": "Lead Structural Analysis Engineer",
-    "url": "https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/VN-HO-CHI-MINH-285-CACH-MANG-THANG-TAM-STREET/Lead-Structural-Analysis-Engineer_R169686",
-    "lang": "en",
-    "city": "hcmc",
-    "address_raw": "VN-HO CHI MINH-285 CACH MANG THANG TAM STREET",
-    "work_mode": null,
-    "employment_type": "full_time",
-    "posted_at": "2026-11-17T00:00:00Z",
-    "posted_text": "Posted 23 Days Ago",
-    "deadline": null,
-    "first_seen_at": "2026-11-18T11:09:30Z",
-    "last_seen_at": "2026-12-11T03:12:44Z",
-    "closed_at": null,
-    "status": "open",
-    "content_hash": "586356b42094f9b5",
-    "level": "experienced",
-    "function": "engineering",
-    "skills": [
-     "english",
-     "excel",
-     "sap",
-     "data_analysis",
-     "procurement",
-     "presentation",
-     "communication",
-     "leadership",
-     "autocad"
-    ],
-    "languages_required": [
-     "english"
-    ],
-    "experience_min_years": 5,
-    "salary": null,
-    "match": 47,
-    "description_excerpt": "Do you enjoy working with cutting-edge technology? Would you like to help shape the future of our global energy? Join our Team! Become part of Baker Hughes Subsea Engineering division, where we apply cutting-edge technologies and robust engineering principles to transform offshore energy operations. Our team designs and delivers integrated subsea systems that support safe, efficient, and sustainable exploration and production of hydrocarbons in challenging environments. Partner with the best The Lead Structural Analysis Engineer, Manifold, Distribution and Connection, is responsible for…"
-   },
-   "missing_runs": 1
-  },
   "3c9481cb2d71": {
    "job": {
     "id": "3c9481cb2d71",

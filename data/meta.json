@@ -1,5 +1,5 @@
 {
- "last_run_at": "2026-12-12T00:20:28Z",
+ "last_run_at": "2026-12-12T09:30:17Z",
  "next_run_at": "2026-12-12T19:00:00Z",
  "cv_version": "2026-11",
  "has_profile": true,
@@ -10,7 +10,7 @@
  "companies_with_jobs": 125,
  "last_run": {
   "new": 0,
-  "closed": 0
+  "closed": 1
  },
- "rules_hash": "fe53952210a8"
+ "rules_hash": "40498f661801"
 }

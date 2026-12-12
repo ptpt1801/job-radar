@@ -1,9 +1,9 @@
 {
- "run_at": "2026-12-12T00:20:28Z",
+ "run_at": "2026-12-12T09:30:17Z",
  "total_open": 2036,
  "new": 0,
- "closed": 0,
- "pending_missing": 29,
+ "closed": 1,
+ "pending_missing": 28,
  "stale_hidden": 1,
  "stale_hidden_by_company": {
   "ecolab": 1
@@ -20,125 +20,799 @@
  "sources": {
   "workday": {
    "ok": false,
-   "jobs_found": 20,
-   "jobs_kept": 20,
+   "jobs_found": 40,
+   "jobs_kept": 40,
    "http_errors": 0,
-   "duration_s": 82.7,
-   "companies": 9
+   "duration_s": 1556.4,
+   "companies": 65
   }
  },
  "companies": {
   "nike": {
+   "ok": false,
+   "adapter": "workday",
+   "jobs_found": 0,
+   "jobs_kept": 0,
+   "duration_s": 135.7,
+   "error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+  },
+  "intel": {
+   "ok": false,
+   "adapter": "workday",
+   "jobs_found": 0,
+   "jobs_kept": 0,
+   "duration_s": 116.0,
+   "error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+  },
+  "cisco": {
+   "ok": false,
+   "adapter": "workday",
+   "jobs_found": 0,
+   "jobs_kept": 0,
+   "duration_s": 124.1,
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+  },
+  "ge_vernova": {
+   "ok": false,
+   "adapter": "workday",
+   "jobs_found": 0,
+   "jobs_kept": 0,
+   "duration_s": 125.0,
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+  },
+  "baker_hughes": {
    "ok": true,
    "adapter": "workday",
-   "jobs_found": 9,
-   "jobs_kept": 9,
-   "duration_s": 1.3,
+   "jobs_found": 14,
+   "jobs_kept": 14,
+   "duration_s": 118.3,
    "error": null
   },
-  "sanofi": {
-   "ok": true,
+  "kimberly_clark": {
+   "ok": false,
    "adapter": "workday",
-   "jobs_found": 4,
-   "jobs_kept": 4,
-   "duration_s": 1.9,
-   "error": null
+   "jobs_found": 0,
+   "jobs_kept": 0,
+   "duration_s": 124.1,
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+  },
+  "three_m": {
+   "ok": false,
+   "adapter": "workday",
+   "jobs_found": 0,
+   "jobs_kept": 0,
+   "duration_s": 8.3,
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+  },
+  "dow": {
+   "ok": false,
+   "adapter": "workday",
+   "jobs_found": 0,
+   "jobs_kept": 0,
+   "duration_s": 10.1,
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+  },
+  "sanofi": {
+   "ok": false,
+   "adapter": "workday",
+   "jobs_found": 0,
+   "jobs_kept": 0,
+   "duration_s": 5.8,
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+  },
+  "novartis": {
+   "ok": false,
+   "adapter": "workday",
+   "jobs_found": 0,
+   "jobs_kept": 0,
+   "duration_s": 6.6,
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+  },
+  "gsk": {
+   "ok": false,
+   "adapter": "workday",
+   "jobs_found": 0,
+   "jobs_kept": 0,
+   "duration_s": 7.9,
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+  },
+  "astrazeneca": {
+   "ok": false,
+   "adapter": "workday",
+   "jobs_found": 0,
+   "jobs_kept": 0,
+   "duration_s": 12.8,
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+  },
+  "philips": {
+   "ok": false,
+   "adapter": "workday",
+   "jobs_found": 0,
+   "jobs_kept": 0,
+   "duration_s": 12.2,
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+  },
+  "maersk": {
+   "ok": false,
+   "adapter": "workday",
+   "jobs_found": 0,
+   "jobs_kept": 0,
+   "duration_s": 16.9,
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+  },
+  "mastercard": {
+   "ok": false,
+   "adapter": "workday",
+   "jobs_found": 0,
+   "jobs_kept": 0,
+   "duration_s": 13.5,
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+  },
+  "medtronic": {
+   "ok": false,
+   "adapter": "workday",
+   "jobs_found": 0,
+   "jobs_kept": 0,
+   "duration_s": 13.6,
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
   },
   "pfizer": {
    "ok": false,
    "adapter": "workday",
    "jobs_found": 0,
-   "jobs_kept": null,
+   "jobs_kept": 0,
+   "duration_s": 13.1,
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+  },
+  "abbott": {
+   "ok": false,
+   "adapter": "workday",
+   "jobs_found": 0,
+   "jobs_kept": 0,
+   "duration_s": 39.1,
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+  },
+  "hp": {
+   "ok": false,
+   "adapter": "workday",
+   "jobs_found": 0,
+   "jobs_kept": 0,
+   "duration_s": 12.2,
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+  },
+  "marvell": {
+   "ok": false,
+   "adapter": "workday",
+   "jobs_found": 0,
+   "jobs_kept": 0,
+   "duration_s": 9.5,
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+  },
+  "nvidia": {
+   "ok": false,
+   "adapter": "workday",
+   "jobs_found": 0,
+   "jobs_kept": 0,
    "duration_s": 10.5,
-   "error": "HTTPError: 429 for https://pfizer.wd1.myworkdayjobs.com/wday/cxs/pfizer/PfizerCareers/jobs"
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+  },
+  "jabil": {
+   "ok": false,
+   "adapter": "workday",
+   "jobs_found": 0,
+   "jobs_kept": 0,
+   "duration_s": 28.9,
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+  },
+  "lego": {
+   "ok": true,
+   "adapter": "workday",
+   "jobs_found": 7,
+   "jobs_kept": 7,
+   "duration_s": 51.5,
+   "error": null
+  },
+  "pwc": {
+   "ok": false,
+   "adapter": "workday",
+   "jobs_found": 0,
+   "jobs_kept": 0,
+   "duration_s": 10.0,
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
   },
   "pg": {
    "ok": false,
    "adapter": "workday",
    "jobs_found": 0,
-   "jobs_kept": null,
-   "duration_s": 11.0,
-   "error": "HTTPError: 429 for https://pg.wd5.myworkdayjobs.com/wday/cxs/pg/1000/jobs"
+   "jobs_kept": 0,
+   "duration_s": 11.1,
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+  },
+  "jnj": {
+   "ok": false,
+   "adapter": "workday",
+   "jobs_found": 0,
+   "jobs_kept": 0,
+   "duration_s": 10.7,
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+  },
+  "abb": {
+   "ok": false,
+   "adapter": "workday",
+   "jobs_found": 0,
+   "jobs_kept": 0,
+   "duration_s": 13.5,
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+  },
+  "accenture": {
+   "ok": true,
+   "adapter": "workday",
+   "jobs_found": 5,
+   "jobs_kept": 5,
+   "duration_s": 23.8,
+   "error": null
+  },
+  "manulife": {
+   "ok": false,
+   "adapter": "workday",
+   "jobs_found": 0,
+   "jobs_kept": 0,
+   "duration_s": 15.3,
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+  },
+  "citi": {
+   "ok": false,
+   "adapter": "workday",
+   "jobs_found": 0,
+   "jobs_kept": 0,
+   "duration_s": 9.7,
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+  },
+  "msd": {
+   "ok": false,
+   "adapter": "workday",
+   "jobs_found": 0,
+   "jobs_kept": 0,
+   "duration_s": 9.2,
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+  },
+  "baxter": {
+   "ok": false,
+   "adapter": "workday",
+   "jobs_found": 0,
+   "jobs_kept": 0,
+   "duration_s": 11.8,
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
   },
   "thermo_fisher": {
    "ok": false,
    "adapter": "workday",
    "jobs_found": 0,
-   "jobs_kept": null,
-   "duration_s": 11.1,
-   "error": "HTTPError: 429 for https://thermofisher.wd5.myworkdayjobs.com/wday/cxs/thermofisher/ThermoFisherCareers/jobs"
+   "jobs_kept": 0,
+   "duration_s": 12.9,
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
   },
-  "air_liquide": {
+  "vf": {
+   "ok": false,
+   "adapter": "workday",
+   "jobs_found": 0,
+   "jobs_kept": 0,
+   "duration_s": 22.5,
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+  },
+  "pvh": {
+   "ok": false,
+   "adapter": "workday",
+   "jobs_found": 0,
+   "jobs_kept": 0,
+   "duration_s": 11.5,
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+  },
+  "ecolab": {
+   "ok": false,
+   "adapter": "workday",
+   "jobs_found": 0,
+   "jobs_kept": 0,
+   "duration_s": 9.3,
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+  },
+  "visa": {
+   "ok": false,
+   "adapter": "workday",
+   "jobs_found": 0,
+   "jobs_kept": 0,
+   "duration_s": 16.3,
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+  },
+  "workday": {
+   "ok": false,
+   "adapter": "workday",
+   "jobs_found": 0,
+   "jobs_kept": 0,
+   "duration_s": 11.7,
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+  },
+  "bayer": {
    "ok": true,
    "adapter": "workday",
-   "jobs_found": 7,
-   "jobs_kept": 7,
-   "duration_s": 12.8,
+   "jobs_found": 8,
+   "jobs_kept": 8,
+   "duration_s": 18.1,
    "error": null
+  },
+  "carrier": {
+   "ok": false,
+   "adapter": "workday",
+   "jobs_found": 0,
+   "jobs_kept": 0,
+   "duration_s": 13.1,
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+  },
+  "air_liquide": {
+   "ok": false,
+   "adapter": "workday",
+   "jobs_found": 0,
+   "jobs_kept": 0,
+   "duration_s": 11.8,
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+  },
+  "roche": {
+   "ok": false,
+   "adapter": "workday",
+   "jobs_found": 0,
+   "jobs_kept": 0,
+   "duration_s": 11.1,
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+  },
+  "hitachi": {
+   "ok": false,
+   "adapter": "workday",
+   "jobs_found": 0,
+   "jobs_kept": 0,
+   "duration_s": 12.2,
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+  },
+  "fwd": {
+   "ok": false,
+   "adapter": "workday",
+   "jobs_found": 0,
+   "jobs_kept": 0,
+   "duration_s": 13.0,
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+  },
+  "toll": {
+   "ok": false,
+   "adapter": "workday",
+   "jobs_found": 0,
+   "jobs_kept": 0,
+   "duration_s": 18.0,
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+  },
+  "aurecon": {
+   "ok": false,
+   "adapter": "workday",
+   "jobs_found": 0,
+   "jobs_kept": 0,
+   "duration_s": 12.0,
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+  },
+  "uob": {
+   "ok": false,
+   "adapter": "workday",
+   "jobs_found": 0,
+   "jobs_kept": 0,
+   "duration_s": 10.9,
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+  },
+  "damen": {
+   "ok": false,
+   "adapter": "workday",
+   "jobs_found": 0,
+   "jobs_kept": 0,
+   "duration_s": 12.1,
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
   },
   "jll": {
    "ok": false,
    "adapter": "workday",
    "jobs_found": 0,
-   "jobs_kept": null,
-   "duration_s": 11.1,
-   "error": "HTTPError: 429 for https://jll.wd1.myworkdayjobs.com/wday/cxs/jll/jllcareers/jobs"
+   "jobs_kept": 0,
+   "duration_s": 11.9,
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+  },
+  "concentrix": {
+   "ok": false,
+   "adapter": "workday",
+   "jobs_found": 0,
+   "jobs_kept": 0,
+   "duration_s": 12.0,
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+  },
+  "vialto": {
+   "ok": true,
+   "adapter": "workday",
+   "jobs_found": 3,
+   "jobs_kept": 3,
+   "duration_s": 16.9,
+   "error": null
+  },
+  "knight_frank": {
+   "ok": true,
+   "adapter": "workday",
+   "jobs_found": 3,
+   "jobs_kept": 3,
+   "duration_s": 18.0,
+   "error": null
+  },
+  "pierre_fabre": {
+   "ok": false,
+   "adapter": "workday",
+   "jobs_found": 0,
+   "jobs_kept": 0,
+   "duration_s": 11.9,
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+  },
+  "airbus": {
+   "ok": false,
+   "adapter": "workday",
+   "jobs_found": 0,
+   "jobs_kept": 0,
+   "duration_s": 13.1,
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+  },
+  "jas": {
+   "ok": false,
+   "adapter": "workday",
+   "jobs_found": 0,
+   "jobs_kept": 0,
+   "duration_s": 12.0,
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+  },
+  "galderma": {
+   "ok": false,
+   "adapter": "workday",
+   "jobs_found": 0,
+   "jobs_kept": 0,
+   "duration_s": 12.2,
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
   },
   "cushman_wakefield": {
    "ok": false,
    "adapter": "workday",
    "jobs_found": 0,
-   "jobs_kept": null,
-   "duration_s": 11.1,
-   "error": "HTTPError: 429 for https://cw.wd1.myworkdayjobs.com/wday/cxs/cw/External/jobs"
+   "jobs_kept": 0,
+   "duration_s": 11.9,
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+  },
+  "erm": {
+   "ok": false,
+   "adapter": "workday",
+   "jobs_found": 0,
+   "jobs_kept": 0,
+   "duration_s": 12.4,
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+  },
+  "haleon": {
+   "ok": false,
+   "adapter": "workday",
+   "jobs_found": 0,
+   "jobs_kept": 0,
+   "duration_s": 11.9,
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+  },
+  "rhenus": {
+   "ok": false,
+   "adapter": "workday",
+   "jobs_found": 0,
+   "jobs_kept": 0,
+   "duration_s": 12.0,
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+  },
+  "michelin": {
+   "ok": false,
+   "adapter": "workday",
+   "jobs_found": 0,
+   "jobs_kept": 0,
+   "duration_s": 12.4,
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+  },
+  "motorola_solutions": {
+   "ok": false,
+   "adapter": "workday",
+   "jobs_found": 0,
+   "jobs_kept": 0,
+   "duration_s": 13.1,
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+  },
+  "bd": {
+   "ok": false,
+   "adapter": "workday",
+   "jobs_found": 0,
+   "jobs_kept": 0,
+   "duration_s": 9.1,
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+  },
+  "mks": {
+   "ok": false,
+   "adapter": "workday",
+   "jobs_found": 0,
+   "jobs_kept": 0,
+   "duration_s": 8.9,
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
   },
   "rmit": {
    "ok": false,
    "adapter": "workday",
    "jobs_found": 0,
-   "jobs_kept": null,
-   "duration_s": 11.9,
-   "error": "HTTPError: 429 for https://rmit.wd3.myworkdayjobs.com/wday/cxs/rmit/RMIT_Careers/jobs"
+   "jobs_kept": 0,
+   "duration_s": 9.4,
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
   }
  },
  "hosts": {
   "nike.wd1.myworkdayjobs.com": {
    "requests": 5,
-   "errors": 2
-  },
-  "sanofi.wd3.myworkdayjobs.com": {
-   "requests": 7,
    "errors": 4
   },
+  "intel.wd1.myworkdayjobs.com": {
+   "requests": 5,
+   "errors": 4
+  },
+  "cisco.wd5.myworkdayjobs.com": {
+   "requests": 5,
+   "errors": 3
+  },
+  "gevernova.wd5.myworkdayjobs.com": {
+   "requests": 5,
+   "errors": 3
+  },
+  "bakerhughes.wd5.myworkdayjobs.com": {
+   "requests": 6,
+   "errors": 3
+  },
+  "kimberlyclark.wd1.myworkdayjobs.com": {
+   "requests": 3,
+   "errors": 2
+  },
+  "3m.wd1.myworkdayjobs.com": {
+   "requests": 2,
+   "errors": 0
+  },
+  "dow.wd1.myworkdayjobs.com": {
+   "requests": 2,
+   "errors": 0
+  },
+  "sanofi.wd3.myworkdayjobs.com": {
+   "requests": 2,
+   "errors": 0
+  },
+  "novartis.wd3.myworkdayjobs.com": {
+   "requests": 2,
+   "errors": 0
+  },
+  "gsk.wd5.myworkdayjobs.com": {
+   "requests": 2,
+   "errors": 0
+  },
+  "astrazeneca.wd3.myworkdayjobs.com": {
+   "requests": 2,
+   "errors": 0
+  },
+  "philips.wd3.myworkdayjobs.com": {
+   "requests": 2,
+   "errors": 0
+  },
+  "mastercard.wd1.myworkdayjobs.com": {
+   "requests": 2,
+   "errors": 0
+  },
+  "medtronic.wd1.myworkdayjobs.com": {
+   "requests": 2,
+   "errors": 0
+  },
+  "maersk.wd3.myworkdayjobs.com": {
+   "requests": 2,
+   "errors": 0
+  },
   "pfizer.wd1.myworkdayjobs.com": {
-   "requests": 7,
-   "errors": 6
+   "requests": 2,
+   "errors": 0
   },
-  "pg.wd5.myworkdayjobs.com": {
-   "requests": 7,
-   "errors": 6
+  "abbott.wd5.myworkdayjobs.com": {
+   "requests": 6,
+   "errors": 0
   },
-  "thermofisher.wd5.myworkdayjobs.com": {
-   "requests": 7,
-   "errors": 6
-  },
-  "airliquidehr.wd3.myworkdayjobs.com": {
+  "hp.wd5.myworkdayjobs.com": {
    "requests": 3,
    "errors": 0
   },
+  "marvell.wd1.myworkdayjobs.com": {
+   "requests": 2,
+   "errors": 0
+  },
+  "nvidia.wd5.myworkdayjobs.com": {
+   "requests": 2,
+   "errors": 0
+  },
+  "jabil.wd5.myworkdayjobs.com": {
+   "requests": 5,
+   "errors": 0
+  },
+  "lego.wd103.myworkdayjobs.com": {
+   "requests": 10,
+   "errors": 0
+  },
+  "pwc.wd3.myworkdayjobs.com": {
+   "requests": 2,
+   "errors": 0
+  },
+  "pg.wd5.myworkdayjobs.com": {
+   "requests": 2,
+   "errors": 0
+  },
+  "jj.wd5.myworkdayjobs.com": {
+   "requests": 2,
+   "errors": 0
+  },
+  "abb.wd3.myworkdayjobs.com": {
+   "requests": 2,
+   "errors": 0
+  },
+  "accenture.wd103.myworkdayjobs.com": {
+   "requests": 3,
+   "errors": 0
+  },
+  "manulife.wd3.myworkdayjobs.com": {
+   "requests": 2,
+   "errors": 0
+  },
+  "citi.wd5.myworkdayjobs.com": {
+   "requests": 2,
+   "errors": 0
+  },
+  "msd.wd5.myworkdayjobs.com": {
+   "requests": 2,
+   "errors": 0
+  },
+  "baxter.wd1.myworkdayjobs.com": {
+   "requests": 2,
+   "errors": 0
+  },
+  "thermofisher.wd5.myworkdayjobs.com": {
+   "requests": 2,
+   "errors": 0
+  },
+  "vfc.wd5.myworkdayjobs.com": {
+   "requests": 4,
+   "errors": 0
+  },
+  "pvh.wd1.myworkdayjobs.com": {
+   "requests": 2,
+   "errors": 0
+  },
+  "ecolab.wd1.myworkdayjobs.com": {
+   "requests": 2,
+   "errors": 0
+  },
+  "visa.wd5.myworkdayjobs.com": {
+   "requests": 3,
+   "errors": 0
+  },
+  "workday.wd5.myworkdayjobs.com": {
+   "requests": 2,
+   "errors": 0
+  },
+  "bayer.wd103.myworkdayjobs.com": {
+   "requests": 3,
+   "errors": 0
+  },
+  "carrier.wd5.myworkdayjobs.com": {
+   "requests": 2,
+   "errors": 0
+  },
+  "airliquidehr.wd3.myworkdayjobs.com": {
+   "requests": 2,
+   "errors": 0
+  },
+  "roche.wd3.myworkdayjobs.com": {
+   "requests": 2,
+   "errors": 0
+  },
+  "hitachi.wd1.myworkdayjobs.com": {
+   "requests": 2,
+   "errors": 0
+  },
+  "fwd.wd3.myworkdayjobs.com": {
+   "requests": 2,
+   "errors": 0
+  },
+  "tollgroup.wd5.myworkdayjobs.com": {
+   "requests": 3,
+   "errors": 0
+  },
+  "aurecongroup.wd3.myworkdayjobs.com": {
+   "requests": 2,
+   "errors": 0
+  },
+  "uobgroup.wd3.myworkdayjobs.com": {
+   "requests": 2,
+   "errors": 0
+  },
+  "damen.wd3.myworkdayjobs.com": {
+   "requests": 2,
+   "errors": 0
+  },
   "jll.wd1.myworkdayjobs.com": {
-   "requests": 7,
-   "errors": 6
+   "requests": 2,
+   "errors": 0
+  },
+  "cnx.wd1.myworkdayjobs.com": {
+   "requests": 2,
+   "errors": 0
+  },
+  "vialto.wd107.myworkdayjobs.com": {
+   "requests": 3,
+   "errors": 0
+  },
+  "knightfrank.wd103.myworkdayjobs.com": {
+   "requests": 3,
+   "errors": 0
+  },
+  "pierrefabre.wd3.myworkdayjobs.com": {
+   "requests": 2,
+   "errors": 0
+  },
+  "ag.wd3.myworkdayjobs.com": {
+   "requests": 2,
+   "errors": 0
+  },
+  "jas.wd1.myworkdayjobs.com": {
+   "requests": 2,
+   "errors": 0
+  },
+  "galderma.wd3.myworkdayjobs.com": {
+   "requests": 2,
+   "errors": 0
   },
   "cw.wd1.myworkdayjobs.com": {
-   "requests": 7,
-   "errors": 6
+   "requests": 2,
+   "errors": 0
+  },
+  "erm.wd3.myworkdayjobs.com": {
+   "requests": 2,
+   "errors": 0
+  },
+  "gsknch.wd3.myworkdayjobs.com": {
+   "requests": 2,
+   "errors": 0
+  },
+  "rhe.wd3.myworkdayjobs.com": {
+   "requests": 2,
+   "errors": 0
+  },
+  "michelinhr.wd3.myworkdayjobs.com": {
+   "requests": 2,
+   "errors": 0
+  },
+  "motorolasolutions.wd5.myworkdayjobs.com": {
+   "requests": 2,
+   "errors": 0
+  },
+  "bdx.wd1.myworkdayjobs.com": {
+   "requests": 2,
+   "errors": 0
+  },
+  "mksinst.wd1.myworkdayjobs.com": {
+   "requests": 2,
+   "errors": 0
   },
   "rmit.wd3.myworkdayjobs.com": {
-   "requests": 7,
-   "errors": 6
+   "requests": 2,
+   "errors": 0
   }
  },
  "ybox_rejected": [],
- "alerts": []
+ "alerts": [
+  "59/65 companies failed to fetch (e.g. nike, intel, cisco, ge_vernova, kimberly_clark)."
+ ]
 }
