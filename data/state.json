@@ -1,5 +1,177 @@
 {
  "pending": {
+  "9ae0896a853c": {
+   "job": {
+    "id": "9ae0896a853c",
+    "source": "workday",
+    "source_job_id": "pfizer:4968457",
+    "company_id": "pfizer",
+    "company": "Pfizer",
+    "hq_country": "US",
+    "region": "americas",
+    "industry": "pharma_medtech",
+    "title": "Strategic Healthcare Partner (VNVC - Hanoi/HCM/Danang)",
+    "url": "https://pfizer.wd1.myworkdayjobs.com/PfizerCareers/job/Viet-Nam---Hanoi/Strategic-Healthcare-Partner--Long-Chau---Hanoi-HCM-Danang-_4968457",
+    "lang": "en",
+    "city": "hanoi",
+    "address_raw": "VNM - Hanoi",
+    "work_mode": null,
+    "employment_type": "full_time",
+    "posted_at": "2026-11-25T00:00:00Z",
+    "posted_text": "Posted 10 Days Ago",
+    "deadline": null,
+    "first_seen_at": "2026-11-24T14:56:31Z",
+    "last_seen_at": "2026-12-11T13:00:14Z",
+    "closed_at": null,
+    "status": "open",
+    "content_hash": "2cf1f2850b1ad592",
+    "level": "experienced",
+    "function": "sales",
+    "skills": [
+     "english",
+     "crm",
+     "leadership"
+    ],
+    "languages_required": [
+     "english"
+    ],
+    "experience_min_years": null,
+    "salary": null,
+    "match": 55,
+    "description_excerpt": "We are looking for 3 Strategic Healthcare Partner (SHP) for VNVC: 01 in HCM, 01 in Hanoi, 01 in Da Nang. ROLE SUMMARY The SHP takes a holistic view of partnership with the prioritized healthcare institutions / systems to collaborate on initiatives that will meet the healthcare needs of the patients served by the institutions / systems and enable the availability of Pfizer medicines through commercial discussions/agreements. The SHP’s mindset is driven by customer-centricity and collaboration The SHP should be proficient at planning and executing an effective relationship strategy and…"
+   },
+   "missing_runs": 1
+  },
+  "5901a686bb3d": {
+   "job": {
+    "id": "5901a686bb3d",
+    "source": "workday",
+    "source_job_id": "pfizer:4968482",
+    "company_id": "pfizer",
+    "company": "Pfizer",
+    "hq_country": "US",
+    "region": "americas",
+    "industry": "pharma_medtech",
+    "title": "Strategic Healthcare Partner (Long Chau - Hanoi)",
+    "url": "https://pfizer.wd1.myworkdayjobs.com/PfizerCareers/job/Viet-Nam---Hanoi/Strategic-Healthcare-Partner--Long-Chau---Hanoi-_4968482-1",
+    "lang": "en",
+    "city": "hanoi",
+    "address_raw": "VNM - Hanoi",
+    "work_mode": null,
+    "employment_type": "full_time",
+    "posted_at": "2026-11-25T00:00:00Z",
+    "posted_text": "Posted 16 Days Ago",
+    "deadline": null,
+    "first_seen_at": "2026-11-24T14:56:31Z",
+    "last_seen_at": "2026-12-11T13:00:14Z",
+    "closed_at": null,
+    "status": "open",
+    "content_hash": "1c0e7a6edb0e5205",
+    "level": "experienced",
+    "function": "sales",
+    "skills": [
+     "english",
+     "crm",
+     "leadership"
+    ],
+    "languages_required": [
+     "english"
+    ],
+    "experience_min_years": null,
+    "salary": null,
+    "match": 55,
+    "description_excerpt": "We are looking for Strategic Healthcare Partner (SHP) for Long Chau based in Ha Noi. ROLE SUMMARY The SHP takes a holistic view of partnership with the prioritized healthcare institutions / systems to collaborate on initiatives that will meet the healthcare needs of the patients served by the institutions / systems and enable the availability of Pfizer medicines through commercial discussions/agreements. The SHP’s mindset is driven by customer-centricity and collaboration The SHP should be proficient at planning and executing an effective relationship strategy and building/ maintaining…"
+   },
+   "missing_runs": 1
+  },
+  "29adddb29011": {
+   "job": {
+    "id": "29adddb29011",
+    "source": "ybox",
+    "source_job_id": "ecolab:6b03e4904ceb710e11909bb1",
+    "company_id": "ecolab",
+    "company": "Ecolab",
+    "hq_country": "US",
+    "region": "americas",
+    "industry": "materials_chemicals",
+    "title": "Thực Tập Sinh Regulatory Affairs Part-time/Full-time 2026",
+    "url": "https://ybox.vn/tuyen-dung/hcm-cong-ty-ecolab-vietnam-tuyen-dung-thuc-tap-sinh-regulatory-affairs-part-timefull-time-2026-6b03e4904ceb710e11909bb1",
+    "lang": "vi",
+    "city": "hcmc",
+    "address_raw": "Há» ChÃ­ Minh, Há» ChÃ­ Minh",
+    "work_mode": null,
+    "employment_type": "internship",
+    "posted_at": "2026-11-23T00:00:00Z",
+    "posted_text": null,
+    "deadline": "2027-02-20",
+    "first_seen_at": "2026-11-23T19:50:40Z",
+    "last_seen_at": "2026-11-24T19:49:59Z",
+    "closed_at": null,
+    "status": "open",
+    "content_hash": "05f703435a5d7ab4",
+    "level": "internship",
+    "function": "legal",
+    "skills": [
+     "excel"
+    ],
+    "languages_required": [],
+    "experience_min_years": null,
+    "salary": null,
+    "match": 74,
+    "description_excerpt": "Ecolab lÃ táº­p ÄoÃ n Äa quá»c gia hÃ ng Äáº§u trong lÄ©nh vá»±c cung cáº¥p cÃ¡c giáº£i phÃ¡p vÃ dá»ch vá»¥ vá» nÆ°á»c, vá» sinh vÃ phÃ²ng ngá»«a nhiá» m khuáº©n, hoáº¡t Äá»ng táº¡i nhiá»u quá»c gia trÃªn tháº¿ giá»i. Vá»i sá»© má»nh âProtecting What's Vitalâ¢â, Ecolab Äá»ng hÃ nh cÃ¹ng cÃ¡c doanh nghiá»p trong nhiá»u lÄ©nh vá»±c nhÆ° thá»±c pháº©m, Äá» uá»ng, khÃ¡ch sáº¡n, nhÃ hÃ ng, sáº£n xuáº¥t cÃ´ng nghiá»p vÃ chÄm sÃ³c sá»©c khá»e, hÆ°á»ng Äáº¿n má»¥c tiÃªu nÃ¢ng cao hiá»u quáº£ váº­n hÃ nh vÃ phÃ¡t triá»n bá»n vá»¯ng. Táº¡i Ecolab Viá»t Nam, chÃºng…",
+    "benefits": [
+     "Trá»£ cáº¥p thá»±c táº­p hÃ ng thÃ¡ng theo chÃ­nh sÃ¡ch cá»§a cÃ´ng ty.",
+     "Linh hoáº¡t lÃ m viá»c táº¡i nhÃ (Work From Home) theo sá»± sáº¯p xáº¿p vÃ tÃ­nh cháº¥t cÃ´ng viá»c.",
+     "CÆ¡ há»i lÃ m viá»c trong mÃ´i trÆ°á»ng chuyÃªn nghiá»p, nÄng Äá»ng táº¡i táº­p ÄoÃ n Äa quá»c gia hÃ ng Ä…",
+     "ÄÆ°á»£c ÄÃ o táº¡o, hÆ°á»ng dáº«n trá»±c tiáº¿p bá»i Äá»i ngÅ© nhÃ¢n viÃªn giÃ u kinh nghiá»m.",
+     "CÃ³ cÆ¡ há»i tham gia cÃ¡c cÃ´ng viá»c thá»±c táº¿, tÃ­ch lÅ©y kiáº¿n thá»©c vÃ kinh nghiá»m trong lÄ©nh vá»±c Reg…"
+    ]
+   },
+   "missing_runs": 0,
+   "stale": true
+  },
+  "eecce87e7842": {
+   "job": {
+    "id": "eecce87e7842",
+    "source": "workday",
+    "source_job_id": "pfizer:4967663",
+    "company_id": "pfizer",
+    "company": "Pfizer",
+    "hq_country": "US",
+    "region": "americas",
+    "industry": "pharma_medtech",
+    "title": "Medical Science Liaison (Pediatric Vaccines - Ha Noi)",
+    "url": "https://pfizer.wd1.myworkdayjobs.com/PfizerCareers/job/Viet-Nam---Hanoi/Medical-Science-Liaison--Pediatric-Vaccines---Ha-Noi-_4967663",
+    "lang": "en",
+    "city": "hanoi",
+    "address_raw": "VNM - Hanoi",
+    "work_mode": null,
+    "employment_type": "full_time",
+    "posted_at": "2026-11-11T00:00:00Z",
+    "posted_text": "Posted 30 Days Ago",
+    "deadline": null,
+    "first_seen_at": "2026-11-18T11:09:30Z",
+    "last_seen_at": "2026-12-11T13:00:14Z",
+    "closed_at": null,
+    "status": "open",
+    "content_hash": "acedd1293729d58c",
+    "level": "experienced",
+    "function": "marketing",
+    "skills": [
+     "english",
+     "presentation",
+     "communication"
+    ],
+    "languages_required": [
+     "english"
+    ],
+    "experience_min_years": null,
+    "salary": null,
+    "match": 72,
+    "description_excerpt": "ROLE SUMMARY • Lead medical to medical communications in the field. This role considered as field based medical activities with at least 90% of time in customer interaction. • The Medical Science Liaison (MSL) is responsible for the development of KOL stakeholder strategy, execution of external medical engagement with designated portfolio within Vietnam. • The MSL is also responsible for quantifying field medical impact, serve as a conduit and resource for Medical Information and customer insights, providing requested information to HCPs as allowed by Pfizer guidance and sharing customer…"
+   },
+   "missing_runs": 1
+  },
   "e907503884f7": {
    "job": {
     "id": "e907503884f7",
@@ -720,50 +892,6 @@
     "salary": null,
     "match": 43,
     "description_excerpt": "JOB PURPOSE Based in Hanoi, the Manager - Maersk Ground Freight Business Development and Solutions is responsible for developing the full MGF portfolio in North Vietnam under one integrated product scope. The portfolio includes domestic transportation and cross-border ground transportation. The role is in business development, customer solution design , pricing, vendors network and commercial coordination. The position converts customer needs into competitive, operationally feasible and financially sustainable ground freight solutions, and manages opportunities from qualification through…"
-   },
-   "missing_runs": 1
-  },
-  "025a529878c8": {
-   "job": {
-    "id": "025a529878c8",
-    "source": "workday",
-    "source_job_id": "pfizer:4965347",
-    "company_id": "pfizer",
-    "company": "Pfizer",
-    "hq_country": "US",
-    "region": "americas",
-    "industry": "pharma_medtech",
-    "title": "Senior Health Representative (Oncology - South)",
-    "url": "https://pfizer.wd1.myworkdayjobs.com/PfizerCareers/job/Viet-Nam---Ho-Chi-Minh/Senior-Health-Representative--Oncology---South-_4965347",
-    "lang": "en",
-    "city": "hcmc",
-    "address_raw": "VNM - Ho Chi Minh",
-    "work_mode": null,
-    "employment_type": "full_time",
-    "posted_at": "2026-10-06T00:00:00Z",
-    "posted_text": "Posted 30+ Days Ago",
-    "deadline": null,
-    "first_seen_at": "2026-11-18T11:09:30Z",
-    "last_seen_at": "2026-12-11T03:12:44Z",
-    "closed_at": null,
-    "status": "open",
-    "content_hash": "774062f7f99015fe",
-    "level": "experienced",
-    "function": "sales",
-    "skills": [
-     "english",
-     "data_analysis",
-     "negotiation",
-     "communication",
-     "leadership"
-    ],
-    "languages_required": [
-     "english"
-    ],
-    "experience_min_years": 2,
-    "salary": null,
-    "match": 64,
-    "description_excerpt": "Job Description The Pfizer Health Representative will be the central contact in connecting customers within their accounts to therapies that advance wellness, prevention, treatments, and cures to the most feared diseases of our time. Central to the Health Representative’s role will be the introduction of a new & promoted medicines and innovative digital service that will help elevate Health Care Professionals’ patient care. The role is consultative; spanning Pfizer’s entire resource and product portfolio for their customer base and one that will result in long standing and truly valued…"
    },
    "missing_runs": 1
   },
