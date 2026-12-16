@@ -1,16 +1,5 @@
 [
  {
-  "run_at": "2026-12-06T19:41:04Z",
-  "total_open": 1938,
-  "sources": {
-   "smartrecruiters": 496,
-   "custom": 614,
-   "greenhouse": 43,
-   "lever": 31,
-   "ybox": 0
-  }
- },
- {
   "run_at": "2026-12-07T00:03:35Z",
   "total_open": 1937,
   "sources": {
@@ -247,6 +236,13 @@
    "greenhouse": 40,
    "lever": 30,
    "ybox": 0
+  }
+ },
+ {
+  "run_at": "2026-12-16T10:13:46Z",
+  "total_open": 2052,
+  "sources": {
+   "workday": 0
   }
  }
 ]
