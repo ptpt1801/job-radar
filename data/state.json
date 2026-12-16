@@ -1,5 +1,218 @@
 {
  "pending": {
+  "8b4e3a461446": {
+   "job": {
+    "id": "8b4e3a461446",
+    "source": "workday",
+    "source_job_id": "carrier:30223927",
+    "company_id": "carrier",
+    "company": "Carrier",
+    "hq_country": "US",
+    "region": "americas",
+    "industry": "industrial_automation",
+    "title": "Senior Service Engineer",
+    "url": "https://carrier.wd5.myworkdayjobs.com/jobs/job/VNM02-16th-Floor-Viet-Tower-1-Thai-Ha-Street-Trung-Liet-Ward-Dong-Da-District-Hanoi-City/Senior-Service-Engineer_30223927",
+    "lang": "en",
+    "city": "hanoi",
+    "address_raw": "VNM02: 16th Floor, Viet Tower, 1 Thai Ha Street, Trung Liet Ward, Dong Da District, Hanoi City",
+    "work_mode": null,
+    "employment_type": "full_time",
+    "posted_at": "2026-12-10T00:00:00Z",
+    "posted_text": "Posted 5 Days Ago",
+    "deadline": "2026-12-17",
+    "first_seen_at": "2026-12-10T09:30:14Z",
+    "last_seen_at": "2026-12-16T01:14:02Z",
+    "closed_at": null,
+    "status": "open",
+    "content_hash": "bf78a47035f951d6",
+    "level": "experienced",
+    "function": "engineering",
+    "skills": [
+     "english"
+    ],
+    "languages_required": [
+     "english"
+    ],
+    "experience_min_years": null,
+    "salary": null,
+    "match": 72,
+    "description_excerpt": "Provide technical and project execution support across Service, CML, SM, SC and SA,SR, ensuring timely technical response, effective coordination and smooth project handover/execution Key Responsibilities • Responsible for the execution of maintenance, repair, testing & commissioning (T&C), and warranty service works • Provide field technical support, site survey, troubleshooting and technical assessment when required. • Support technical clarification with customers, consultants, contractors and internal teams. • Coordinate technical matters among Sales, Service, factory/suppliers and…"
+   },
+   "missing_runs": 1
+  },
+  "90576e7da9b5": {
+   "job": {
+    "id": "90576e7da9b5",
+    "source": "workday",
+    "source_job_id": "roche:202612-130893",
+    "company_id": "roche",
+    "company": "Roche",
+    "hq_country": "CH",
+    "region": "europe",
+    "industry": "pharma_medtech",
+    "title": "Clinical Value Marketing Specialist (Field based)",
+    "url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Hanoi/Clinical-Value-Marketing-Specialist--Field-based-_202612-130893",
+    "lang": "en",
+    "city": "hanoi",
+    "address_raw": "Ha Noi - Field",
+    "work_mode": null,
+    "employment_type": "full_time",
+    "posted_at": "2026-12-02T00:00:00Z",
+    "posted_text": "Posted 13 Days Ago",
+    "deadline": null,
+    "first_seen_at": "2026-12-08T09:30:23Z",
+    "last_seen_at": "2026-12-16T01:14:02Z",
+    "closed_at": null,
+    "status": "open",
+    "content_hash": "0603be7a702c047b",
+    "level": "experienced",
+    "function": "marketing",
+    "skills": [
+     "english",
+     "negotiation",
+     "presentation",
+     "problem_solving"
+    ],
+    "languages_required": [
+     "english"
+    ],
+    "experience_min_years": 3,
+    "salary": null,
+    "match": 72,
+    "description_excerpt": "At Roche you can show up as yourself, embraced for the unique qualities you bring. Our culture encourages personal expression, open dialogue, and genuine connections, where you are valued, accepted and respected for who you are, allowing you to thrive both personally and professionally. This is how we aim to prevent, stop and cure diseases and ensure everyone has access to healthcare today and for generations to come. Join Roche, where every voice matters. The Position We advance science so that we all have more time with the people we love Your Opportunities • Regularly monitor sales…"
+   },
+   "missing_runs": 1
+  },
+  "d968ad67eea2": {
+   "job": {
+    "id": "d968ad67eea2",
+    "source": "workday",
+    "source_job_id": "astrazeneca:R-265289",
+    "company_id": "astrazeneca",
+    "company": "AstraZeneca",
+    "hq_country": "GB",
+    "region": "europe",
+    "industry": "pharma_medtech",
+    "title": "Account Specialist – Biologics – Hanoi",
+    "url": "https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/Vietnam---Hanoi/Account-Specialist---Biologics---Hanoi_R-265289-1",
+    "lang": "en",
+    "city": "hanoi",
+    "address_raw": "Vietnam - Hanoi",
+    "work_mode": null,
+    "employment_type": "full_time",
+    "posted_at": "2026-11-30T00:00:00Z",
+    "posted_text": "Posted 15 Days Ago",
+    "deadline": "2026-12-31",
+    "first_seen_at": "2026-11-30T08:05:45Z",
+    "last_seen_at": "2026-12-16T01:14:02Z",
+    "closed_at": null,
+    "status": "open",
+    "content_hash": "8ba5883962e3f167",
+    "level": "experienced",
+    "function": "engineering",
+    "skills": [
+     "english",
+     "negotiation"
+    ],
+    "languages_required": [
+     "english"
+    ],
+    "experience_min_years": 2,
+    "salary": null,
+    "match": 72,
+    "description_excerpt": "Account Specialist – Biologics – Hanoi About AstraZeneca and AstraZeneca Vietnam AstraZeneca AstraZeneca is a global, science-led, patient-focused biopharmaceutical company that focuses on the discovery, development and commercialization of prescription medicines for some of the world’s most serious diseases. But we’re more than one of the world’s leading pharmaceutical companies. We are on a journey to bring life-saving medicines to patients. Our role in contributing to decreasing mortality rates globally is clear – shaping the future by spotting a scientifically-led commercial opportunity…"
+   },
+   "missing_runs": 1
+  },
+  "dd803fb25120": {
+   "job": {
+    "id": "dd803fb25120",
+    "source": "workday",
+    "source_job_id": "hitachi:R0152759",
+    "company_id": "hitachi",
+    "company": "Hitachi",
+    "hq_country": "JP",
+    "region": "asia",
+    "industry": "industrial_automation",
+    "title": "Order to Cash (O2C / OTC) Accountant Specialist",
+    "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Ho-Chi-Minh-City-Ho-Chi-Minh-Vietnam/Order-to-Cash--O2C---OTC--Accountant-Specialist_R0152759",
+    "lang": "en",
+    "city": "hcmc",
+    "address_raw": "(DEAI DS) VN Ho Chi Minh City - Helios Building",
+    "work_mode": null,
+    "employment_type": "full_time",
+    "posted_at": "2026-11-25T00:00:00Z",
+    "posted_text": "Posted 20 Days Ago",
+    "deadline": null,
+    "first_seen_at": "2026-11-26T02:46:12Z",
+    "last_seen_at": "2026-12-16T01:14:02Z",
+    "closed_at": null,
+    "status": "open",
+    "content_hash": "1c86fb19de41228d",
+    "level": "experienced",
+    "function": "finance",
+    "skills": [
+     "english",
+     "excel",
+     "sap",
+     "ifrs_accounting",
+     "financial_analysis",
+     "digital_transformation"
+    ],
+    "languages_required": [
+     "english"
+    ],
+    "experience_min_years": 1,
+    "salary": null,
+    "match": 39,
+    "description_excerpt": "Function Finance Our Company We’re Hitachi Digital Services, a global digital solutions and transformation business with a bold vision of our world’s potential. We’re people-centric and here to power good. Every day, we future-proof urban spaces, conserve natural resources, protect rainforests, and save lives. This is a world where innovation, technology, and deep expertise come together to take our company and customers from what’s now to what’s next. We make it happen through the power of acceleration. Imagine the sheer breadth of talent it takes to bring a better tomorrow closer to today.…"
+   },
+   "missing_runs": 1
+  },
+  "dc24b9ed542d": {
+   "job": {
+    "id": "dc24b9ed542d",
+    "source": "workday",
+    "source_job_id": "gsk:450034",
+    "company_id": "gsk",
+    "company": "GSK",
+    "hq_country": "GB",
+    "region": "europe",
+    "industry": "pharma_medtech",
+    "title": "CVMD Brand Communication Manager - Hanoi",
+    "url": "https://gsk.wd5.myworkdayjobs.com/GSKCareers/job/Vietnam---Hanoi/CVMD-Brand-Communication-Manager---Hanoi_450034",
+    "lang": "en",
+    "city": "hanoi",
+    "address_raw": "Hanoi",
+    "work_mode": null,
+    "employment_type": "full_time",
+    "posted_at": "2026-10-20T00:00:00Z",
+    "posted_text": "Posted 30+ Days Ago",
+    "deadline": null,
+    "first_seen_at": "2026-11-18T11:09:30Z",
+    "last_seen_at": "2026-12-16T01:14:02Z",
+    "closed_at": null,
+    "status": "open",
+    "content_hash": "bd719a466856e059",
+    "level": "manager",
+    "function": "marketing",
+    "skills": [
+     "english",
+     "procurement",
+     "project_management",
+     "problem_solving"
+    ],
+    "languages_required": [
+     "english"
+    ],
+    "experience_min_years": 3,
+    "salary": null,
+    "match": 48,
+    "openings": 2,
+    "description_excerpt": "Location: Hanoi As CVMD Brand Communication Manager, you will partner with leading treatment doctors and key external experts in hospitals to drive advocacy and recommendations for adult vaccination in targeted populations. You will provide scientific consultation tailored to their needs, supporting the transition from treatment to prevention within the hospital ecosystem. Key Responsibilities 1. Scientific Engagement • Master and communicate the benefits of GSK’s adult vaccines, leveraging scientific knowledge in all interactions. • Continuously update your understanding of GSK’s…"
+   },
+   "missing_runs": 1
+  },
   "fa0147e15af5": {
    "job": {
     "id": "fa0147e15af5",
@@ -1579,329 +1792,6 @@
      "Flexible working options based around home and office locations, with flexible working patterns.",
      "Proactive wellbeing support through Unmind, a market-leading digital wellbeing platform, development courses for resi…"
     ]
-   },
-   "missing_runs": 1
-  },
-  "675c38f03b10": {
-   "job": {
-    "id": "675c38f03b10",
-    "source": "workday",
-    "source_job_id": "abb:JR00039262",
-    "company_id": "abb",
-    "company": "ABB",
-    "hq_country": "CH",
-    "region": "europe",
-    "industry": "industrial_automation",
-    "title": "Field Service Engineer",
-    "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Hanoi-Ha-Noi-Vietnam/Field-Service-Engineer_JR00039262-1",
-    "lang": "en",
-    "city": "hanoi",
-    "address_raw": "Hanoi, Ha Noi, Vietnam",
-    "work_mode": null,
-    "employment_type": "full_time",
-    "posted_at": "2026-12-02T00:00:00Z",
-    "posted_text": "Posted 13 Days Ago",
-    "deadline": "2026-12-16",
-    "first_seen_at": "2026-12-02T05:37:39Z",
-    "last_seen_at": "2026-12-15T08:53:25Z",
-    "closed_at": null,
-    "status": "open",
-    "content_hash": "31c05b72c4cd7a3a",
-    "level": "experienced",
-    "function": "engineering",
-    "skills": [
-     "english",
-     "problem_solving"
-    ],
-    "languages_required": [
-     "english",
-     "vietnamese"
-    ],
-    "experience_min_years": null,
-    "salary": null,
-    "match": 72,
-    "description_excerpt": "At ABB, we help industries run leaner and cleaner—and every person here makes that happen. You’ll be empowered to lead, supported to grow, and proud of the impact we create together. Join us and help run what runs the world. This position reports to: Service Operations Manager __ Your role and responsibilities In this role, you will deliver technical service and sales support activities for ABB Motion Service, with a primary focus on variable speed drives and associated automation solutions. You will work closely with customers across industrial segments to provide troubleshooting,…"
-   },
-   "missing_runs": 1
-  },
-  "21e28d4b7441": {
-   "job": {
-    "id": "21e28d4b7441",
-    "source": "workday",
-    "source_job_id": "rmit:JR52427",
-    "company_id": "rmit",
-    "company": "RMIT University Vietnam",
-    "hq_country": "AU",
-    "region": "oceania",
-    "industry": "education",
-    "title": "Coordinator, WIL & Internship",
-    "url": "https://rmit.wd3.myworkdayjobs.com/RMIT_Careers/job/Hanoi/Coordinator--WIL---Internship_JR52427",
-    "lang": "en",
-    "city": "hanoi",
-    "address_raw": "Hanoi Campus",
-    "work_mode": null,
-    "employment_type": "internship",
-    "posted_at": "2026-12-02T00:00:00Z",
-    "posted_text": "Posted 13 Days Ago",
-    "deadline": "2026-12-16",
-    "first_seen_at": "2026-12-02T13:53:43Z",
-    "last_seen_at": "2026-12-15T08:53:25Z",
-    "closed_at": null,
-    "status": "open",
-    "content_hash": "83fd1148859b222e",
-    "level": "internship",
-    "function": "operations",
-    "skills": [
-     "english",
-     "negotiation",
-     "leadership"
-    ],
-    "languages_required": [
-     "english",
-     "vietnamese"
-    ],
-    "experience_min_years": null,
-    "salary": null,
-    "match": 94,
-    "description_excerpt": "Overview: RMIT Vietnam is seeking a Coordinator, WIL & Internship serves as the key link between students, academic staff, and industry partners to deliver high-quality internship and work-integrated learning experiences. The role manages employer partnerships, student support, compliance processes, and program administration to enhance graduate employability and industry engagement. WHY JOIN RMIT VIETNAM? At RMIT Vietnam, international exposure meets real-world impact through strong industry and government collaboration. Working at RMIT means building a meaningful career while creating…",
-    "benefits": [
-     "Competitive remuneration VND package for Vietnamese candidates.",
-     "13th month Tet bonus",
-     "Private Health insurance for you and your family, plus Personal Accident Insurance"
-    ]
-   },
-   "missing_runs": 1
-  },
-  "99fd6c4e99c0": {
-   "job": {
-    "id": "99fd6c4e99c0",
-    "source": "workday",
-    "source_job_id": "abb:JR00054438",
-    "company_id": "abb",
-    "company": "ABB",
-    "hq_country": "CH",
-    "region": "europe",
-    "industry": "industrial_automation",
-    "title": "Marketing Communication Specialist (Outsourcing contract for Robotics Workshop: Hi-Tech Park HCM)",
-    "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Ho-Chi-Minh-City-Ph-Yn-Vietnam/Marketing-Communication-Specialist--Outsourcing-contract-for-Robotics-Workshop--Hi-Tech-Park-HCM-_JR00054438",
-    "lang": "en",
-    "city": "hcmc",
-    "address_raw": "Ho Chi Minh City, Viet Nam",
-    "work_mode": null,
-    "employment_type": "full_time",
-    "posted_at": "2026-11-27T00:00:00Z",
-    "posted_text": "Posted 15 Days Ago",
-    "deadline": "2026-12-15",
-    "first_seen_at": "2026-11-29T16:32:17Z",
-    "last_seen_at": "2026-12-15T08:53:25Z",
-    "closed_at": null,
-    "status": "open",
-    "content_hash": "d18c0ee5f61c32e4",
-    "level": "experienced",
-    "function": "marketing",
-    "skills": [
-     "english",
-     "logistics",
-     "crm",
-     "digital_marketing",
-     "stakeholder_management"
-    ],
-    "languages_required": [
-     "english"
-    ],
-    "experience_min_years": 5,
-    "salary": null,
-    "match": 54,
-    "description_excerpt": "At ABB, we help industries outrun - leaner and cleaner. Here, progress is an expectation - for you, your team, and the world. As a global market leader, we’ll give you what you need to make it happen. It won’t always be easy, growing takes grit. But at ABB, you’ll never run alone. Run what runs the world. This role sits within ABB's Robotics business, a leading global robotics company. We're entering an exciting new chapter as we’ve announced the plan for SoftBank Group to acquire ABB Robotics. SoftBank is a globally recognized technology group and investor/operator focused on AI, robotics,…"
-   },
-   "missing_runs": 1
-  },
-  "26e9bb02f6ea": {
-   "job": {
-    "id": "26e9bb02f6ea",
-    "source": "workday",
-    "source_job_id": "abb:JR00054429",
-    "company_id": "abb",
-    "company": "ABB",
-    "hq_country": "CH",
-    "region": "europe",
-    "industry": "industrial_automation",
-    "title": "Mechanical Solution Engineer (Contractor)",
-    "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Ho-Chi-Minh-City-Viet-Nam/Mechanical-Solution-Engineer--Contractor-_JR00054429",
-    "lang": "en",
-    "city": "hcmc",
-    "address_raw": "Ho Chi Minh City, Viet Nam",
-    "work_mode": null,
-    "employment_type": "full_time",
-    "posted_at": "2026-11-27T00:00:00Z",
-    "posted_text": "Posted 13 Days Ago",
-    "deadline": "2026-12-15",
-    "first_seen_at": "2026-11-29T16:32:17Z",
-    "last_seen_at": "2026-12-15T08:53:25Z",
-    "closed_at": null,
-    "status": "open",
-    "content_hash": "c3a81d741d271d8b",
-    "level": "experienced",
-    "function": "engineering",
-    "skills": [
-     "english",
-     "logistics",
-     "leadership",
-     "problem_solving"
-    ],
-    "languages_required": [
-     "english"
-    ],
-    "experience_min_years": null,
-    "salary": null,
-    "match": 64,
-    "description_excerpt": "At ABB, we help industries outrun - leaner and cleaner. Here, progress is an expectation - for you, your team, and the world. As a global market leader, we’ll give you what you need to make it happen. It won’t always be easy, growing takes grit. But at ABB, you’ll never run alone. Run what runs the world. This role sits within ABB's Robotics business, a leading global robotics company. We're entering an exciting new chapter as we’ve announced the plan for SoftBank Group to acquire ABB Robotics. SoftBank is a globally recognized technology group and investor/operator focused on AI, robotics,…"
-   },
-   "missing_runs": 1
-  },
-  "1eb640ddd80f": {
-   "job": {
-    "id": "1eb640ddd80f",
-    "source": "workday",
-    "source_job_id": "abb:JR00051975",
-    "company_id": "abb",
-    "company": "ABB",
-    "hq_country": "CH",
-    "region": "europe",
-    "industry": "industrial_automation",
-    "title": "Technical Intern (Robotics Workshop Yen Phong Bac Ninh)",
-    "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Bac-Ninh-Bac-Ninh-Vietnam/Technical-Intern-2_JR00051975",
-    "lang": "en",
-    "city": "bac_ninh",
-    "address_raw": "Bac Ninh, Bac Ninh, Vietnam",
-    "work_mode": null,
-    "employment_type": "internship",
-    "posted_at": "2026-11-27T00:00:00Z",
-    "posted_text": "Posted 6 Days Ago",
-    "deadline": "2026-12-15",
-    "first_seen_at": "2026-12-02T05:37:39Z",
-    "last_seen_at": "2026-12-15T08:53:25Z",
-    "closed_at": null,
-    "status": "open",
-    "content_hash": "dbd618efc2d304fc",
-    "level": "internship",
-    "function": "other",
-    "skills": [
-     "english",
-     "data_analysis",
-     "logistics"
-    ],
-    "languages_required": [
-     "english"
-    ],
-    "experience_min_years": null,
-    "salary": null,
-    "match": 74,
-    "description_excerpt": "At ABB, we help industries outrun - leaner and cleaner. Here, progress is an expectation - for you, your team, and the world. As a global market leader, we’ll give you what you need to make it happen. It won’t always be easy, growing takes grit. But at ABB, you’ll never run alone. Run what runs the world. This role sits within ABB's Robotics business, a leading global robotics company. We're entering an exciting new chapter as we’ve announced the plan for SoftBank Group to acquire ABB Robotics. SoftBank is a globally recognized technology group and investor/operator focused on AI, robotics,…",
-    "benefits": [
-     "Opportunity to work with great colleagues and have a work-life balance",
-     "Meal allowance & transportation provided and other benefits",
-     "Opportunity to work and learn in a dynamic and professional global working environment",
-     "On-the-job training on the latest power and automation technologies",
-     "Mentoring from experienced supervisors and specialists",
-     "Importance of good business ethics and code of conduct early in your professional life"
-    ]
-   },
-   "missing_runs": 1
-  },
-  "74d1f67d1497": {
-   "job": {
-    "id": "74d1f67d1497",
-    "source": "workday",
-    "source_job_id": "rmit:JR50642",
-    "company_id": "rmit",
-    "company": "RMIT University Vietnam",
-    "hq_country": "AU",
-    "region": "oceania",
-    "industry": "education",
-    "title": "Technology Vendor & Asset Coordinator",
-    "url": "https://rmit.wd3.myworkdayjobs.com/RMIT_Careers/job/Ho-Chi-Minh-City/Technology-Vendor---Asset-Coordinator_JR50642",
-    "lang": "en",
-    "city": "hcmc",
-    "address_raw": "Saigon South Campus",
-    "work_mode": null,
-    "employment_type": "full_time",
-    "posted_at": "2026-11-25T00:00:00Z",
-    "posted_text": "Posted 20 Days Ago",
-    "deadline": "2026-12-16",
-    "first_seen_at": "2026-12-02T05:37:39Z",
-    "last_seen_at": "2026-12-15T08:53:25Z",
-    "closed_at": null,
-    "status": "open",
-    "content_hash": "b4e5b6a6e81955c0",
-    "level": "experienced",
-    "function": "operations",
-    "skills": [
-     "english",
-     "power_bi",
-     "data_analysis",
-     "procurement",
-     "negotiation",
-     "financial_analysis",
-     "leadership"
-    ],
-    "languages_required": [
-     "english",
-     "vietnamese"
-    ],
-    "experience_min_years": 4,
-    "salary": null,
-    "match": 55,
-    "description_excerpt": "Overview: RMIT Vietnam is seeking a Technology Vendor & Asset Coordinator oversees the full lifecycle of IT assets, ensuring accurate asset tracking, inventory control, compliance, and operational readiness across the organization. The role also coordinates technology vendors and service providers, monitoring performance, supporting procurement and contract activities, and driving continuous service improvement through data analysis and stakeholder collaboration. WHY JOIN RMIT VIETNAM? At RMIT Vietnam, international exposure meets real-world impact through strong industry and government…",
-    "benefits": [
-     "Competitive remuneration VND package for Vietnamese candidates.",
-     "13th month Tet bonus",
-     "Private Health insurance for you and your family, plus Personal Accident Insurance"
-    ]
-   },
-   "missing_runs": 1
-  },
-  "07dcc5b2e2d4": {
-   "job": {
-    "id": "07dcc5b2e2d4",
-    "source": "workday",
-    "source_job_id": "jabil:J2464792",
-    "company_id": "jabil",
-    "company": "Jabil",
-    "hq_country": "US",
-    "region": "americas",
-    "industry": "technology",
-    "title": "Industrial Engineer",
-    "url": "https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/Ho-Chi-Minh-City/Industrial-Engineer_J2464792-1",
-    "lang": "en",
-    "city": "hcmc",
-    "address_raw": "VNM - Ho Chi Minh City",
-    "work_mode": null,
-    "employment_type": "full_time",
-    "posted_at": "2026-11-25T00:00:00Z",
-    "posted_text": "Posted 20 Days Ago",
-    "deadline": null,
-    "first_seen_at": "2026-11-26T02:46:12Z",
-    "last_seen_at": "2026-12-15T08:53:25Z",
-    "closed_at": null,
-    "status": "open",
-    "content_hash": "a4fcc5ff18de0024",
-    "level": "experienced",
-    "function": "engineering",
-    "skills": [
-     "english",
-     "excel",
-     "data_analysis",
-     "communication",
-     "autocad"
-    ],
-    "languages_required": [
-     "english"
-    ],
-    "experience_min_years": null,
-    "salary": null,
-    "match": 54,
-    "description_excerpt": "At Jabil (NYSE: JBL), we are proud to be a trusted partner for the world's top brands, offering comprehensive engineering, supply chain, and manufacturing solutions. With 60 years of experience across industries and a vast network of over 100 sites worldwide, Jabil combines global reach with local expertise to deliver both scalable and customized solutions. Our commitment extends beyond business success as we strive to build sustainable processes that minimize environmental impact and foster vibrant and diverse communities around the globe. JOB SUMMARY Industrial Engineer I will support the…"
    },
    "missing_runs": 1
   }
