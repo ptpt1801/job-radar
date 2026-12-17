@@ -1,69 +1,70 @@
 {
- "generated_at": "2026-12-16T15:30:16Z",
- "total_open": 2073,
- "new_7d": 254,
+ "generated_at": "2026-12-17T00:39:48Z",
+ "total_open": 2076,
+ "new_7d": 222,
  "with_salary_pct": 0.1,
- "match_ge70": 384,
- "companies": 121,
+ "match_ge70": 387,
+ "companies": 122,
  "by_source": {
   "workday": 877,
-  "custom": 662,
-  "smartrecruiters": 464,
+  "custom": 670,
+  "smartrecruiters": 457,
   "greenhouse": 40,
-  "lever": 30
+  "lever": 30,
+  "ybox": 2
  },
  "by_city": {
-  "hcmc": 1144,
-  "hanoi": 312,
+  "hcmc": 1142,
+  "hanoi": 315,
   "other_vn": 228,
   "dong_nai": 151,
-  "binh_duong": 85,
-  "hai_phong": 74,
+  "binh_duong": 86,
+  "hai_phong": 75,
   "bac_ninh": 57,
   "da_nang": 22
  },
  "by_level": {
-  "experienced": 1428,
-  "manager": 435,
-  "internship": 160,
+  "experienced": 1433,
+  "manager": 437,
+  "internship": 156,
   "graduate": 50
  },
  "by_function": {
-  "engineering": 709,
-  "sales": 288,
-  "it": 226,
-  "other": 170,
-  "supply_chain": 154,
-  "finance": 152,
-  "operations": 151,
+  "engineering": 712,
+  "sales": 286,
+  "it": 225,
+  "other": 174,
+  "supply_chain": 156,
+  "operations": 152,
+  "finance": 151,
   "business": 82,
-  "marketing": 64,
+  "marketing": 63,
   "legal": 39,
-  "hr": 38
+  "hr": 36
  },
  "by_industry": {
-  "technology": 551,
-  "automotive": 246,
-  "consulting_finance": 244,
-  "pharma_medtech": 190,
+  "technology": 547,
+  "consulting_finance": 245,
+  "automotive": 244,
+  "pharma_medtech": 189,
   "industrial_automation": 173,
-  "logistics": 166,
-  "testing_inspection": 152,
-  "hospitality": 126,
+  "logistics": 167,
+  "testing_inspection": 160,
+  "hospitality": 127,
   "materials_chemicals": 58,
   "fashion_sports": 53,
-  "energy": 40,
+  "energy": 39,
   "nonfood_consumer": 38,
   "education": 36
  },
  "by_hq_country": {
-  "US": 711,
-  "DE": 369,
-  "FR": 220,
-  "CH": 175,
+  "US": 714,
+  "DE": 366,
+  "FR": 223,
+  "CH": 174,
   "GB": 141,
   "SG": 117,
-  "JP": 90,
+  "JP": 91,
   "AU": 73,
   "DK": 59,
   "NL": 46,
@@ -78,141 +79,142 @@
  "by_company": {
   "Bosch": 220,
   "Coherent Corp.": 138,
-  "Accor": 126,
+  "Accor": 127,
   "SGS": 113,
   "Hitachi": 89,
   "Jabil": 85,
   "UOB": 55,
-  "Grab": 53,
+  "Grab": 52,
   "DHL Group": 50,
   "Maersk": 45,
-  "Avery Dennison": 43,
+  "Avery Dennison": 42,
   "EY Vietnam": 41,
   "VF Corporation": 40,
+  "Bureau Veritas": 39,
   "Synopsys": 37,
   "RMIT University Vietnam": 36,
-  "Abbott": 35,
   "Damen Shipyards": 35,
-  "Bureau Veritas": 31,
+  "Abbott": 35,
   "AstraZeneca": 29,
   "Motorola Solutions": 27,
   "NVIDIA": 26,
   "Manulife": 24,
-  "Qualcomm": 21,
-  "Infineon": 20,
-  "Aurecon": 19,
+  "Qualcomm": 23,
+  "Infineon": 21,
   "OPSWAT": 19,
+  "Aurecon": 19,
   "Toll Group": 18,
-  "Schneider Electric": 18,
-  "Concentrix": 17,
+  "Schneider Electric": 17,
   "Axon": 17,
-  "Endava": 16,
+  "Concentrix": 17,
   "Siemens": 16,
+  "Endava": 16,
   "Standard Chartered": 16,
-  "PwC Vietnam": 15,
-  "DKSH": 15,
   "Kuehne+Nagel": 15,
-  "Cisco": 13,
-  "Baker Hughes": 13,
+  "DKSH": 15,
+  "PwC Vietnam": 15,
   "Procter & Gamble": 13,
+  "Cisco": 13,
   "JLL": 13,
-  "Intel": 12,
+  "Baker Hughes": 13,
+  "Boehringer Ingelheim": 12,
   "GSK": 12,
   "Pfizer": 12,
-  "Mercedes-Benz": 12,
-  "Boehringer Ingelheim": 12,
+  "Intel": 12,
+  "KPMG Vietnam": 11,
+  "L'Oréal": 11,
   "ABB": 11,
   "Rhenus Logistics": 11,
-  "L'Oréal": 11,
-  "KPMG Vietnam": 11,
-  "Medtronic": 10,
   "GeoComply": 10,
-  "GE Vernova": 9,
+  "Medtronic": 10,
   "Expeditors": 9,
   "cargo-partner": 9,
-  "Nike": 8,
-  "3M": 8,
+  "Mercedes-Benz": 9,
+  "GE Vernova": 9,
   "LEGO Group": 8,
   "Visa": 8,
   "Cushman & Wakefield": 8,
+  "Nike": 8,
+  "3M": 8,
   "Michelin": 8,
-  "Novartis": 7,
-  "Marvell": 7,
   "Bayer": 7,
+  "Marvell": 7,
   "Air Liquide": 7,
-  "Merck KGaA (Merck Healthcare)": 7,
-  "MSD": 6,
-  "Servier": 6,
+  "Novartis": 7,
   "Schaeffler": 6,
+  "Servier": 6,
   "DEKRA": 6,
   "Ajax Systems": 6,
+  "Merck KGaA (Merck Healthcare)": 6,
+  "Mapletree": 6,
+  "MSD": 6,
+  "Novo Nordisk": 5,
+  "Arista Networks": 5,
   "Mastercard": 5,
-  "Accenture": 5,
   "Carrier": 5,
   "FWD Insurance": 5,
-  "Arista Networks": 5,
-  "Gameloft": 5,
-  "Mapletree": 5,
-  "Novo Nordisk": 5,
+  "Accenture": 5,
+  "Flexport": 4,
+  "Thornton Tomasetti": 4,
+  "UPS": 4,
   "Sanofi": 4,
   "Roche": 4,
-  "UPS": 4,
-  "Flexport": 4,
-  "ELCA": 4,
-  "Thornton Tomasetti": 4,
+  "Schindler": 3,
+  "ELCA": 3,
+  "Endress+Hauser": 3,
+  "Brooks Running": 3,
+  "Insider": 3,
+  "Haleon": 3,
   "Kimberly-Clark": 3,
-  "Dow": 3,
+  "Pierre Fabre": 3,
+  "BD (Becton Dickinson)": 3,
   "Thermo Fisher Scientific": 3,
+  "Dow": 3,
   "Workday": 3,
   "Vialto Partners": 3,
   "Knight Frank": 3,
-  "Pierre Fabre": 3,
-  "Haleon": 3,
-  "BD (Becton Dickinson)": 3,
-  "Endress+Hauser": 3,
-  "Brooks Running": 3,
-  "Schindler": 3,
-  "Insider": 3,
-  "HP Inc.": 2,
-  "Johnson & Johnson": 2,
+  "Nokia": 2,
+  "Boston Scientific": 2,
+  "Corning": 2,
+  "GE HealthCare": 2,
   "Citi": 2,
+  "Johnson & Johnson": 2,
   "Baxter": 2,
+  "HP Inc.": 2,
   "PVH": 2,
   "ERM": 2,
-  "Boston Scientific": 2,
-  "GE HealthCare": 2,
-  "Corning": 2,
-  "Nokia": 2,
-  "Ecolab": 1,
-  "Airbus": 1,
-  "JAS Worldwide": 1,
-  "MKS Instruments (Atotech)": 1,
+  "Ecolab": 2,
+  "Microsoft": 1,
+  "Danfoss": 1,
   "Gradion": 1,
+  "Vantive": 1,
+  "KUKA": 1,
+  "DNV": 1,
   "Astellas": 1,
   "LRQA": 1,
-  "KUKA": 1,
-  "Microsoft": 1,
-  "Vantive": 1,
-  "ShopBack": 1,
   "Sherwin-Williams": 1,
-  "DNV": 1,
-  "Danfoss": 1
+  "Lineage (cold-chain logistics)": 1,
+  "ShopBack": 1,
+  "MKS Instruments (Atotech)": 1,
+  "Airbus": 1,
+  "JAS Worldwide": 1,
+  "Honda": 1
  },
  "top_skills": {
-  "english": 1992,
-  "data_analysis": 628,
-  "communication": 627,
+  "english": 1993,
+  "data_analysis": 627,
+  "communication": 624,
   "problem_solving": 595,
-  "leadership": 547,
-  "excel": 539,
-  "logistics": 366,
-  "project_management": 324,
-  "presentation": 287,
-  "negotiation": 281,
-  "procurement": 246,
+  "leadership": 546,
+  "excel": 538,
+  "logistics": 365,
+  "project_management": 325,
+  "presentation": 289,
+  "negotiation": 280,
+  "procurement": 247,
   "python": 229,
-  "quality_management": 194,
-  "stakeholder_management": 177,
+  "quality_management": 193,
+  "stakeholder_management": 176,
   "sap": 146
  },
  "weekly_new": {
@@ -224,62 +226,92 @@
   "2026-07-27": 17,
   "2026-08-03": 16,
   "2026-08-10": 28,
-  "2026-08-17": 40,
+  "2026-08-17": 41,
   "2026-08-24": 37,
   "2026-08-31": 32,
-  "2026-09-07": 54,
-  "2026-09-14": 72,
-  "2026-09-21": 69,
+  "2026-09-07": 56,
+  "2026-09-14": 73,
+  "2026-09-21": 70,
   "2026-09-28": 72,
-  "2026-10-05": 92,
+  "2026-10-05": 93,
   "2026-10-12": 102,
-  "2026-10-19": 123,
-  "2026-10-26": 135,
-  "2026-11-02": 176,
-  "2026-11-09": 197,
-  "2026-11-16": 215,
-  "2026-11-23": 181,
-  "2026-11-30": 264,
-  "2026-12-07": 247,
-  "2026-12-14": 140
+  "2026-10-19": 122,
+  "2026-10-26": 137,
+  "2026-11-02": 179,
+  "2026-11-09": 198,
+  "2026-11-16": 211,
+  "2026-11-23": 184,
+  "2026-11-30": 267,
+  "2026-12-07": 251,
+  "2026-12-14": 144
  },
  "match_hist": {
   "0": 1,
   "10": 16,
   "20": 25,
   "30": 209,
-  "40": 306,
-  "50": 494,
-  "60": 638,
-  "70": 310,
-  "80": 63,
-  "90": 11
+  "40": 304,
+  "50": 495,
+  "60": 639,
+  "70": 313,
+  "80": 62,
+  "90": 12
  },
  "heatmap": [
   {
-   "function": "supply_chain",
+   "function": "it",
    "level": "experienced",
-   "n": 102
+   "n": 166
+  },
+  {
+   "function": "engineering",
+   "level": "internship",
+   "n": 53
+  },
+  {
+   "function": "operations",
+   "level": "internship",
+   "n": 12
+  },
+  {
+   "function": "engineering",
+   "level": "experienced",
+   "n": 556
+  },
+  {
+   "function": "finance",
+   "level": "experienced",
+   "n": 92
+  },
+  {
+   "function": "business",
+   "level": "experienced",
+   "n": 56
   },
   {
    "function": "it",
-   "level": "experienced",
-   "n": 167
+   "level": "internship",
+   "n": 36
   },
   {
    "function": "engineering",
-   "level": "manager",
-   "n": 77
+   "level": "graduate",
+   "n": 25
   },
   {
-   "function": "engineering",
-   "level": "experienced",
-   "n": 552
+   "function": "sales",
+   "level": "internship",
+   "n": 10
   },
   {
-   "function": "supply_chain",
-   "level": "manager",
-   "n": 40
+   "function": "hr",
+   "level": "internship",
+   "n": 7
+  },
+  {
+   "function": "business",
+   "level": "internship",
+   "n": 4
   },
   {
    "function": "sales",
@@ -288,103 +320,8 @@
   },
   {
    "function": "operations",
-   "level": "manager",
-   "n": 25
-  },
-  {
-   "function": "finance",
    "level": "experienced",
-   "n": 93
-  },
-  {
-   "function": "engineering",
-   "level": "internship",
-   "n": 55
-  },
-  {
-   "function": "operations",
-   "level": "experienced",
-   "n": 109
-  },
-  {
-   "function": "legal",
-   "level": "experienced",
-   "n": 25
-  },
-  {
-   "function": "sales",
-   "level": "experienced",
-   "n": 163
-  },
-  {
-   "function": "other",
-   "level": "experienced",
-   "n": 118
-  },
-  {
-   "function": "marketing",
-   "level": "manager",
-   "n": 34
-  },
-  {
-   "function": "other",
-   "level": "manager",
-   "n": 41
-  },
-  {
-   "function": "business",
-   "level": "manager",
-   "n": 22
-  },
-  {
-   "function": "marketing",
-   "level": "experienced",
-   "n": 23
-  },
-  {
-   "function": "finance",
-   "level": "internship",
-   "n": 8
-  },
-  {
-   "function": "supply_chain",
-   "level": "internship",
-   "n": 9
-  },
-  {
-   "function": "business",
-   "level": "experienced",
-   "n": 56
-  },
-  {
-   "function": "legal",
-   "level": "manager",
-   "n": 12
-  },
-  {
-   "function": "hr",
-   "level": "experienced",
-   "n": 20
-  },
-  {
-   "function": "finance",
-   "level": "manager",
-   "n": 50
-  },
-  {
-   "function": "it",
-   "level": "internship",
-   "n": 36
-  },
-  {
-   "function": "hr",
-   "level": "manager",
-   "n": 10
-  },
-  {
-   "function": "other",
-   "level": "internship",
-   "n": 9
+   "n": 110
   },
   {
    "function": "marketing",
@@ -392,14 +329,29 @@
    "n": 7
   },
   {
-   "function": "sales",
+   "function": "supply_chain",
    "level": "internship",
-   "n": 11
+   "n": 9
   },
   {
-   "function": "hr",
+   "function": "operations",
+   "level": "manager",
+   "n": 25
+  },
+  {
+   "function": "other",
    "level": "internship",
    "n": 8
+  },
+  {
+   "function": "engineering",
+   "level": "manager",
+   "n": 78
+  },
+  {
+   "function": "supply_chain",
+   "level": "experienced",
+   "n": 104
   },
   {
    "function": "it",
@@ -407,24 +359,24 @@
    "n": 12
   },
   {
-   "function": "operations",
-   "level": "internship",
-   "n": 12
-  },
-  {
-   "function": "engineering",
-   "level": "graduate",
-   "n": 25
-  },
-  {
    "function": "sales",
-   "level": "graduate",
-   "n": 2
+   "level": "experienced",
+   "n": 162
   },
   {
-   "function": "business",
+   "function": "marketing",
+   "level": "experienced",
+   "n": 22
+  },
+  {
+   "function": "other",
+   "level": "experienced",
+   "n": 122
+  },
+  {
+   "function": "legal",
    "level": "internship",
-   "n": 4
+   "n": 2
   },
   {
    "function": "it",
@@ -432,9 +384,64 @@
    "n": 11
   },
   {
+   "function": "supply_chain",
+   "level": "manager",
+   "n": 40
+  },
+  {
+   "function": "marketing",
+   "level": "manager",
+   "n": 34
+  },
+  {
+   "function": "finance",
+   "level": "internship",
+   "n": 8
+  },
+  {
+   "function": "hr",
+   "level": "manager",
+   "n": 10
+  },
+  {
+   "function": "business",
+   "level": "manager",
+   "n": 22
+  },
+  {
+   "function": "other",
+   "level": "manager",
+   "n": 42
+  },
+  {
+   "function": "other",
+   "level": "graduate",
+   "n": 2
+  },
+  {
    "function": "operations",
    "level": "graduate",
    "n": 5
+  },
+  {
+   "function": "legal",
+   "level": "manager",
+   "n": 12
+  },
+  {
+   "function": "legal",
+   "level": "experienced",
+   "n": 24
+  },
+  {
+   "function": "legal",
+   "level": "graduate",
+   "n": 1
+  },
+  {
+   "function": "sales",
+   "level": "graduate",
+   "n": 2
   },
   {
    "function": "supply_chain",
@@ -443,21 +450,16 @@
   },
   {
    "function": "finance",
-   "level": "graduate",
-   "n": 1
+   "level": "manager",
+   "n": 50
   },
   {
-   "function": "other",
-   "level": "graduate",
-   "n": 2
+   "function": "hr",
+   "level": "experienced",
+   "n": 19
   },
   {
-   "function": "legal",
-   "level": "internship",
-   "n": 1
-  },
-  {
-   "function": "legal",
+   "function": "finance",
    "level": "graduate",
    "n": 1
   }
