@@ -1,12 +1,5 @@
 [
  {
-  "run_at": "2026-12-08T00:13:30Z",
-  "total_open": 1946,
-  "sources": {
-   "workday": 5
-  }
- },
- {
   "run_at": "2026-12-08T09:30:23Z",
   "total_open": 1954,
   "sources": {
@@ -243,6 +236,13 @@
   "total_open": 2074,
   "sources": {
    "workday": 0
+  }
+ },
+ {
+  "run_at": "2026-12-17T08:59:48Z",
+  "total_open": 2067,
+  "sources": {
+   "workday": 967
   }
  }
 ]
