@@ -1,19 +1,13 @@
 {
- "run_at": "2026-12-22T15:46:11Z",
- "total_open": 2069,
- "new": 24,
- "closed": 35,
- "pending_missing": 53,
- "stale_hidden": 2,
- "stale_hidden_by_company": {
-  "ecolab": 1,
-  "honda": 1
- },
- "merged_duplicates": 50,
- "dropped": {
-  "deadline_passed": 5,
-  "excluded_keyword": 52
- },
+ "run_at": "2026-12-22T23:37:04Z",
+ "total_open": 2099,
+ "new": 43,
+ "closed": 31,
+ "pending_missing": 37,
+ "stale_hidden": 0,
+ "stale_hidden_by_company": {},
+ "merged_duplicates": 80,
+ "dropped": {},
  "schema_errors_pct": 0.0,
  "llm_tokens": {
   "input": 0,
@@ -22,799 +16,1036 @@
   "mode": "rules"
  },
  "sources": {
-  "workday": {
+  "smartrecruiters": {
    "ok": true,
-   "jobs_found": 983,
-   "jobs_kept": 926,
+   "jobs_found": 530,
+   "jobs_kept": 530,
    "http_errors": 0,
-   "duration_s": 2325.1,
-   "companies": 65
+   "duration_s": 706.3,
+   "companies": 8
+  },
+  "custom": {
+   "ok": false,
+   "jobs_found": 684,
+   "jobs_kept": 684,
+   "http_errors": 0,
+   "duration_s": 314.9,
+   "companies": 51
+  },
+  "greenhouse": {
+   "ok": true,
+   "jobs_found": 43,
+   "jobs_kept": 43,
+   "http_errors": 0,
+   "duration_s": 2.4,
+   "companies": 3
+  },
+  "lever": {
+   "ok": true,
+   "jobs_found": 27,
+   "jobs_kept": 27,
+   "http_errors": 0,
+   "duration_s": 5.0,
+   "companies": 7
+  },
+  "ybox": {
+   "ok": true,
+   "jobs_found": 0,
+   "jobs_kept": 0,
+   "http_errors": 0,
+   "duration_s": 2.3,
+   "companies": 1
   }
  },
  "companies": {
-  "nike": {
+  "bosch": {
    "ok": true,
-   "adapter": "workday",
-   "jobs_found": 5,
-   "jobs_kept": 5,
-   "duration_s": 12.5,
+   "adapter": "smartrecruiters",
+   "jobs_found": 245,
+   "jobs_kept": 245,
+   "duration_s": 233.2,
    "error": null
   },
-  "intel": {
-   "ok": true,
-   "adapter": "workday",
-   "jobs_found": 12,
-   "jobs_kept": 12,
-   "duration_s": 14.1,
-   "error": null
-  },
-  "cisco": {
-   "ok": true,
-   "adapter": "workday",
-   "jobs_found": 16,
-   "jobs_kept": 16,
-   "duration_s": 31.5,
-   "error": null
-  },
-  "ge_vernova": {
-   "ok": true,
-   "adapter": "workday",
-   "jobs_found": 12,
-   "jobs_kept": 12,
-   "duration_s": 26.5,
-   "error": null
-  },
-  "baker_hughes": {
-   "ok": true,
-   "adapter": "workday",
-   "jobs_found": 10,
-   "jobs_kept": 10,
-   "duration_s": 16.9,
-   "error": null
-  },
-  "kimberly_clark": {
-   "ok": true,
-   "adapter": "workday",
-   "jobs_found": 4,
-   "jobs_kept": 4,
-   "duration_s": 23.7,
-   "error": null
-  },
-  "three_m": {
-   "ok": true,
-   "adapter": "workday",
-   "jobs_found": 7,
-   "jobs_kept": 7,
-   "duration_s": 18.3,
-   "error": null
-  },
-  "dow": {
-   "ok": true,
-   "adapter": "workday",
-   "jobs_found": 2,
-   "jobs_kept": 1,
-   "duration_s": 19.7,
-   "error": null
-  },
-  "sanofi": {
-   "ok": true,
-   "adapter": "workday",
-   "jobs_found": 4,
-   "jobs_kept": 4,
-   "duration_s": 23.7,
-   "error": null
-  },
-  "novartis": {
-   "ok": true,
-   "adapter": "workday",
-   "jobs_found": 7,
-   "jobs_kept": 7,
-   "duration_s": 18.1,
-   "error": null
-  },
-  "gsk": {
-   "ok": true,
-   "adapter": "workday",
-   "jobs_found": 13,
-   "jobs_kept": 13,
-   "duration_s": 16.6,
-   "error": null
-  },
-  "astrazeneca": {
-   "ok": true,
-   "adapter": "workday",
-   "jobs_found": 34,
-   "jobs_kept": 34,
-   "duration_s": 58.7,
-   "error": null
-  },
-  "philips": {
-   "ok": true,
-   "adapter": "workday",
+  "schneider_electric": {
+   "ok": false,
+   "adapter": "jibe",
    "jobs_found": 0,
    "jobs_kept": 0,
-   "duration_s": 13.4,
-   "error": null
+   "duration_s": 115.3,
+   "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=20)"
   },
-  "maersk": {
+  "siemens": {
    "ok": true,
-   "adapter": "workday",
-   "jobs_found": 47,
-   "jobs_kept": 47,
-   "duration_s": 36.7,
-   "error": null
-  },
-  "mastercard": {
-   "ok": true,
-   "adapter": "workday",
-   "jobs_found": 4,
-   "jobs_kept": 4,
-   "duration_s": 17.5,
-   "error": null
-  },
-  "medtronic": {
-   "ok": true,
-   "adapter": "workday",
-   "jobs_found": 9,
-   "jobs_kept": 9,
-   "duration_s": 19.6,
-   "error": null
-  },
-  "pfizer": {
-   "ok": true,
-   "adapter": "workday",
-   "jobs_found": 14,
-   "jobs_kept": 14,
-   "duration_s": 24.7,
-   "error": null
-  },
-  "abbott": {
-   "ok": true,
-   "adapter": "workday",
-   "jobs_found": 91,
-   "jobs_kept": 39,
-   "duration_s": 335.8,
-   "error": null
-  },
-  "hp": {
-   "ok": true,
-   "adapter": "workday",
-   "jobs_found": 2,
-   "jobs_kept": 2,
-   "duration_s": 17.8,
-   "error": null
-  },
-  "marvell": {
-   "ok": true,
-   "adapter": "workday",
-   "jobs_found": 7,
-   "jobs_kept": 7,
-   "duration_s": 24.2,
-   "error": null
-  },
-  "nvidia": {
-   "ok": true,
-   "adapter": "workday",
-   "jobs_found": 31,
-   "jobs_kept": 31,
-   "duration_s": 52.9,
-   "error": null
-  },
-  "jabil": {
-   "ok": true,
-   "adapter": "workday",
-   "jobs_found": 89,
-   "jobs_kept": 89,
-   "duration_s": 101.4,
-   "error": null
-  },
-  "lego": {
-   "ok": true,
-   "adapter": "workday",
-   "jobs_found": 10,
-   "jobs_kept": 10,
-   "duration_s": 75.9,
-   "error": null
-  },
-  "pwc": {
-   "ok": true,
-   "adapter": "workday",
-   "jobs_found": 16,
-   "jobs_kept": 16,
-   "duration_s": 24.1,
-   "error": null
-  },
-  "pg": {
-   "ok": true,
-   "adapter": "workday",
-   "jobs_found": 11,
-   "jobs_kept": 11,
-   "duration_s": 18.6,
-   "error": null
-  },
-  "jnj": {
-   "ok": true,
-   "adapter": "workday",
-   "jobs_found": 3,
-   "jobs_kept": 3,
-   "duration_s": 23.5,
-   "error": null
-  },
-  "abb": {
-   "ok": true,
-   "adapter": "workday",
+   "adapter": "avature",
    "jobs_found": 17,
    "jobs_kept": 17,
-   "duration_s": 23.9,
-   "error": null
-  },
-  "accenture": {
-   "ok": true,
-   "adapter": "workday",
-   "jobs_found": 5,
-   "jobs_kept": 5,
-   "duration_s": 22.9,
-   "error": null
-  },
-  "manulife": {
-   "ok": true,
-   "adapter": "workday",
-   "jobs_found": 24,
-   "jobs_kept": 24,
-   "duration_s": 31.1,
-   "error": null
-  },
-  "citi": {
-   "ok": true,
-   "adapter": "workday",
-   "jobs_found": 2,
-   "jobs_kept": 2,
-   "duration_s": 20.6,
-   "error": null
-  },
-  "msd": {
-   "ok": true,
-   "adapter": "workday",
-   "jobs_found": 8,
-   "jobs_kept": 8,
-   "duration_s": 24.0,
-   "error": null
-  },
-  "baxter": {
-   "ok": true,
-   "adapter": "workday",
-   "jobs_found": 2,
-   "jobs_kept": 2,
    "duration_s": 21.5,
    "error": null
   },
-  "thermo_fisher": {
+  "sgs": {
    "ok": true,
-   "adapter": "workday",
-   "jobs_found": 2,
-   "jobs_kept": 2,
-   "duration_s": 15.4,
+   "adapter": "smartrecruiters",
+   "jobs_found": 124,
+   "jobs_kept": 124,
+   "duration_s": 79.2,
    "error": null
   },
-  "vf": {
+  "avery_dennison": {
    "ok": true,
-   "adapter": "workday",
-   "jobs_found": 46,
-   "jobs_kept": 46,
-   "duration_s": 62.2,
+   "adapter": "smartrecruiters",
+   "jobs_found": 54,
+   "jobs_kept": 54,
+   "duration_s": 117.2,
    "error": null
   },
-  "pvh": {
+  "expeditors": {
    "ok": true,
-   "adapter": "workday",
-   "jobs_found": 3,
-   "jobs_kept": 3,
-   "duration_s": 19.5,
+   "adapter": "smartrecruiters",
+   "jobs_found": 21,
+   "jobs_kept": 21,
+   "duration_s": 73.2,
    "error": null
   },
-  "ecolab": {
+  "endava": {
    "ok": true,
-   "adapter": "workday",
-   "jobs_found": 1,
-   "jobs_kept": 1,
-   "duration_s": 19.3,
+   "adapter": "smartrecruiters",
+   "jobs_found": 17,
+   "jobs_kept": 17,
+   "duration_s": 58.7,
    "error": null
   },
-  "visa": {
+  "axon": {
    "ok": true,
-   "adapter": "workday",
-   "jobs_found": 8,
-   "jobs_kept": 8,
-   "duration_s": 23.6,
-   "error": null
-  },
-  "workday": {
-   "ok": true,
-   "adapter": "workday",
-   "jobs_found": 3,
-   "jobs_kept": 3,
-   "duration_s": 21.1,
-   "error": null
-  },
-  "bayer": {
-   "ok": true,
-   "adapter": "workday",
-   "jobs_found": 8,
-   "jobs_kept": 8,
-   "duration_s": 16.6,
-   "error": null
-  },
-  "carrier": {
-   "ok": true,
-   "adapter": "workday",
-   "jobs_found": 4,
-   "jobs_kept": 4,
-   "duration_s": 20.4,
-   "error": null
-  },
-  "air_liquide": {
-   "ok": true,
-   "adapter": "workday",
-   "jobs_found": 8,
-   "jobs_kept": 8,
-   "duration_s": 17.8,
-   "error": null
-  },
-  "roche": {
-   "ok": true,
-   "adapter": "workday",
-   "jobs_found": 2,
-   "jobs_kept": 2,
-   "duration_s": 17.2,
-   "error": null
-  },
-  "hitachi": {
-   "ok": true,
-   "adapter": "workday",
-   "jobs_found": 89,
-   "jobs_kept": 89,
-   "duration_s": 78.4,
-   "error": null
-  },
-  "fwd": {
-   "ok": true,
-   "adapter": "workday",
-   "jobs_found": 4,
-   "jobs_kept": 4,
-   "duration_s": 17.6,
-   "error": null
-  },
-  "toll": {
-   "ok": true,
-   "adapter": "workday",
-   "jobs_found": 19,
-   "jobs_kept": 19,
-   "duration_s": 32.0,
-   "error": null
-  },
-  "aurecon": {
-   "ok": true,
-   "adapter": "workday",
-   "jobs_found": 30,
-   "jobs_kept": 30,
-   "duration_s": 95.2,
-   "error": null
-  },
-  "uob": {
-   "ok": true,
-   "adapter": "workday",
-   "jobs_found": 58,
-   "jobs_kept": 58,
-   "duration_s": 215.6,
-   "error": null
-  },
-  "damen": {
-   "ok": true,
-   "adapter": "workday",
-   "jobs_found": 34,
-   "jobs_kept": 34,
-   "duration_s": 24.9,
-   "error": null
-  },
-  "jll": {
-   "ok": true,
-   "adapter": "workday",
-   "jobs_found": 14,
-   "jobs_kept": 14,
-   "duration_s": 20.4,
-   "error": null
-  },
-  "concentrix": {
-   "ok": true,
-   "adapter": "workday",
+   "adapter": "greenhouse",
    "jobs_found": 18,
    "jobs_kept": 18,
-   "duration_s": 23.1,
+   "duration_s": 1.3,
    "error": null
   },
-  "vialto": {
+  "flexport": {
    "ok": true,
-   "adapter": "workday",
-   "jobs_found": 3,
-   "jobs_kept": 3,
-   "duration_s": 19.2,
+   "adapter": "greenhouse",
+   "jobs_found": 4,
+   "jobs_kept": 4,
+   "duration_s": 0.8,
    "error": null
   },
-  "knight_frank": {
+  "dhl": {
    "ok": true,
-   "adapter": "workday",
-   "jobs_found": 3,
-   "jobs_kept": 3,
-   "duration_s": 17.9,
+   "adapter": "phenom",
+   "jobs_found": 51,
+   "jobs_kept": 51,
+   "duration_s": 7.3,
    "error": null
   },
-  "pierre_fabre": {
+  "kuehne_nagel": {
    "ok": true,
-   "adapter": "workday",
-   "jobs_found": 2,
-   "jobs_kept": 2,
-   "duration_s": 17.8,
+   "adapter": "successfactors",
+   "jobs_found": 15,
+   "jobs_kept": 15,
+   "duration_s": 5.5,
    "error": null
   },
-  "airbus": {
+  "microsoft": {
    "ok": true,
-   "adapter": "workday",
+   "adapter": "eightfold",
    "jobs_found": 1,
    "jobs_kept": 1,
-   "duration_s": 19.6,
+   "duration_s": 1.3,
    "error": null
   },
-  "jas": {
+  "nokia": {
    "ok": true,
-   "adapter": "workday",
-   "jobs_found": 1,
-   "jobs_kept": 1,
-   "duration_s": 18.2,
-   "error": null
-  },
-  "galderma": {
-   "ok": true,
-   "adapter": "workday",
+   "adapter": "oracle",
    "jobs_found": 0,
    "jobs_kept": 0,
-   "duration_s": 12.2,
+   "duration_s": 1.7,
    "error": null
   },
-  "cushman_wakefield": {
+  "kpmg": {
    "ok": true,
-   "adapter": "workday",
-   "jobs_found": 7,
-   "jobs_kept": 7,
-   "duration_s": 19.2,
-   "error": null
-  },
-  "erm": {
-   "ok": true,
-   "adapter": "workday",
-   "jobs_found": 2,
-   "jobs_kept": 2,
-   "duration_s": 19.2,
-   "error": null
-  },
-  "haleon": {
-   "ok": true,
-   "adapter": "workday",
-   "jobs_found": 2,
-   "jobs_kept": 2,
-   "duration_s": 18.4,
-   "error": null
-  },
-  "rhenus": {
-   "ok": true,
-   "adapter": "workday",
+   "adapter": "successfactors",
    "jobs_found": 11,
    "jobs_kept": 11,
-   "duration_s": 18.7,
+   "duration_s": 7.6,
    "error": null
   },
-  "michelin": {
+  "standard_chartered": {
    "ok": true,
-   "adapter": "workday",
+   "adapter": "successfactors",
+   "jobs_found": 15,
+   "jobs_kept": 15,
+   "duration_s": 2.1,
+   "error": null
+  },
+  "loreal": {
+   "ok": true,
+   "adapter": "radancy",
+   "jobs_found": 15,
+   "jobs_kept": 15,
+   "duration_s": 2.2,
+   "error": null
+  },
+  "grab": {
+   "ok": true,
+   "adapter": "smartrecruiters",
+   "jobs_found": 65,
+   "jobs_kept": 65,
+   "duration_s": 98.9,
+   "error": null
+  },
+  "ninja_van": {
+   "ok": true,
+   "adapter": "lever",
+   "jobs_found": 0,
+   "jobs_kept": 0,
+   "duration_s": 1.5,
+   "error": null
+  },
+  "schaeffler": {
+   "ok": true,
+   "adapter": "successfactors",
+   "jobs_found": 11,
+   "jobs_kept": 11,
+   "duration_s": 13.3,
+   "error": null
+  },
+  "dksh": {
+   "ok": true,
+   "adapter": "successfactors",
+   "jobs_found": 15,
+   "jobs_kept": 15,
+   "duration_s": 3.7,
+   "error": null
+  },
+  "ey": {
+   "ok": true,
+   "adapter": "successfactors",
+   "jobs_found": 39,
+   "jobs_kept": 39,
+   "duration_s": 2.3,
+   "error": null
+  },
+  "schindler": {
+   "ok": true,
+   "adapter": "successfactors",
+   "jobs_found": 3,
+   "jobs_kept": 3,
+   "duration_s": 1.4,
+   "error": null
+  },
+  "zuellig_pharma": {
+   "ok": true,
+   "adapter": "successfactors",
+   "jobs_found": 0,
+   "jobs_kept": 0,
+   "duration_s": 2.2,
+   "error": null
+  },
+  "bureau_veritas": {
+   "ok": true,
+   "adapter": "successfactors",
+   "jobs_found": 39,
+   "jobs_kept": 39,
+   "duration_s": 2.6,
+   "error": null
+  },
+  "danfoss": {
+   "ok": true,
+   "adapter": "successfactors",
+   "jobs_found": 1,
+   "jobs_kept": 1,
+   "duration_s": 2.1,
+   "error": null
+  },
+  "anz": {
+   "ok": true,
+   "adapter": "successfactors",
+   "jobs_found": 1,
+   "jobs_kept": 1,
+   "duration_s": 1.4,
+   "error": null
+  },
+  "takeda": {
+   "ok": true,
+   "adapter": "radancy",
+   "jobs_found": 0,
+   "jobs_kept": 0,
+   "duration_s": 1.2,
+   "error": null
+  },
+  "boehringer": {
+   "ok": true,
+   "adapter": "successfactors",
+   "jobs_found": 15,
+   "jobs_kept": 15,
+   "duration_s": 4.3,
+   "error": null
+  },
+  "gameloft": {
+   "ok": true,
+   "adapter": "smartrecruiters",
+   "jobs_found": 0,
+   "jobs_kept": 0,
+   "duration_s": 38.2,
+   "error": null
+  },
+  "elca": {
+   "ok": true,
+   "adapter": "oracle",
+   "jobs_found": 3,
+   "jobs_kept": 3,
+   "duration_s": 2.4,
+   "error": null
+  },
+  "servier": {
+   "ok": true,
+   "adapter": "successfactors",
+   "jobs_found": 7,
+   "jobs_kept": 7,
+   "duration_s": 1.8,
+   "error": null
+  },
+  "novo_nordisk": {
+   "ok": true,
+   "adapter": "successfactors",
+   "jobs_found": 5,
+   "jobs_kept": 5,
+   "duration_s": 1.4,
+   "error": null
+  },
+  "busch_pfeiffer": {
+   "ok": true,
+   "adapter": "successfactors",
+   "jobs_found": 0,
+   "jobs_kept": 0,
+   "duration_s": 2.1,
+   "error": null
+  },
+  "dekra": {
+   "ok": true,
+   "adapter": "successfactors",
+   "jobs_found": 5,
+   "jobs_kept": 5,
+   "duration_s": 1.6,
+   "error": null
+  },
+  "ajax_systems": {
+   "ok": true,
+   "adapter": "lever",
+   "jobs_found": 4,
+   "jobs_kept": 4,
+   "duration_s": 0.7,
+   "error": null
+  },
+  "gradion": {
+   "ok": true,
+   "adapter": "lever",
+   "jobs_found": 1,
+   "jobs_kept": 1,
+   "duration_s": 0.4,
+   "error": null
+  },
+  "vantive": {
+   "ok": true,
+   "adapter": "radancy",
+   "jobs_found": 1,
+   "jobs_kept": 1,
+   "duration_s": 1.1,
+   "error": null
+  },
+  "rkw": {
+   "ok": true,
+   "adapter": "successfactors",
+   "jobs_found": 0,
+   "jobs_kept": 0,
+   "duration_s": 2.2,
+   "error": null
+  },
+  "kuka": {
+   "ok": true,
+   "adapter": "successfactors",
+   "jobs_found": 1,
+   "jobs_kept": 1,
+   "duration_s": 1.9,
+   "error": null
+  },
+  "festo": {
+   "ok": true,
+   "adapter": "successfactors",
+   "jobs_found": 0,
+   "jobs_kept": 0,
+   "duration_s": 2.2,
+   "error": null
+  },
+  "dnv": {
+   "ok": true,
+   "adapter": "oracle",
+   "jobs_found": 1,
+   "jobs_kept": 1,
+   "duration_s": 2.3,
+   "error": null
+  },
+  "astellas": {
+   "ok": true,
+   "adapter": "successfactors",
+   "jobs_found": 1,
+   "jobs_kept": 1,
+   "duration_s": 1.1,
+   "error": null
+  },
+  "endress_hauser": {
+   "ok": true,
+   "adapter": "successfactors",
+   "jobs_found": 3,
+   "jobs_kept": 3,
+   "duration_s": 1.3,
+   "error": null
+  },
+  "coats": {
+   "ok": true,
+   "adapter": "successfactors",
+   "jobs_found": 0,
+   "jobs_kept": 0,
+   "duration_s": 2.2,
+   "error": null
+  },
+  "lrqa": {
+   "ok": true,
+   "adapter": "successfactors",
+   "jobs_found": 1,
+   "jobs_kept": 1,
+   "duration_s": 1.2,
+   "error": null
+  },
+  "sherwin_williams": {
+   "ok": true,
+   "adapter": "oracle",
+   "jobs_found": 1,
+   "jobs_kept": 1,
+   "duration_s": 3.2,
+   "error": null
+  },
+  "boston_scientific": {
+   "ok": true,
+   "adapter": "successfactors",
+   "jobs_found": 2,
+   "jobs_kept": 2,
+   "duration_s": 1.2,
+   "error": null
+  },
+  "ao_shearman": {
+   "ok": true,
+   "adapter": "radancy",
+   "jobs_found": 0,
+   "jobs_kept": 0,
+   "duration_s": 1.2,
+   "error": null
+  },
+  "qualcomm": {
+   "ok": true,
+   "adapter": "eightfold",
+   "jobs_found": 25,
+   "jobs_kept": 25,
+   "duration_s": 3.2,
+   "error": null
+  },
+  "corning": {
+   "ok": true,
+   "adapter": "phenom",
+   "jobs_found": 2,
+   "jobs_kept": 2,
+   "duration_s": 3.2,
+   "error": null
+  },
+  "merck_kgaa": {
+   "ok": true,
+   "adapter": "phenom",
+   "jobs_found": 5,
+   "jobs_kept": 5,
+   "duration_s": 3.1,
+   "error": null
+  },
+  "ge_healthcare": {
+   "ok": true,
+   "adapter": "phenom",
+   "jobs_found": 1,
+   "jobs_kept": 1,
+   "duration_s": 1.1,
+   "error": null
+  },
+  "danaher": {
+   "ok": true,
+   "adapter": "phenom",
+   "jobs_found": 0,
+   "jobs_kept": 0,
+   "duration_s": 3.0,
+   "error": null
+  },
+  "thornton_tomasetti": {
+   "ok": true,
+   "adapter": "phenom",
+   "jobs_found": 4,
+   "jobs_kept": 4,
+   "duration_s": 1.1,
+   "error": null
+  },
+  "lineage": {
+   "ok": true,
+   "adapter": "phenom",
+   "jobs_found": 2,
+   "jobs_kept": 2,
+   "duration_s": 2.2,
+   "error": null
+  },
+  "brooks": {
+   "ok": true,
+   "adapter": "phenom",
+   "jobs_found": 5,
+   "jobs_kept": 5,
+   "duration_s": 2.2,
+   "error": null
+  },
+  "ups": {
+   "ok": true,
+   "adapter": "phenom",
+   "jobs_found": 4,
+   "jobs_kept": 4,
+   "duration_s": 1.1,
+   "error": null
+  },
+  "synopsys": {
+   "ok": true,
+   "adapter": "radancy",
+   "jobs_found": 40,
+   "jobs_kept": 40,
+   "duration_s": 6.1,
+   "error": null
+  },
+  "infineon": {
+   "ok": true,
+   "adapter": "eightfold",
+   "jobs_found": 20,
+   "jobs_kept": 20,
+   "duration_s": 2.4,
+   "error": null
+  },
+  "coherent": {
+   "ok": true,
+   "adapter": "oracle",
+   "jobs_found": 155,
+   "jobs_kept": 155,
+   "duration_s": 23.2,
+   "error": null
+  },
+  "arista": {
+   "ok": true,
+   "adapter": "smartrecruiters",
+   "jobs_found": 4,
+   "jobs_kept": 4,
+   "duration_s": 7.7,
+   "error": null
+  },
+  "opswat": {
+   "ok": true,
+   "adapter": "greenhouse",
+   "jobs_found": 21,
+   "jobs_kept": 21,
+   "duration_s": 0.3,
+   "error": null
+  },
+  "geocomply": {
+   "ok": true,
+   "adapter": "lever",
    "jobs_found": 9,
    "jobs_kept": 9,
-   "duration_s": 17.9,
+   "duration_s": 0.4,
    "error": null
   },
-  "motorola_solutions": {
+  "cargo_partner": {
    "ok": true,
-   "adapter": "workday",
-   "jobs_found": 29,
-   "jobs_kept": 29,
-   "duration_s": 104.3,
+   "adapter": "lever",
+   "jobs_found": 9,
+   "jobs_kept": 9,
+   "duration_s": 0.8,
    "error": null
   },
-  "bd": {
+  "accor": {
    "ok": true,
-   "adapter": "workday",
+   "adapter": "radancy",
+   "jobs_found": 122,
+   "jobs_kept": 122,
+   "duration_s": 2.7,
+   "error": null
+  },
+  "shopback": {
+   "ok": true,
+   "adapter": "lever",
    "jobs_found": 1,
    "jobs_kept": 1,
-   "duration_s": 18.9,
+   "duration_s": 0.2,
    "error": null
   },
-  "mks": {
+  "insider": {
    "ok": true,
-   "adapter": "workday",
-   "jobs_found": 1,
-   "jobs_kept": 1,
-   "duration_s": 19.9,
+   "adapter": "lever",
+   "jobs_found": 3,
+   "jobs_kept": 3,
+   "duration_s": 1.0,
    "error": null
   },
-  "rmit": {
+  "mapletree": {
    "ok": true,
-   "adapter": "workday",
-   "jobs_found": 42,
-   "jobs_kept": 38,
-   "duration_s": 33.0,
+   "adapter": "successfactors",
+   "jobs_found": 7,
+   "jobs_kept": 7,
+   "duration_s": 2.4,
+   "error": null
+  },
+  "mercedes_benz": {
+   "ok": true,
+   "adapter": "beesite",
+   "jobs_found": 12,
+   "jobs_kept": 12,
+   "duration_s": 28.5,
+   "error": null
+  },
+  "ybox": {
+   "ok": true,
+   "adapter": "ybox",
+   "jobs_found": 0,
+   "jobs_kept": 0,
+   "duration_s": 2.3,
    "error": null
   }
  },
  "hosts": {
-  "nike.wd1.myworkdayjobs.com": {
-   "requests": 3,
+  "api.smartrecruiters.com": {
+   "requests": 234,
+   "errors": 1
+  },
+  "jobs.siemens.com": {
+   "requests": 15,
    "errors": 0
   },
-  "intel.wd1.myworkdayjobs.com": {
-   "requests": 3,
+  "careers.se.com": {
+   "requests": 4,
+   "errors": 4
+  },
+  "boards-api.greenhouse.io": {
+   "requests": 4,
    "errors": 0
   },
-  "cisco.wd5.myworkdayjobs.com": {
+  "careers.dhl.com": {
+   "requests": 8,
+   "errors": 0
+  },
+  "careers.kuehne-nagel.com": {
    "requests": 6,
    "errors": 0
   },
-  "gevernova.wd5.myworkdayjobs.com": {
-   "requests": 5,
-   "errors": 0
-  },
-  "bakerhughes.wd5.myworkdayjobs.com": {
-   "requests": 3,
-   "errors": 0
-  },
-  "kimberlyclark.wd1.myworkdayjobs.com": {
-   "requests": 4,
-   "errors": 0
-  },
-  "3m.wd1.myworkdayjobs.com": {
-   "requests": 3,
-   "errors": 0
-  },
-  "dow.wd1.myworkdayjobs.com": {
-   "requests": 3,
-   "errors": 0
-  },
-  "sanofi.wd3.myworkdayjobs.com": {
-   "requests": 4,
-   "errors": 0
-  },
-  "novartis.wd3.myworkdayjobs.com": {
-   "requests": 3,
-   "errors": 0
-  },
-  "gsk.wd5.myworkdayjobs.com": {
-   "requests": 3,
-   "errors": 0
-  },
-  "philips.wd3.myworkdayjobs.com": {
+  "apply.careers.microsoft.com": {
    "requests": 2,
    "errors": 0
   },
-  "astrazeneca.wd3.myworkdayjobs.com": {
-   "requests": 10,
-   "errors": 0
-  },
-  "maersk.wd3.myworkdayjobs.com": {
-   "requests": 6,
-   "errors": 0
-  },
-  "mastercard.wd1.myworkdayjobs.com": {
-   "requests": 3,
-   "errors": 0
-  },
-  "medtronic.wd1.myworkdayjobs.com": {
-   "requests": 3,
-   "errors": 0
-  },
-  "pfizer.wd1.myworkdayjobs.com": {
-   "requests": 4,
-   "errors": 0
-  },
-  "abbott.wd5.myworkdayjobs.com": {
-   "requests": 61,
-   "errors": 0
-  },
-  "hp.wd5.myworkdayjobs.com": {
-   "requests": 3,
-   "errors": 0
-  },
-  "marvell.wd1.myworkdayjobs.com": {
-   "requests": 4,
-   "errors": 0
-  },
-  "nvidia.wd5.myworkdayjobs.com": {
-   "requests": 9,
-   "errors": 0
-  },
-  "jabil.wd5.myworkdayjobs.com": {
-   "requests": 17,
-   "errors": 0
-  },
-  "lego.wd103.myworkdayjobs.com": {
-   "requests": 13,
-   "errors": 0
-  },
-  "pwc.wd3.myworkdayjobs.com": {
-   "requests": 4,
-   "errors": 0
-  },
-  "pg.wd5.myworkdayjobs.com": {
-   "requests": 3,
-   "errors": 0
-  },
-  "jj.wd5.myworkdayjobs.com": {
-   "requests": 4,
-   "errors": 0
-  },
-  "abb.wd3.myworkdayjobs.com": {
-   "requests": 4,
-   "errors": 0
-  },
-  "accenture.wd103.myworkdayjobs.com": {
-   "requests": 3,
-   "errors": 0
-  },
-  "manulife.wd3.myworkdayjobs.com": {
-   "requests": 5,
-   "errors": 0
-  },
-  "citi.wd5.myworkdayjobs.com": {
-   "requests": 3,
-   "errors": 0
-  },
-  "msd.wd5.myworkdayjobs.com": {
-   "requests": 4,
-   "errors": 0
-  },
-  "thermofisher.wd5.myworkdayjobs.com": {
-   "requests": 3,
-   "errors": 0
-  },
-  "baxter.wd1.myworkdayjobs.com": {
-   "requests": 3,
-   "errors": 0
-  },
-  "vfc.wd5.myworkdayjobs.com": {
-   "requests": 11,
-   "errors": 0
-  },
-  "pvh.wd1.myworkdayjobs.com": {
-   "requests": 3,
-   "errors": 0
-  },
-  "ecolab.wd1.myworkdayjobs.com": {
-   "requests": 3,
-   "errors": 0
-  },
-  "visa.wd5.myworkdayjobs.com": {
-   "requests": 4,
-   "errors": 0
-  },
-  "workday.wd5.myworkdayjobs.com": {
-   "requests": 3,
-   "errors": 0
-  },
-  "bayer.wd103.myworkdayjobs.com": {
-   "requests": 3,
-   "errors": 0
-  },
-  "carrier.wd5.myworkdayjobs.com": {
-   "requests": 3,
-   "errors": 0
-  },
-  "airliquidehr.wd3.myworkdayjobs.com": {
-   "requests": 3,
-   "errors": 0
-  },
-  "roche.wd3.myworkdayjobs.com": {
-   "requests": 3,
-   "errors": 0
-  },
-  "hitachi.wd1.myworkdayjobs.com": {
-   "requests": 13,
-   "errors": 0
-  },
-  "fwd.wd3.myworkdayjobs.com": {
-   "requests": 3,
-   "errors": 0
-  },
-  "aurecongroup.wd3.myworkdayjobs.com": {
-   "requests": 16,
-   "errors": 0
-  },
-  "tollgroup.wd5.myworkdayjobs.com": {
-   "requests": 5,
-   "errors": 0
-  },
-  "uobgroup.wd3.myworkdayjobs.com": {
-   "requests": 63,
-   "errors": 0
-  },
-  "damen.wd3.myworkdayjobs.com": {
-   "requests": 4,
-   "errors": 0
-  },
-  "jll.wd1.myworkdayjobs.com": {
-   "requests": 3,
-   "errors": 0
-  },
-  "cnx.wd1.myworkdayjobs.com": {
-   "requests": 4,
-   "errors": 0
-  },
-  "vialto.wd107.myworkdayjobs.com": {
-   "requests": 3,
-   "errors": 0
-  },
-  "knightfrank.wd103.myworkdayjobs.com": {
-   "requests": 3,
-   "errors": 0
-  },
-  "pierrefabre.wd3.myworkdayjobs.com": {
-   "requests": 3,
-   "errors": 0
-  },
-  "ag.wd3.myworkdayjobs.com": {
-   "requests": 3,
-   "errors": 0
-  },
-  "jas.wd1.myworkdayjobs.com": {
-   "requests": 3,
-   "errors": 0
-  },
-  "galderma.wd3.myworkdayjobs.com": {
+  "fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com": {
    "requests": 2,
    "errors": 0
   },
-  "cw.wd1.myworkdayjobs.com": {
+  "jobs.standardchartered.com": {
    "requests": 3,
    "errors": 0
   },
-  "erm.wd3.myworkdayjobs.com": {
+  "careers.loreal.com": {
    "requests": 3,
    "errors": 0
   },
-  "gsknch.wd3.myworkdayjobs.com": {
+  "api.lever.co": {
+   "requests": 8,
+   "errors": 0
+  },
+  "jobs.schaeffler.com": {
+   "requests": 14,
+   "errors": 0
+  },
+  "careers.kpmg.com.vn": {
+   "requests": 2,
+   "errors": 0
+  },
+  "jobs.dksh.com": {
+   "requests": 4,
+   "errors": 0
+  },
+  "careers.ey.com": {
    "requests": 3,
    "errors": 0
   },
-  "rhe.wd3.myworkdayjobs.com": {
+  "job.schindler.com": {
+   "requests": 2,
+   "errors": 0
+  },
+  "careers.zuelligpharma.com": {
    "requests": 3,
    "errors": 0
   },
-  "michelinhr.wd3.myworkdayjobs.com": {
+  "careers.bureauveritas.com": {
    "requests": 3,
    "errors": 0
   },
-  "motorolasolutions.wd5.myworkdayjobs.com": {
-   "requests": 33,
-   "errors": 0
-  },
-  "bdx.wd1.myworkdayjobs.com": {
+  "jobs.danfoss.com": {
    "requests": 3,
    "errors": 0
   },
-  "mksinst.wd1.myworkdayjobs.com": {
+  "careers.anz.com": {
+   "requests": 2,
+   "errors": 0
+  },
+  "jobs.boehringer-ingelheim.com": {
+   "requests": 5,
+   "errors": 0
+  },
+  "jobs.takeda.com": {
+   "requests": 2,
+   "errors": 0
+  },
+  "iaaras.fa.ocs.oraclecloud.com": {
    "requests": 3,
    "errors": 0
   },
-  "rmit.wd3.myworkdayjobs.com": {
+  "jobs.servier.com": {
+   "requests": 2,
+   "errors": 0
+  },
+  "careers.novonordisk.com": {
+   "requests": 2,
+   "errors": 0
+  },
+  "jobs.buschvacuum.com": {
+   "requests": 3,
+   "errors": 0
+  },
+  "careers.dekra.com": {
+   "requests": 2,
+   "errors": 0
+  },
+  "jobs.vantive.com": {
+   "requests": 2,
+   "errors": 0
+  },
+  "jobs.rkw-group.com": {
+   "requests": 3,
+   "errors": 0
+  },
+  "jobs.kuka.com": {
+   "requests": 2,
+   "errors": 0
+  },
+  "jobs.festo.com": {
+   "requests": 3,
+   "errors": 0
+  },
+  "ecyq.fa.em2.oraclecloud.com": {
+   "requests": 3,
+   "errors": 0
+  },
+  "careers.astellas.com": {
+   "requests": 2,
+   "errors": 0
+  },
+  "careers.endress.com": {
+   "requests": 2,
+   "errors": 0
+  },
+  "careers.coats.com": {
+   "requests": 3,
+   "errors": 0
+  },
+  "ejhp.fa.us6.oraclecloud.com": {
+   "requests": 4,
+   "errors": 0
+  },
+  "jobs.lrqa.com": {
+   "requests": 2,
+   "errors": 0
+  },
+  "jobs.bostonscientific.com": {
+   "requests": 2,
+   "errors": 0
+  },
+  "careers.aoshearman.com": {
+   "requests": 2,
+   "errors": 0
+  },
+  "careers.qualcomm.com": {
+   "requests": 4,
+   "errors": 0
+  },
+  "careers.corning.com": {
+   "requests": 4,
+   "errors": 0
+  },
+  "careers.merckgroup.com": {
+   "requests": 3,
+   "errors": 0
+  },
+  "careers.emdgroup.com": {
+   "requests": 3,
+   "errors": 0
+  },
+  "careers.gehealthcare.com": {
+   "requests": 2,
+   "errors": 0
+  },
+  "jobs.danaher.com": {
+   "requests": 4,
+   "errors": 0
+  },
+  "careers.thorntontomasetti.com": {
+   "requests": 2,
+   "errors": 0
+  },
+  "careers.onelineage.com": {
+   "requests": 3,
+   "errors": 0
+  },
+  "careers.brooksrunning.com": {
+   "requests": 3,
+   "errors": 0
+  },
+  "www.jobs-ups.com": {
+   "requests": 2,
+   "errors": 0
+  },
+  "careers.synopsys.com": {
    "requests": 7,
+   "errors": 0
+  },
+  "jobs.infineon.com": {
+   "requests": 3,
+   "errors": 0
+  },
+  "hcwp.fa.us2.oraclecloud.com": {
+   "requests": 24,
+   "errors": 0
+  },
+  "careers.accor.com": {
+   "requests": 3,
+   "errors": 0
+  },
+  "careers.mapletree.com.sg": {
+   "requests": 3,
+   "errors": 0
+  },
+  "mercedes-benz-beesite-production-gjb.app.beesite.de": {
+   "requests": 29,
+   "errors": 0
+  },
+  "ybox.vn": {
+   "requests": 2,
    "errors": 0
   }
  },
- "ybox_rejected": [],
+ "ybox_rejected": [
+  {
+   "title": "[HN] Thương Hiệu Thời Trang Lụa Silk Soiree Tuyển Dụng Nhân Viên Bán Hàng Part-time/Full-time 2026",
+   "reason": "not_whitelisted"
+  },
+  {
+   "title": "[HCM] Công Ty Bao Bì Tân Tiến Tuyển Dụng Nhân Viên Kinh Doanh Full-time 2026",
+   "reason": "ambiguous_legal_entity_no_llm"
+  },
+  {
+   "title": "[HCM] Công Ty ESUHAI Tuyển Dụng Nhân Viên Tư Vấn Tạo Nguồn Tuyển Sinh Full-time 2026",
+   "reason": "ambiguous_legal_entity_no_llm"
+  },
+  {
+   "title": "[HCM] Công Ty Công Nghệ Wonny AI Tuyển Dụng Cộng Tác Viên Xử Lý Và Phân Loại Dữ Liệu Hình Ảnh Dự Án AI Full-time 2026",
+   "reason": "keyword:cộng tác viên"
+  },
+  {
+   "title": "[HCM] Công Ty Asam Việt Nam Tuyển Dụng Trưởng Phòng Pháp Chế Và Tuân Thủ Full-time 2026",
+   "reason": "ambiguous_legal_entity_no_llm"
+  },
+  {
+   "title": "[ĐN] Công Ty Công Nghệ VIOT Tuyển Dụng Thực Tập Sinh Phát Triển Kinh Doanh Part-time/Full-time 2026",
+   "reason": "ambiguous_legal_entity_no_llm"
+  },
+  {
+   "title": "[HN] Công Ty Công Nghệ Giáo Dục ESEED Tuyển Dụng Giáo Viên Tiếng Anh Part-time 2026",
+   "reason": "ambiguous_legal_entity_no_llm"
+  },
+  {
+   "title": "[HCM] Công Ty Việt Mỹ SSU Tuyển Dụng Nhân Viên Xử Lý Khiếu Nại Trả Hàng/Hoàn Tiền Shopee Full-time 2026",
+   "reason": "ambiguous_legal_entity_no_llm"
+  },
+  {
+   "title": "[HN/HCM] Công Ty Thương Mại Và Dịch Vụ Truyền Thông Du Lịch Mặt Trời Hà Nội Tuyển Dụng Thực Tập Sinh Part-time/Full-time 2026",
+   "reason": "ambiguous_legal_entity_no_llm"
+  },
+  {
+   "title": "[HCM] Công ty Thực Phẩm Delta D'Asia Tuyển Dụng Thực Tập Sinh Công Nghệ Thực Phẩm Full-time 2026",
+   "reason": "ambiguous_legal_entity_no_llm"
+  },
+  {
+   "title": "[HCM] Công Ty Chiến Lược Quốc Tế H&H Tuyển Dụng Chuyên Viên Sales Full-time 2026",
+   "reason": "ambiguous_legal_entity_no_llm"
+  },
+  {
+   "title": "[Startup-HCM] Nền Tảng Ứng Dụng BTASKEE Tuyển Dụng Thực Tập Sinh Kiểm Soát Chất Lượng Part-time/Full-time 2026",
+   "reason": "not_whitelisted"
+  },
+  {
+   "title": "[HN] Công Ty Kiến Trúc Việt Tuyển Dụng Kiến Trúc Sư (Cảnh Quan/Quy Hoạch/Triển Khai Kỹ Thuật/Revit/AutoCad), Kỹ Sư Thiết Kế Cơ Điện/Kết Cấu/MEP/Điện Nhẹ/Xây Dựn",
+   "reason": "ambiguous_legal_entity_no_llm"
+  },
+  {
+   "title": "[HN] Công Ty Công Nghệ SAPO Tuyển Dụng Chuyên Viên Truyền Thông Thương Hiệu Full-time 2026",
+   "reason": "ambiguous_legal_entity_no_llm"
+  },
+  {
+   "title": "[HN] Tập Đoàn KAW Việt Nam Tuyển Dụng Thực Tập Sinh IT Full-time 2026",
+   "reason": "ambiguous_legal_entity_no_llm"
+  },
+  {
+   "title": "[HN] Công Ty Relipa Tuyển Dụng Chuyên Viên Phát Triển Kinh Doanh (Fresher) Full-time 2026",
+   "reason": "no_employer"
+  },
+  {
+   "title": "[Online/Toàn Quốc] Chương Trình Mentorship 2027 Tại Tổ Chức Phi Chính Phủ ECO Vietnam Group Tuyển Dụng Tình Nguyện Viên Student Mentor Part-time",
+   "reason": "keyword:chương trình"
+  },
+  {
+   "title": "[HCM] Công Ty Dịch Vụ Thương Mại Tổng Hợp WINCOMMERCE Tuyển Dụng Nhân Viên Bán Hàng Part-time/Full-time 2026",
+   "reason": "ambiguous_legal_entity_no_llm"
+  },
+  {
+   "title": "[HCM] Công Ty KICOFOODS Tuyển Dụng Nhân Viên Kế Toán Full-time 2026",
+   "reason": "ambiguous_legal_entity_no_llm"
+  },
+  {
+   "title": "[HN] Cuộc Thi TECH4GREEN Tuyển Dụng Cộng Tác Viên Core Team – Tech4green Mùa 3 Part-time/Full-time 2026",
+   "reason": "keyword:cuộc thi"
+  },
+  {
+   "title": "[HCM] Tập Đoàn Giải Pháp Sản Xuất Điện Tử Đa Quốc Gia Jabil Vietnam Tuyển Dụng Kỹ Thuật Viên IE, TE, QE, ME, SQE Full-time 2026",
+   "reason": "ambiguous_legal_entity_no_llm"
+  },
+  {
+   "title": "[HN] Công Ty Đào Tạo English Amom Tuyển Dụng Nhân Viên Kế Toán Tổng Hợp Full-time 2026",
+   "reason": "ambiguous_legal_entity_no_llm"
+  },
+  {
+   "title": "[Online-Đà Lạt/Đắk Lắk/Tây Nguyên] Tổ Chức Global Shapers Community Tuyển Dụng Thực Tập Sinh - Shapers Internship Program Part-time/Full-time 2026",
+   "reason": "not_whitelisted"
+  },
+  {
+   "title": "[Online] Công Ty Thương Mại Điện Tử UQUID Tuyển Dụng Thực Tập Sinh Phát Triển Kinh Doanh AI-Driven Full-time 2026",
+   "reason": "ambiguous_legal_entity_no_llm"
+  },
+  {
+   "title": "[HCM] Công Ty Gia Decor Tuyển Dụng Chuyên Viên Dự Toán Đấu Thầu - QS/Triển Khai Bản Vẽ - Shopdrawing Full-time 2026",
+   "reason": "ambiguous_legal_entity_no_llm"
+  },
+  {
+   "title": "[HN] Công Ty Dịch Vụ Thông Tin Tài Chính FIINGROUP Tuyển Dụng Thực Tập Sinh Xử Lý Dữ Liệu Full-time 2026",
+   "reason": "ambiguous_legal_entity_no_llm"
+  },
+  {
+   "title": "[HN] Công Ty Dịch Vụ Thông Tin Tài Chính FIINGROUP Tuyển Dụng Thực Tập Sinh Phân Tích Nghiệp Vụ - Phát Triển Sản Phẩm Tài Chính Full-time 2026",
+   "reason": "ambiguous_legal_entity_no_llm"
+  },
+  {
+   "title": "[HCM] Công Ty Kingden Trading Tuyển Dụng Nhân Viên Booking KOL/Host Livestream (Fresher) Full-time 2026",
+   "reason": "ambiguous_legal_entity_no_llm"
+  },
+  {
+   "title": "[HCM] Công Ty Thực Phẩm TAKAHIRO Tuyển Dụng Thực Tập Sinh Marketing Full-time 2026",
+   "reason": "ambiguous_legal_entity_no_llm"
+  },
+  {
+   "title": "[HN] Công Ty Giao Hàng Tiết Kiệm Tuyển Dụng Thực Tập Sinh Tuyển Dụng Full-time 2026",
+   "reason": "ambiguous_legal_entity_no_llm"
+  },
+  {
+   "title": "[Startup-HCM] Nền Tảng Ứng Dụng BTASKEE Tuyển Dụng Thực Tập Sinh SEO Marketing Full-time 2026",
+   "reason": "not_whitelisted"
+  },
+  {
+   "title": "[HN] Khách Sạn Intercontinental Hanoi Landmark72 Tuyển Dụng Thực Tập Sinh Hỗ Trợ Vận Hành Kinh Doanh Full-time 2026",
+   "reason": "not_whitelisted"
+  },
+  {
+   "title": "[Online-HN/Gia Lai] Công Ty Tư Vấn Kinh Tế Và Nghiên Cứu Phát Triển Mekong Economics Tuyển Dụng Liên Lạc Viên Part-time 2026",
+   "reason": "ambiguous_legal_entity_no_llm"
+  },
+  {
+   "title": "[HCM] Nền Tảng Thương Mại Điện Tử TIKI Tuyển Dụng Thực Tập Sinh Key Account Full-time 2026",
+   "reason": "not_whitelisted"
+  },
+  {
+   "title": "[HCM] Công Ty KObi Lighting Consultants Tuyển Dụng Thực Tập Sinh Strategic Partnership Executive Full-time 2026",
+   "reason": "ambiguous_legal_entity_no_llm"
+  },
+  {
+   "title": "[HN] Ngân Hàng Ngoại Thương Việt Nam Vietcombank Tuyển Dụng Nhân Viên Lễ Tân - Văn Thư - Lưu Trữ Full-time 2026",
+   "reason": "ambiguous_legal_entity_no_llm"
+  },
+  {
+   "title": "[HCM] Công Ty INTERFLOUR Việt Nam Tuyển Dụng Thực Tập Sinh Tuyển Dụng Part-time 2026",
+   "reason": "ambiguous_legal_entity_no_llm"
+  },
+  {
+   "title": "[Online-HCM] Công Ty VSHR Pro Academy Tuyển Dụng Thực Tập Sinh Digital Marketing/Executive Assistant Full-time 2026",
+   "reason": "ambiguous_legal_entity_no_llm"
+  },
+  {
+   "title": "[Hoa Kỳ] Chương Trình Thực Tập Sinh Nghiên Cứu - Harvard Summer Internship Program 2027 Của Trường Y Tế Công Cộng Harvard TH Chan Full-time 2026 - 2027",
+   "reason": "keyword:chương trình"
+  },
+  {
+   "title": "[HCM] Chuỗi Nhà Thuốc Pharmacity Tuyển Dụng Thực Tập Sinh Kế Toán Ngân Quỹ Full-time 2026",
+   "reason": "not_whitelisted"
+  },
+  {
+   "title": "[HCM] Công Ty Phân Phối Thương Hiệu Thời Trang Cao Cấp Maison Tuyển Dụng Thực Tập Sinh Legal Full-time 2026",
+   "reason": "ambiguous_legal_entity_no_llm"
+  },
+  {
+   "title": "[HCM] Công Ty Công Nghệ Siemens Tuyển Dụng Thực Tập Sinh Tài Chính Full-time 2026",
+   "reason": "ambiguous_legal_entity_no_llm"
+  },
+  {
+   "title": "[HN] Tập Đoàn Kiểm Toán Đa Quốc Gia KPMG Tuyển Dụng Thực Tập Sinh Tax - Global Transfer Pricing Services Full-time 2026",
+   "reason": "ambiguous_legal_entity_no_llm"
+  },
+  {
+   "title": "[HCM] Chuỗi Cửa Hàng Guardian Việt Nam Tuyển Dụng Thực Tập Sinh E-Commerce Merchandise Full-time 2026",
+   "reason": "ambiguous_legal_entity_no_llm"
+  },
+  {
+   "title": "[HCM] Tập Đoàn Việt Thái Quốc Tế Tuyển Dụng Thực Tập Sinh Hành Chính/Phân Tích & Cải Tiến Quy Trình Kinh Doanh Full-time 2026",
+   "reason": "ambiguous_legal_entity_no_llm"
+  },
+  {
+   "title": "[HCM] Công Ty GARMIN Việt Nam Tuyển Dụng Thực Tập Sinh Channel Marketing Full-time 2026",
+   "reason": "ambiguous_legal_entity_no_llm"
+  },
+  {
+   "title": "[HCM] Công Ty Phân Phối Thương Hiệu Thời Trang Cao Cấp MAISON Tuyển Dụng Thực Tập Sinh Nội Dung Website Thương Mại Điện Tử Full-time 2026",
+   "reason": "ambiguous_legal_entity_no_llm"
+  },
+  {
+   "title": "[HCM] Công Ty Logistics Hyundai Glovis Tuyển Dụng Thực Tập Sinh Logistics Full-time 2026",
+   "reason": "ambiguous_legal_entity_no_llm"
+  },
+  {
+   "title": "[HCM] Tập Đoàn Nông nghiệp TTC Agris Tuyển Dụng Thực Tập Sinh Dự Án Full-time 2026",
+   "reason": "keyword:dự án"
+  },
+  {
+   "title": "[Online-HCM] Công Ty Giải Pháp Công Nghệ TRG International Tuyển Dụng Thực Tập Sinh Marketing – PJ's Coffee 2026 (Vị Trí Thực Tập Không Hưởng Lương)",
+   "reason": "ambiguous_legal_entity_no_llm"
+  }
+ ],
  "alerts": []
 }
