@@ -1,19 +1,19 @@
 {
- "generated_at": "2026-12-25T03:13:35Z",
- "total_open": 2122,
- "new_7d": 205,
+ "generated_at": "2026-12-25T07:34:07Z",
+ "total_open": 2120,
+ "new_7d": 191,
  "with_salary_pct": 0.1,
- "match_ge70": 391,
+ "match_ge70": 390,
  "companies": 120,
  "by_source": {
-  "workday": 914,
+  "workday": 912,
   "custom": 676,
   "smartrecruiters": 460,
   "greenhouse": 44,
   "lever": 28
  },
  "by_city": {
-  "hcmc": 1169,
+  "hcmc": 1167,
   "hanoi": 320,
   "other_vn": 221,
   "dong_nai": 170,
@@ -23,8 +23,8 @@
   "da_nang": 17
  },
  "by_level": {
-  "experienced": 1485,
-  "manager": 442,
+  "experienced": 1484,
+  "manager": 441,
   "internship": 141,
   "graduate": 54
  },
@@ -32,20 +32,20 @@
   "engineering": 745,
   "sales": 296,
   "it": 200,
-  "other": 190,
+  "other": 189,
   "finance": 160,
   "supply_chain": 156,
   "operations": 145,
   "business": 91,
-  "marketing": 67,
+  "marketing": 66,
   "legal": 37,
   "hr": 35
  },
  "by_industry": {
-  "technology": 552,
+  "technology": 553,
   "automotive": 255,
-  "consulting_finance": 251,
-  "pharma_medtech": 205,
+  "consulting_finance": 250,
+  "pharma_medtech": 204,
   "industrial_automation": 176,
   "logistics": 170,
   "testing_inspection": 161,
@@ -53,19 +53,19 @@
   "materials_chemicals": 64,
   "fashion_sports": 57,
   "education": 49,
-  "nonfood_consumer": 41,
+  "nonfood_consumer": 40,
   "energy": 19
  },
  "by_hq_country": {
-  "US": 759,
+  "US": 760,
   "DE": 374,
   "FR": 213,
   "CH": 177,
-  "GB": 135,
-  "SG": 120,
+  "GB": 134,
+  "SG": 119,
   "AU": 88,
   "JP": 85,
-  "DK": 61,
+  "DK": 60,
   "NL": 46,
   "CA": 33,
   "IE": 13,
@@ -79,10 +79,10 @@
   "Coherent Corp.": 147,
   "Accor": 122,
   "SGS": 113,
-  "Jabil": 85,
+  "Jabil": 86,
   "Hitachi": 84,
   "Abbott": 58,
-  "UOB": 58,
+  "UOB": 57,
   "Grab": 51,
   "RMIT University Vietnam": 49,
   "DHL Group": 49,
@@ -94,118 +94,118 @@
   "Synopsys": 37,
   "Damen Shipyards": 35,
   "Motorola Solutions": 28,
-  "AstraZeneca": 27,
+  "AstraZeneca": 26,
   "NVIDIA": 26,
   "Qualcomm": 25,
   "Manulife": 24,
-  "OPSWAT": 22,
   "Aurecon": 22,
+  "OPSWAT": 22,
   "Infineon": 21,
-  "Siemens": 18,
   "ABB": 18,
+  "Siemens": 18,
   "Axon": 18,
   "Concentrix": 17,
   "L'Oréal": 17,
-  "JLL": 16,
   "PwC Vietnam": 16,
   "Toll Group": 16,
+  "JLL": 16,
   "Mercedes-Benz": 15,
   "Expeditors": 15,
   "DKSH": 15,
   "Standard Chartered": 15,
   "GSK": 14,
   "Endava": 14,
-  "Schaeffler": 13,
-  "Pfizer": 13,
   "Cisco": 13,
+  "Pfizer": 13,
+  "Schaeffler": 13,
   "Kuehne+Nagel": 13,
   "GE Vernova": 12,
   "Intel": 11,
-  "KPMG Vietnam": 11,
   "Procter & Gamble": 11,
   "Rhenus Logistics": 11,
+  "KPMG Vietnam": 11,
   "Air Liquide": 10,
   "MSD": 9,
-  "LEGO Group": 9,
   "Michelin": 9,
   "GeoComply": 9,
   "Boehringer Ingelheim": 9,
   "cargo-partner": 9,
-  "Visa": 8,
   "Medtronic": 8,
-  "Novartis": 7,
-  "Servier": 7,
-  "Mapletree": 7,
-  "Bayer": 7,
-  "Cushman & Wakefield": 7,
+  "LEGO Group": 8,
+  "Visa": 8,
   "Baker Hughes": 7,
   "3M": 7,
+  "Novartis": 7,
+  "Bayer": 7,
+  "Cushman & Wakefield": 7,
+  "Servier": 7,
+  "Mapletree": 7,
   "Nike": 6,
-  "Brooks Running": 6,
   "Marvell": 6,
+  "Brooks Running": 6,
   "Sanofi": 5,
+  "Accenture": 5,
   "Carrier": 5,
   "Merck KGaA (Merck Healthcare)": 5,
   "Novo Nordisk": 5,
-  "Accenture": 5,
   "DEKRA": 5,
-  "Arista Networks": 4,
-  "FWD Insurance": 4,
   "Mastercard": 4,
+  "FWD Insurance": 4,
+  "Arista Networks": 4,
   "UPS": 4,
   "Ajax Systems": 4,
   "Flexport": 4,
   "Thornton Tomasetti": 4,
-  "Johnson & Johnson": 3,
-  "Dow": 3,
-  "PVH": 3,
-  "Endress+Hauser": 3,
   "Kimberly-Clark": 3,
+  "Dow": 3,
+  "Johnson & Johnson": 3,
+  "PVH": 3,
   "Workday": 3,
   "Vialto Partners": 3,
+  "Knight Frank": 3,
+  "Endress+Hauser": 3,
   "Schindler": 3,
   "ELCA": 3,
   "Insider": 3,
-  "Knight Frank": 3,
-  "ERM": 2,
+  "Citi": 2,
+  "Baxter": 2,
+  "Thermo Fisher Scientific": 2,
   "Roche": 2,
+  "ERM": 2,
   "Gradion": 2,
   "Sherwin-Williams": 2,
   "Corning": 2,
   "Lineage (cold-chain logistics)": 2,
   "Boston Scientific": 2,
-  "Citi": 2,
-  "Baxter": 2,
-  "Thermo Fisher Scientific": 2,
-  "ANZ": 1,
+  "HP Inc.": 1,
+  "Ecolab": 1,
+  "Pierre Fabre": 1,
+  "Airbus": 1,
+  "JAS Worldwide": 1,
   "Haleon": 1,
   "BD (Becton Dickinson)": 1,
+  "MKS Instruments (Atotech)": 1,
+  "ANZ": 1,
   "GE HealthCare": 1,
   "Astellas": 1,
-  "MKS Instruments (Atotech)": 1,
   "LRQA": 1,
-  "HP Inc.": 1,
   "KUKA": 1,
   "Microsoft": 1,
   "Vantive": 1,
   "ShopBack": 1,
-  "Airbus": 1,
-  "Ecolab": 1,
-  "JAS Worldwide": 1,
   "DNV": 1,
-  "Pierre Fabre": 1,
   "Danfoss": 1
  },
  "top_skills": {
-  "english": 2036,
-  "data_analysis": 628,
-  "problem_solving": 622,
+  "english": 2034,
+  "data_analysis": 626,
+  "problem_solving": 621,
   "communication": 615,
-  "leadership": 573,
-  "excel": 555,
+  "leadership": 572,
+  "excel": 554,
   "logistics": 381,
-  "project_management": 326,
-  "presentation": 287,
+  "project_management": 325,
+  "presentation": 286,
   "negotiation": 282,
   "procurement": 239,
   "python": 214,
@@ -229,80 +229,30 @@
   "2026-09-21": 71,
   "2026-09-28": 69,
   "2026-10-05": 104,
-  "2026-10-12": 110,
+  "2026-10-12": 111,
   "2026-10-19": 140,
   "2026-10-26": 144,
   "2026-11-02": 183,
   "2026-11-09": 209,
-  "2026-11-16": 220,
+  "2026-11-16": 222,
   "2026-11-23": 187,
   "2026-11-30": 258,
-  "2026-12-07": 252,
-  "2026-12-14": 235,
+  "2026-12-07": 253,
+  "2026-12-14": 236,
   "2026-12-21": 172
  },
  "match_hist": {
   "10": 17,
   "20": 29,
   "30": 218,
-  "40": 316,
+  "40": 314,
   "50": 488,
-  "60": 663,
-  "70": 314,
+  "60": 664,
+  "70": 313,
   "80": 60,
   "90": 17
  },
  "heatmap": [
-  {
-   "function": "sales",
-   "level": "experienced",
-   "n": 170
-  },
-  {
-   "function": "other",
-   "level": "experienced",
-   "n": 132
-  },
-  {
-   "function": "operations",
-   "level": "experienced",
-   "n": 108
-  },
-  {
-   "function": "supply_chain",
-   "level": "experienced",
-   "n": 105
-  },
-  {
-   "function": "engineering",
-   "level": "experienced",
-   "n": 585
-  },
-  {
-   "function": "sales",
-   "level": "manager",
-   "n": 114
-  },
-  {
-   "function": "legal",
-   "level": "experienced",
-   "n": 24
-  },
-  {
-   "function": "marketing",
-   "level": "manager",
-   "n": 36
-  },
-  {
-   "function": "marketing",
-   "level": "experienced",
-   "n": 23
-  },
-  {
-   "function": "other",
-   "level": "manager",
-   "n": 45
-  },
   {
    "function": "engineering",
    "level": "manager",
@@ -310,18 +260,8 @@
   },
   {
    "function": "supply_chain",
-   "level": "manager",
-   "n": 32
-  },
-  {
-   "function": "legal",
-   "level": "manager",
-   "n": 11
-  },
-  {
-   "function": "finance",
    "level": "experienced",
-   "n": 99
+   "n": 105
   },
   {
    "function": "it",
@@ -329,19 +269,54 @@
    "n": 162
   },
   {
-   "function": "hr",
+   "function": "engineering",
    "level": "experienced",
-   "n": 19
+   "n": 585
   },
   {
-   "function": "business",
-   "level": "experienced",
-   "n": 58
+   "function": "supply_chain",
+   "level": "manager",
+   "n": 32
   },
   {
-   "function": "hr",
+   "function": "finance",
+   "level": "experienced",
+   "n": 99
+  },
+  {
+   "function": "engineering",
    "level": "internship",
-   "n": 7
+   "n": 53
+  },
+  {
+   "function": "operations",
+   "level": "experienced",
+   "n": 108
+  },
+  {
+   "function": "sales",
+   "level": "experienced",
+   "n": 170
+  },
+  {
+   "function": "sales",
+   "level": "manager",
+   "n": 114
+  },
+  {
+   "function": "other",
+   "level": "experienced",
+   "n": 131
+  },
+  {
+   "function": "marketing",
+   "level": "manager",
+   "n": 35
+  },
+  {
+   "function": "other",
+   "level": "manager",
+   "n": 45
   },
   {
    "function": "business",
@@ -350,28 +325,13 @@
   },
   {
    "function": "marketing",
-   "level": "internship",
-   "n": 8
+   "level": "experienced",
+   "n": 23
   },
   {
-   "function": "finance",
-   "level": "manager",
-   "n": 50
-  },
-  {
-   "function": "other",
-   "level": "internship",
-   "n": 11
-  },
-  {
-   "function": "operations",
-   "level": "internship",
-   "n": 10
-  },
-  {
-   "function": "engineering",
-   "level": "internship",
-   "n": 53
+   "function": "business",
+   "level": "experienced",
+   "n": 58
   },
   {
    "function": "supply_chain",
@@ -379,24 +339,34 @@
    "n": 14
   },
   {
-   "function": "it",
-   "level": "manager",
-   "n": 13
-  },
-  {
    "function": "finance",
    "level": "internship",
    "n": 10
   },
   {
-   "function": "supply_chain",
-   "level": "graduate",
-   "n": 5
+   "function": "legal",
+   "level": "experienced",
+   "n": 24
   },
   {
    "function": "operations",
    "level": "manager",
    "n": 22
+  },
+  {
+   "function": "legal",
+   "level": "manager",
+   "n": 11
+  },
+  {
+   "function": "hr",
+   "level": "experienced",
+   "n": 19
+  },
+  {
+   "function": "finance",
+   "level": "manager",
+   "n": 50
   },
   {
    "function": "it",
@@ -409,14 +379,54 @@
    "n": 9
   },
   {
+   "function": "other",
+   "level": "internship",
+   "n": 11
+  },
+  {
+   "function": "marketing",
+   "level": "internship",
+   "n": 8
+  },
+  {
+   "function": "sales",
+   "level": "internship",
+   "n": 10
+  },
+  {
+   "function": "hr",
+   "level": "internship",
+   "n": 7
+  },
+  {
+   "function": "it",
+   "level": "manager",
+   "n": 13
+  },
+  {
+   "function": "operations",
+   "level": "internship",
+   "n": 10
+  },
+  {
    "function": "engineering",
    "level": "graduate",
    "n": 27
   },
   {
    "function": "sales",
+   "level": "graduate",
+   "n": 2
+  },
+  {
+   "function": "business",
    "level": "internship",
-   "n": 10
+   "n": 3
+  },
+  {
+   "function": "supply_chain",
+   "level": "graduate",
+   "n": 5
   },
   {
    "function": "it",
@@ -429,22 +439,12 @@
    "n": 5
   },
   {
-   "function": "business",
-   "level": "internship",
-   "n": 3
-  },
-  {
    "function": "finance",
    "level": "graduate",
    "n": 1
   },
   {
    "function": "other",
-   "level": "graduate",
-   "n": 2
-  },
-  {
-   "function": "sales",
    "level": "graduate",
    "n": 2
   },
