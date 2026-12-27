@@ -1,40 +1,40 @@
 {
- "generated_at": "2026-12-27T05:30:12Z",
- "total_open": 2082,
- "new_7d": 189,
+ "generated_at": "2026-12-27T16:23:55Z",
+ "total_open": 2083,
+ "new_7d": 191,
  "with_salary_pct": 0.1,
- "match_ge70": 385,
+ "match_ge70": 386,
  "companies": 119,
  "by_source": {
-  "workday": 903,
-  "custom": 661,
+  "workday": 905,
+  "custom": 660,
   "smartrecruiters": 446,
   "greenhouse": 44,
   "lever": 28
  },
  "by_city": {
-  "hcmc": 1143,
-  "hanoi": 313,
+  "hcmc": 1144,
+  "hanoi": 314,
   "other_vn": 216,
   "dong_nai": 170,
-  "binh_duong": 85,
+  "binh_duong": 84,
   "hai_phong": 79,
   "bac_ninh": 59,
   "da_nang": 17
  },
  "by_level": {
-  "experienced": 1447,
-  "manager": 438,
+  "experienced": 1449,
+  "manager": 437,
   "internship": 141,
   "graduate": 56
  },
  "by_function": {
-  "engineering": 738,
+  "engineering": 740,
   "sales": 287,
   "other": 186,
   "it": 185,
   "finance": 159,
-  "supply_chain": 151,
+  "supply_chain": 150,
   "operations": 144,
   "business": 95,
   "marketing": 67,
@@ -42,30 +42,30 @@
   "hr": 34
  },
  "by_industry": {
-  "technology": 552,
+  "technology": 554,
   "consulting_finance": 247,
   "automotive": 242,
   "pharma_medtech": 196,
-  "industrial_automation": 172,
-  "logistics": 168,
+  "industrial_automation": 173,
+  "logistics": 167,
   "testing_inspection": 159,
   "hospitality": 120,
   "materials_chemicals": 62,
   "fashion_sports": 56,
   "education": 49,
-  "nonfood_consumer": 40,
+  "nonfood_consumer": 39,
   "energy": 19
  },
  "by_hq_country": {
-  "US": 754,
+  "US": 757,
   "DE": 354,
-  "FR": 209,
+  "FR": 208,
   "CH": 175,
   "GB": 131,
   "SG": 117,
   "AU": 88,
   "JP": 85,
-  "DK": 59,
+  "DK": 58,
   "NL": 46,
   "CA": 33,
   "IE": 13,
@@ -79,14 +79,14 @@
   "Coherent Corp.": 146,
   "Accor": 120,
   "SGS": 113,
-  "Jabil": 86,
+  "Jabil": 88,
   "Hitachi": 84,
   "Abbott": 58,
   "UOB": 55,
   "Grab": 51,
   "DHL Group": 50,
   "RMIT University Vietnam": 49,
-  "Maersk": 45,
+  "Maersk": 44,
   "Avery Dennison": 43,
   "VF Corporation": 41,
   "Bureau Veritas": 39,
@@ -104,11 +104,11 @@
   "Axon": 18,
   "ABB": 17,
   "Concentrix": 17,
-  "L'Oréal": 17,
   "PwC Vietnam": 16,
   "Toll Group": 16,
   "JLL": 16,
   "Expeditors": 16,
+  "L'Oréal": 16,
   "Siemens": 16,
   "DKSH": 15,
   "Mercedes-Benz": 15,
@@ -145,10 +145,10 @@
   "Brooks Running": 6,
   "Sanofi": 5,
   "Accenture": 5,
+  "Carrier": 5,
   "Novo Nordisk": 5,
   "DEKRA": 5,
   "Mastercard": 4,
-  "Carrier": 4,
   "FWD Insurance": 4,
   "Arista Networks": 4,
   "Ajax Systems": 4,
@@ -196,21 +196,21 @@
   "Danfoss": 1
  },
  "top_skills": {
-  "english": 1999,
-  "data_analysis": 612,
+  "english": 2000,
+  "data_analysis": 614,
   "problem_solving": 611,
-  "communication": 603,
+  "communication": 605,
   "leadership": 563,
-  "excel": 547,
-  "logistics": 373,
+  "excel": 549,
+  "logistics": 372,
   "project_management": 318,
   "presentation": 282,
-  "negotiation": 272,
+  "negotiation": 271,
   "procurement": 231,
   "python": 203,
-  "quality_management": 203,
+  "quality_management": 202,
   "stakeholder_management": 171,
-  "sap": 155
+  "sap": 156
  },
  "weekly_new": {
   "2026-06-29": 19,
@@ -226,7 +226,7 @@
   "2026-09-07": 56,
   "2026-09-14": 77,
   "2026-09-21": 71,
-  "2026-09-28": 70,
+  "2026-09-28": 69,
   "2026-10-05": 104,
   "2026-10-12": 112,
   "2026-10-19": 142,
@@ -234,20 +234,20 @@
   "2026-11-02": 183,
   "2026-11-09": 209,
   "2026-11-16": 222,
-  "2026-11-23": 189,
-  "2026-11-30": 262,
-  "2026-12-07": 253,
+  "2026-11-23": 188,
+  "2026-11-30": 263,
+  "2026-12-07": 254,
   "2026-12-14": 236,
-  "2026-12-21": 189
+  "2026-12-21": 191
  },
  "match_hist": {
   "10": 17,
   "20": 28,
   "30": 214,
-  "40": 304,
+  "40": 305,
   "50": 485,
-  "60": 649,
-  "70": 306,
+  "60": 648,
+  "70": 307,
   "80": 61,
   "90": 18
  },
@@ -260,7 +260,7 @@
   {
    "function": "supply_chain",
    "level": "experienced",
-   "n": 102
+   "n": 101
   },
   {
    "function": "it",
@@ -270,7 +270,7 @@
   {
    "function": "engineering",
    "level": "experienced",
-   "n": 578
+   "n": 580
   },
   {
    "function": "supply_chain",
@@ -295,12 +295,12 @@
   {
    "function": "sales",
    "level": "experienced",
-   "n": 161
+   "n": 162
   },
   {
    "function": "sales",
    "level": "manager",
-   "n": 114
+   "n": 113
   },
   {
    "function": "other",

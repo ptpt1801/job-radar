@@ -1,46 +1,5 @@
 {
  "pending": {
-  "3294b6e6b2c0": {
-   "job": {
-    "id": "3294b6e6b2c0",
-    "source": "workday",
-    "source_job_id": "abb:JR00050182",
-    "company_id": "abb",
-    "company": "ABB",
-    "hq_country": "CH",
-    "region": "europe",
-    "industry": "industrial_automation",
-    "title": "Technical Support Engineer",
-    "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Hanoi-Ha-Noi-Vietnam/Technical-Support-Engineer_JR00050182-1",
-    "lang": "en",
-    "city": "hanoi",
-    "address_raw": "Hanoi, Ha Noi, Vietnam",
-    "work_mode": null,
-    "employment_type": "full_time",
-    "posted_at": "2026-12-02T00:00:00Z",
-    "posted_text": "Posted 24 Days Ago",
-    "deadline": "2026-12-26",
-    "first_seen_at": "2026-12-02T05:37:39Z",
-    "last_seen_at": "2026-12-26T09:48:35Z",
-    "closed_at": null,
-    "status": "open",
-    "content_hash": "130a8bd6a9a3e125",
-    "level": "experienced",
-    "function": "engineering",
-    "skills": [
-     "english",
-     "negotiation"
-    ],
-    "languages_required": [
-     "english"
-    ],
-    "experience_min_years": 3,
-    "salary": null,
-    "match": 72,
-    "description_excerpt": "At ABB, we help industries run leaner and cleaner—and every person here makes that happen. You’ll be empowered to lead, supported to grow, and proud of the impact we create together. Join us and help run what runs the world. This position reports to: Account Manager __ Your role and responsibilities In this role, you will have the opportunity to support the Sales organization and customers throughout the sales process by adapting ABB’s products with customer applications to meet their requirements/specifications. Each day, you will select optimized products and technology for adaptation,…"
-   },
-   "missing_runs": 1
-  },
   "fa0147e15af5": {
    "job": {
     "id": "fa0147e15af5",
