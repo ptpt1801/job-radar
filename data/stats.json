@@ -58,7 +58,7 @@
   "energy": 20
  },
  "by_hq_country": {
-  "US": 753,
+  "US": 752,
   "DE": 365,
   "FR": 218,
   "CH": 167,
@@ -121,6 +121,8 @@
   "GSK": 12,
   "Kuehne+Nagel": 12,
   "Intel": 11,
+  "Rhenus Logistics": 11,
+  "KPMG Vietnam": 11,
   "Procter & Gamble": 11,
   "Rhenus Logistics": 11,
   "KPMG Vietnam": 11,
@@ -162,6 +164,9 @@
   "Dow": 3,
   "PVH": 3,
   "Vialto Partners": 3,
+  "Schindler": 3,
+  "ELCA": 3,
+  "Insider": 3,
   "Knight Frank": 3,
   "Endress+Hauser": 3,
   "UPS": 3,
@@ -183,6 +188,8 @@
   "JAS Worldwide": 1,
   "Haleon": 1,
   "BD (Becton Dickinson)": 1,
+  "GE HealthCare": 1,
+  "Astellas": 1,
   "MKS Instruments (Atotech)": 1,
   "Honda": 1,
   "Lineage (cold-chain logistics)": 1,
@@ -315,9 +322,24 @@
    "n": 130
   },
   {
-   "function": "marketing",
+   "function": "hr",
+   "level": "internship",
+   "n": 6
+  },
+  {
+   "function": "hr",
+   "level": "experienced",
+   "n": 18
+  },
+  {
+   "function": "other",
+   "level": "internship",
+   "n": 9
+  },
+  {
+   "function": "it",
    "level": "manager",
-   "n": 35
+   "n": 13
   },
   {
    "function": "other",
